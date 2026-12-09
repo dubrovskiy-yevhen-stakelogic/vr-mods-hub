@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" class="i18n-loading">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#10151b">
+  <title>VR Mods Hub</title>
+  <link rel="stylesheet" href="hub.css">
+  <script src="i18n.js" defer></script>
+  <script src="hub.js" defer></script>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <a class="brand" href="#" aria-label="VR Mods Hub" data-tab="library"><span class="brand-mark">V<span>•</span></span><span>VR MODS<span class="brand-sub">HUB / QUEST</span></span></a>
+    <span class="nav-label">YOUR SPACE</span>
+    <nav aria-label="VR Mods Hub">
+      <button class="nav-item active" data-tab="library" aria-label="Library"><span data-icon="grid"></span><span>Library</span></button>
+      <button class="nav-item" data-tab="updates" aria-label="Updates"><span data-icon="download"></span><span>Updates</span><span class="nav-count" id="update-count" hidden>0</span></button>
+      <button class="nav-item" data-tab="performance" aria-label="Performance"><span data-icon="bolt"></span><span>Performance</span></button>
+      <button class="nav-item" data-tab="settings" aria-label="Settings"><span data-icon="settings"></span><span>Settings</span></button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="device"><span class="device-icon" data-icon="headset"></span><div><strong id="device-name">Meta Quest</strong><span>Standalone · untethered</span></div><i class="online-dot"></i></div>
+      <div class="build-label">VR Mods Hub <span data-app-version data-no-i18n>0.1.4</span></div>
+      <div class="hub-self-status" id="hub-self-status" role="status" data-no-i18n hidden></div>
+    </div>
+  </aside>
+  <main>
+    <header class="topbar"><div class="breadcrumb">YOUR MODS <span>/</span> <b id="page-label">Library</b></div><div class="top-actions"><span class="live-status" id="live-status"><i></i> Official sources</span><button class="icon-button" id="refresh-top" title="Check for updates" aria-label="Check for updates"><span data-icon="refresh"></span></button></div></header>
+    <div class="preview-banner" id="preview-banner" hidden>INTERFACE PREVIEW · SAMPLE DATA · INSTALLATION AVAILABLE IN THE QUEST APP</div>
+    <div class="page-body">
+      <section id="page-library" class="page">
+        <div id="hub-banner-library"></div>
+        <div class="hero">
+          <div class="hero-copy"><div class="eyebrow"><span></span> YOUR QUEST LIBRARY</div><h1>The games you love.<br><em>Better than ever.</em></h1><p>The latest versions of your VR mods —<br>right here, right in your headset.</p><div class="hero-actions"><button class="button primary" id="check-button"><span data-icon="refresh"></span> Check for updates</button><span class="last-check" id="last-check">Ready to check</span></div></div>
+          <div class="hero-visual" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div><div class="visual-cross cross-a">+</div><div class="visual-cross cross-b">+</div><div class="vr-device"><div class="vr-strap"></div><div class="vr-shell"><div class="vr-lens lens-a"></div><div class="vr-lens lens-b"></div><div class="vr-lens lens-c"></div><div class="vr-indicator"></div></div></div><span class="visual-caption">LESS SETUP. MORE PLAY.</span><div class="visual-chip"><i></i> MADE FOR QUEST</div></div>
+        </div>
+        <div class="library-toolbar"><div><h2>My collection <span id="collection-count">8</span></h2><p id="collection-subtitle">All your worlds in one place</p></div><div class="filters" role="group" aria-label="Library"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="installed">Installed</button><button class="filter" data-filter="update">Updates available <span id="filter-count">0</span></button></div></div>
+        <div class="card-grid" id="games-grid"></div>
+        <div class="empty-state" id="library-empty" hidden><span data-icon="grid"></span><h3>Nothing here yet</h3><p>Check for updates or choose a different filter.</p></div>
+        <div class="library-note"><span data-icon="shield"></span><p>Updates from official repositories. Your game files and saves stay in place.</p><span>6 released <b>·</b> 2 in development</span></div>
+      </section>
+      <section id="page-updates" class="page" hidden>
+        <div class="page-heading"><div class="eyebrow">YOU ARE IN CONTROL</div><h1>Updates</h1><p>Check, download and install — one step at a time.</p></div>
+        <div class="section-actions"><button class="button primary" id="updates-refresh"><span data-icon="refresh"></span> Check versions</button><span class="muted" id="updates-time"></span></div>
+        <div id="hub-banner-updates"></div><div id="downloads-panel"></div><div id="updates-list" class="update-list"></div>
+        <div class="info-panel"><span data-icon="shield"></span><div><h3>Your saves stay safe</h3><p>Hub updates the APK over your installed game. A signature mismatch stops the installation. Hub removes a game only for the RDR1 VR setup, after your typed confirmation.</p></div></div>
+      </section>
+      <section id="page-performance" class="page" hidden>
+        <div class="page-heading"><div class="eyebrow">MORE POSSIBILITIES</div><h1>Performance</h1><p>CPU and GPU profiles for your Quest.</p></div>
+        <div class="connection-panel"><div class="connection-icon" data-icon="bolt"></div><div class="connection-copy"><div class="section-kicker" id="boost-status">CONNECTION NOT CHECKED</div><h2 id="boost-title">Connect headset controls</h2><p id="boost-message">Changing CPU and GPU levels requires an authorized local ADB connection.</p></div><button class="button primary" id="boost-connect">Connect</button></div>
+        <div id="wireless-controls" class="section-actions wrap-actions"><button class="button primary" data-action="boost.wizard" data-i18n="performance.connectWizard">Connect this headset (step by step)</button></div><div class="info-panel"><span data-icon="play"></span><div><h3 data-i18n="performance.gameProfile">Game profile</h3><p id="game-profile-status">Choose a profile in a game’s details. Hub applies it when launching the game and restores the previous settings when you leave it.</p><div class="wrap-actions"><button id="stop-game-profile" class="button secondary" data-action="boost.stopGame" data-i18n="performance.stopGame" hidden>Stop game profile</button><button id="migrate-rdr-booster" class="button secondary" data-action="boost.migrateRdr" data-i18n="performance.migrateRdr" hidden>Replace old RDR booster</button></div></div></div><div class="meter-row"><div class="meter"><span>CPU LEVEL</span><strong id="cpu-level">—</strong><small>Requested system level</small><div class="meter-bars" id="cpu-bars"></div></div><div class="meter"><span>GPU LEVEL</span><strong id="gpu-level">—</strong><small>Requested system level</small><div class="meter-bars" id="gpu-bars"></div></div><div class="performance-note"><span data-icon="headset"></span><h3>Your profile, your choice</h3><p>These are system performance requests, not fixed clock speeds. Your headset still manages temperature and power.</p></div></div>
+        <h2 class="section-title">Choose your pace</h2>
+        <div class="profile-grid"><button class="profile-card" data-profile="balanced"><span class="profile-symbol" data-icon="leaf"></span><span class="profile-name">Balanced</span><span class="profile-description">For longer play sessions</span><span class="profile-levels">CPU 4 <i></i> GPU 3</span><span class="profile-apply">Apply <span>↗</span></span></button><button class="profile-card high-profile" data-profile="high"><span class="profile-symbol" data-icon="bolt"></span><span class="profile-name">Performance</span><span class="profile-description">More resources for demanding scenes</span><span class="profile-levels">CPU 5 <i></i> GPU 5</span><span class="profile-apply">Apply <span>↗</span></span></button><button class="profile-card" id="boost-restore"><span class="profile-symbol" data-icon="refresh"></span><span class="profile-name">Restore</span><span class="profile-description">Return to the levels used before Hub</span><span class="profile-levels">Your original profile</span><span class="profile-apply">Restore <span>↗</span></span></button></div>
+        <div class="info-panel amber"><span data-icon="info"></span><div><h3>Profiles affect the entire headset</h3><p>The profile remains after closing Hub until you restore it or restart the headset. Higher levels can increase heat and battery use. Actual gains depend on the game.</p></div></div>
+        
+      </section>
+      <section id="page-settings" class="page" hidden>
+        <div class="page-heading"><div class="eyebrow">KEEP IT SIMPLE</div><h1>Settings</h1><p>Everything you need to set up Hub.</p></div>
+        <div class="settings-list"><div class="setting-row"><span data-icon="settings"></span><div><h3 id="language-label" data-i18n="settings.language">App language</h3><p data-i18n="settings.languageHelp">Choose a language. Changes apply immediately and are saved for next time.</p></div><select id="language-picker" class="language-picker" aria-labelledby="language-label" data-no-i18n></select></div><div class="setting-row"><span data-icon="refresh"></span><div><h3 data-i18n="settings.background">Background update checks</h3><p data-i18n="settings.backgroundHelp">Check releases about every 6 hours when online. You still confirm installations.</p></div><button class="button secondary" id="background-checks">Enabled</button></div><div class="setting-row"><span data-icon="download"></span><div><h3>Install updates</h3><p id="install-permission-text">Allow Hub to install APKs. You confirm each installation.</p></div><button class="button secondary" id="install-permission">Allow</button></div><div class="setting-row"><span data-icon="bell"></span><div><h3>Download notifications</h3><p>Progress and results, even when the Hub window is minimized.</p></div><button class="button secondary" id="notifications">Allow</button></div><div class="setting-row"><span data-icon="shield"></span><div><h3>Official sources only</h3><p>Package, version and signature checks before installation. No third-party builds.</p></div><span class="badge good">Enabled</span></div></div>
+        <div class="two-columns"><div class="text-panel"><div class="eyebrow">ABOUT UPDATES</div><h2>An APK version is not always a mod version</h2><p data-i18n="personal.about">Vice City, San Andreas and RDR1 can use personal signing keys. Hub can apply signed mod packs on the headset after importing the matching key. The author must publish a pack for your exact base build.</p><p>Hub does not mistake the base game version for the mod version. A signature mismatch never causes your saves to be deleted.</p></div><div class="text-panel"><div class="eyebrow">VR MODS HUB / <span data-app-version data-no-i18n>0.1.4</span></div><h2>More time to play</h2><p>A local library of your Quest mods. Release checks use GitHub; Hub does not send your installed-game list.</p><p>Original game files must be obtained and prepared separately. Installing an APK does not import those files.</p></div></div>
+      </section>
+    </div>
+    <footer><span>MADE FOR YOUR QUEST</span><span id="footer-status">Ready <i></i></span></footer>
+  </main>
+</div>
+<div class="modal-overlay" id="modal-overlay" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="icon-button modal-close" id="modal-close" aria-label="Close">✕</button><div id="modal-content"></div></section></div>
+<div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>

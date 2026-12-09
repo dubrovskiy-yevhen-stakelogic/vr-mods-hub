@@ -1,0 +1,49 @@
+plugins { id 'com.android.application' }
+dependencies { implementation fileTree(dir: 'libs', include: ['*.jar']) }
+
+// Single version source: ../version.properties (same rules as tools/hub-build-common.ps1).
+def hubVersionProps = new Properties()
+rootProject.file('version.properties').withInputStream { hubVersionProps.load(it) }
+def hubVersionName = hubVersionProps.getProperty('versionName', '').trim()
+def hubVersionMatch = hubVersionName =~ /^(0|[1-9][0-9]{0,4})\.(0|[1-9][0-9]?)\.(0|[1-9][0-9]?)$/
+if (!hubVersionMatch.matches()) throw new GradleException("version.properties: versionName '${hubVersionName}' must be X.Y.Z")
+def hubVersionCode = hubVersionMatch.group(1).toInteger() * 10000 + hubVersionMatch.group(2).toInteger() * 100 + hubVersionMatch.group(3).toInteger()
+
+// Release signing without passwords in sources: env VRMODS_HUB_KEYSTORE_PASS or the git-ignored .local/hub-keystore.password.
+def hubKeyStore = rootProject.file(System.getenv('VRMODS_HUB_KEYSTORE') ?: '.local/hub-development.keystore')
+def hubKeyAlias = System.getenv('VRMODS_HUB_KEY_ALIAS') ?: 'androiddebugkey'
+def hubPasswordFile = rootProject.file('.local/hub-keystore.password')
+def hubKeyPassword = System.getenv('VRMODS_HUB_KEYSTORE_PASS') ?: (hubPasswordFile.isFile() ? hubPasswordFile.getText('UTF-8').readLines().find { true }?.trim() : null)
+
+android {
+    namespace 'org.vrmods.hub'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'org.vrmods.hub'
+        minSdk 26
+        targetSdk 35
+        versionCode hubVersionCode
+        versionName hubVersionName
+    }
+    buildFeatures { buildConfig true }
+    signingConfigs {
+        if (hubKeyPassword && hubKeyStore.isFile()) {
+            hubRelease {
+                storeFile hubKeyStore
+                storePassword hubKeyPassword
+                keyAlias hubKeyAlias
+                keyPassword hubKeyPassword
+            }
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (hubKeyPassword && hubKeyStore.isFile()) signingConfig signingConfigs.hubRelease
+        }
+    }
+}

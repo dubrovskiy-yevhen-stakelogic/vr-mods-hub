@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.vrmods.hub.smoke">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35" />
+    <application android:label="VR Mods Hub Smoke Tests" android:allowBackup="false" />
+    <queries><package android:name="org.vrmods.hub.fixture" /></queries>
+    <instrumentation android:name="org.vrmods.hub.smoke.HubSmoke" android:targetPackage="org.vrmods.hub"
+        android:label="Read, download and verify only; no game installation" android:functionalTest="true" />
+    <instrumentation android:name="org.vrmods.hub.smoke.FixtureInstallSmoke" android:targetPackage="org.vrmods.hub"
+        android:label="Disposable fixture installs only; never real games" android:functionalTest="true" />
+    <instrumentation android:name="org.vrmods.hub.smoke.GameFixtureSmoke" android:targetPackage="org.vrmods.hub"
+        android:label="Game-shaped disposable fixture sets through the Hub PackagePort; never real games" android:functionalTest="true" />
+    <instrumentation android:name="org.vrmods.hub.smoke.GameSmoke" android:targetPackage="org.vrmods.hub"
+        android:label="Real RDR1 and Hub self-update flows; manual run with explicit approval only" android:functionalTest="true" />
+</manifest>

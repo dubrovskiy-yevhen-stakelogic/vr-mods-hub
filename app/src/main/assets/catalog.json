@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "auditedAt": "2026-10-30",
+  "hub": {
+    "packageName": "org.vrmods.hub",
+    "repo": "dubrovskiy-yevhen-stakelogic/vr-mods-hub",
+    "repoStatus": "unconfirmed",
+    "assetPattern": "VR-Mods-Hub-*.apk",
+    "updatePolicy": "apk",
+    "channel": "stable",
+    "signerSha256": "117bfbe93153f9ac5504534764dee440a3080b5930bc80f02ad9f6e44928f802"
+  },
+  "mods": [
+    {
+      "id": "vice-city",
+      "title": "Vice City VR",
+      "subtitle": "Неон, океан и свобода",
+      "packageName": "com.miamivr.quest",
+      "repo": "dubrovskiy-yevhen-stakelogic/vice-city-vr-quest",
+      "assetPattern": "",
+      "channel": "stable",
+      "description": "Официальный проект пока распространяется как исходники. Для обновления установленной копии нужен APK с её ключом подписи; сборка на шлеме ещё не подключена.",
+      "accent": "#F284C8",
+      "updatePolicy": "source-only",
+      "versionSource": "package",
+      "dataRequirement": "Для первой установки нужны файлы вашей PC-копии Vice City. Обновление APK сохраняет игровые данные и сохранения."
+    },
+    {
+      "id": "san-andreas",
+      "title": "San Andreas VR",
+      "subtitle": "Возвращение в Лос-Сантос",
+      "packageName": "com.rockstargames.gtasa",
+      "repo": "dubrovskiy-yevhen-stakelogic/gta-sa-vr-quest",
+      "assetPattern": "",
+      "channel": "stable",
+      "description": "Мод собирается из вашей Android-копии игры и подписывается личным ключом. Номер Android-приложения показывает версию оригинала, поэтому по нему нельзя определить свежесть VR-мода.",
+      "accent": "#E9BE70",
+      "updatePolicy": "source-only",
+      "versionSource": "mod-metadata-required",
+      "dataRequirement": "Нужен полный комплект вашей GTA SA 2.11.311 ARM64. Переустановка с другим ключом может удалить данные; приложение её не выполняет."
+    },
+    {
+      "id": "harry-potter",
+      "title": "Harry Potter VR",
+      "subtitle": "Хогвартс на расстоянии руки",
+      "packageName": "io.github.hpvr.quest",
+      "repo": "dubrovskiy-yevhen-stakelogic/harry-potter-vr",
+      "assetPattern": "HPVR-Quest-*.zip",
+      "apkEntryPattern": "HPVR-Quest-*.apk",
+      "archiveType": "zip",
+      "channel": "stable",
+      "description": "Обновление из официального выпуска автора. Приложение загрузит архив, проверит подпись APK и передаст обновление системному установщику.",
+      "accent": "#B7A1F5",
+      "updatePolicy": "apk",
+      "versionSource": "package",
+      "signerSha256": "4d4075faa9154c69fe19b06d408a482228c1ab47983ef0823890936abea9f1b4",
+      "dataRequirement": "Для первой установки нужны данные вашей US PC-копии Harry Potter. Обновление APK не импортирует игровые файлы.",
+      "latestVerifiedTag": "v0.1.4.1",
+      "latestVerifiedVersionCode": 86,
+      "latestVerifiedVersionName": "0.1.4.1",
+      "latestVerifiedAssetDigest": "2af1dfe8f18130d87b45dee9d0af93c177d5265ce59832347a9d3b3810e395e2"
+    },
+    {
+      "id": "gran-turismo-2",
+      "title": "Gran Turismo 2 VR",
+      "subtitle": "Любимые трассы. Настоящий кокпит.",
+      "packageName": "io.github.gt2pc.quest",
+      "repo": "dubrovskiy-yevhen-stakelogic/gt-2-pc",
+      "assetPattern": "GT2-*.zip",
+      "apkEntryPattern": "GT2-*/native/GT2-VR-*.apk",
+      "archiveType": "zip",
+      "channel": "stable",
+      "description": "Свежая версия движка прямо из официального выпуска. Диски, карьерные сохранения и уже импортированные автомобили остаются на шлеме.",
+      "accent": "#79CCEF",
+      "updatePolicy": "apk",
+      "versionSource": "package",
+      "signerSha256": "69d9f4ddc4fa8706f6df7ab9bce2288c3c5bbc3e87ed08f1855cdcf5052ad4f9",
+      "dataRequirement": "Для первой установки нужны ваши диски GT2. Дополнительный пак GT4 импортируется отдельно и не входит в обновление APK.",
+      "latestVerifiedTag": "v0.9.0",
+      "latestVerifiedVersionCode": 49,
+      "latestVerifiedVersionName": "0.9.0",
+      "latestVerifiedAssetDigest": "8042c0f73d2538ac5153f55202936379323d1e9d36bb3876e7f9e11e2499d005"
+    },
+    {
+      "id": "road-rash",
+      "title": "Road Rash: Jailbreak",
+      "subtitle": "Скорость без правил",
+      "packageName": "com.rrjb.vr",
+      "repo": "dubrovskiy-yevhen-stakelogic/road-rash-jailbreak",
+      "assetPattern": "RoadRashJailbreak-*.zip",
+      "apkEntryPattern": "RoadRashJailbreak-*/RoadRashJailbreak-VR-*.apk",
+      "archiveType": "zip",
+      "channel": "stable",
+      "description": "Обновление Quest-приложения из архива автора. Ваш диск, карта памяти и настройки остаются на месте.",
+      "accent": "#A6D57C",
+      "updatePolicy": "apk",
+      "versionSource": "package",
+      "signerSha256": "b960f0e3312d6ff3d0768b61fce0aa92b06817d2c07d362072d941124c40714e",
+      "dataRequirement": "Для первой установки нужен ваш US-диск Road Rash: Jailbreak. APK не содержит диск и HD-пак.",
+      "latestVerifiedTag": "v0.1.0",
+      "latestVerifiedVersionCode": 11,
+      "latestVerifiedVersionName": "0.1.0",
+      "latestVerifiedAssetDigest": "60eb89eb582ab8cb84f854ad6cd8b3f57406aa4cd43332d9c928461403abcd1d"
+    },
+    {
+      "id": "rdr1",
+      "title": "Red Dead Redemption VR",
+      "subtitle": "Дикий Запад в standalone",
+      "packageName": "com.rockstargames.rdr",
+      "packageNames": [
+        "com.rockstargames.rdr",
+        "com.netflix.NGP.Kamo"
+      ],
+      "repo": "dubrovskiy-yevhen-stakelogic/rdr1-quest",
+      "assetPattern": "",
+      "channel": "stable",
+      "description": "Hub собирает VR-версию на шлеме из вашей Android-копии RDR и подписанного пакета автора. Версия оригинальной игры не определяет версию VR-мода.",
+      "accent": "#EC8176",
+      "updatePolicy": "game-build",
+      "versionSource": "mod-metadata-required",
+      "dataRequirement": "Нужна установленная версия Rockstar (Google Play) со всеми дополнительными пакетами. Версия Netflix не поддерживается. Переустановка выполняется только после вашего подтверждения и резервной копии сохранений.",
+      "gameBuild": {
+        "targets": [
+          {
+            "packageName": "com.rockstargames.rdr",
+            "engineVariant": "variant-1",
+            "baseVersionCode": 63226194,
+            "enginePath": "lib/arm64-v8a/librdr.so",
+            "engineSize": 1323108640,
+            "engineCrc32": "806ae375",
+            "engineSha256": "3f80845edec32a663c42a8570e3131446813e695076c4bc96e2142c190bc22f3",
+            "stockSignerSha256": [
+              "a54b28d5675941c1d39d6937b4f8e4c69966dede417aca2785bd8dc840c8d1d8"
+            ],
+            "splits": ["data0", "data1", "game0", "game1", "game2", "game3"]
+          }
+        ],
+        "refused": [
+          {
+            "packageName": "com.netflix.NGP.Kamo",
+            "reason": "netflix"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vigilante-8",
+      "title": "Vigilante 8: 2nd Offense",
+      "subtitle": "Готовится к выходу",
+      "packageName": "",
+      "repo": "",
+      "assetPattern": "",
+      "channel": "development",
+      "description": "Проект в разработке. Публичный канал обновлений для Quest пока не подключён.",
+      "accent": "#E7A16C",
+      "updatePolicy": "source-only",
+      "versionSource": "unavailable"
+    },
+    {
+      "id": "syphon-filter-2",
+      "title": "Syphon Filter 2 VR",
+      "subtitle": "На задании. В разработке.",
+      "packageName": "com.sf2.vr",
+      "repo": "",
+      "assetPattern": "",
+      "channel": "development",
+      "description": "Установленную тестовую сборку можно обнаружить и запустить. Публичный канал обновлений ещё не подключён.",
+      "accent": "#78C7B7",
+      "updatePolicy": "source-only",
+      "versionSource": "package",
+      "dataRequirement": "Нужны собственные US-диски Syphon Filter 2. Публичного выпуска Quest пока нет."
+    }
+  ]
+}

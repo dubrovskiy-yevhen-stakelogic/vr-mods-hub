@@ -1,0 +1,131 @@
+package org.vrmods.hub.core;
+
+import java.util.Collections;
+import java.util.LinkedHashMap;
+import java.util.Map;
+
+/** Stable UI message keys and English fallback text. The UI translates keys, never parses prose. */
+public final class CoreMessages {
+    private static final Map<String, String> ENGLISH = new LinkedHashMap<>();
+    static {
+        ENGLISH.put("personal.baseMismatch", "This update was made for a different game build. Your installed game has not changed.");
+        ENGLISH.put("core.checkPrompt", "Check for available updates");
+        ENGLISH.put("core.sourceUnavailable", "The update source has not been connected yet");
+        ENGLISH.put("core.checking", "Checking the official release…");
+        ENGLISH.put("core.development", "In development. A public update is not available yet");
+        ENGLISH.put("core.sourceOnly", "Import the matching signing key to apply a signed mod update on this headset. The APK version does not identify the mod version");
+        ENGLISH.put("core.personalAvailable", "An official mod update package is published. Its author signature and compatibility will be verified before it is applied");
+        ENGLISH.put("core.personalNotPublished", "No public signed update package has been published for this mod yet");
+        ENGLISH.put("core.notInstalled", "Not installed · check releases");
+        ENGLISH.put("core.installedCheck", "Installed version detected · check releases");
+        ENGLISH.put("core.needsBase", "Install the mod with your own game files first. Hub can then update its APK");
+        ENGLISH.put("core.signatureMismatch", "The installed build has a different signature. A regular update is unavailable; your game and saves are unchanged");
+        ENGLISH.put("core.available", "An official APK is available. Game files are required separately");
+        ENGLISH.put("core.updateBuild", "A new official APK is available (build {0})");
+        ENGLISH.put("core.ahead", "The installed build is newer than the public release");
+        ENGLISH.put("core.current", "The APK version and build number match the release. Game files are not checked separately");
+        ENGLISH.put("core.versionUnknown", "Inspect the APK: the release and app use different version formats");
+        ENGLISH.put("core.update", "A new official release is available");
+        ENGLISH.put("core.inspectBuild", "The version number matches. Download the APK to verify its build number and signature");
+        ENGLISH.put("core.preparingDownload", "Preparing the download…");
+        ENGLISH.put("core.extracting", "Extracting the APK from the official archive…");
+        ENGLISH.put("core.verifying", "Verifying the app and its signature…");
+        ENGLISH.put("core.ready", "APK verified. Confirm the update in the Quest system installer");
+        ENGLISH.put("core.canceled", "Download canceled. You can start again");
+        ENGLISH.put("core.downloadProgress", "Downloaded {0} of {1} MB");
+        ENGLISH.put("core.permissionRequired", "Allow VR Mods Hub to install apps, then select Install again");
+        ENGLISH.put("core.installing", "Sending the verified APK to the system…");
+        ENGLISH.put("core.confirmation", "Select Confirm to open the system installer");
+        ENGLISH.put("core.installed", "Update installed. You can launch the game");
+        ENGLISH.put("core.installCanceled", "Installation canceled. The APK is saved and can be retried");
+        ENGLISH.put("core.permissionGranted", "Permission granted. Select Install");
+        ENGLISH.put("core.readyRecovered", "The downloaded APK is saved. Its signature will be verified again before installation");
+        ENGLISH.put("core.error.catalog", "The catalog is invalid");
+        ENGLISH.put("core.error.modMissing", "This mod is not in the official catalog");
+        ENGLISH.put("core.error.installedSignature", "The installed APK signature could not be verified");
+        ENGLISH.put("core.error.noStableRelease", "A stable release has not been published yet");
+        ENGLISH.put("core.error.assetNotConfigured", "An update asset has not been configured for this mod yet");
+        ENGLISH.put("core.error.ambiguousAsset", "Several release assets match. The catalog needs to be updated");
+        ENGLISH.put("core.error.noCompatibleAsset", "The latest release has no compatible update asset");
+        ENGLISH.put("core.error.unofficialAsset", "The asset is outside the official repository");
+        ENGLISH.put("core.error.unsupportedFormat", "This release format cannot be installed on the headset yet");
+        ENGLISH.put("core.error.assetTooLarge", "This file size is not supported (maximum 2 GB)");
+        ENGLISH.put("core.error.invalidDigest", "The release checksum is invalid");
+        ENGLISH.put("core.error.invalidSize", "The update size is invalid");
+        ENGLISH.put("core.error.storage", "Not enough space. Free at least {0} MB");
+        ENGLISH.put("core.error.clearDownload", "The previous download could not be cleared");
+        ENGLISH.put("core.error.sizeChanged", "The file size has changed. Check releases again");
+        ENGLISH.put("core.error.sizeExceeded", "The file exceeded its expected size");
+        ENGLISH.put("core.error.incompleteDownload", "The download was interrupted. Please download it again");
+        ENGLISH.put("core.error.checksumMismatch", "The checksum does not match. This file will not be installed");
+        ENGLISH.put("core.error.saveApk", "The APK could not be saved");
+        ENGLISH.put("core.error.invalidApk", "The APK is invalid");
+        ENGLISH.put("core.error.wrongPackage", "This APK belongs to a different app. Installation stopped");
+        ENGLISH.put("core.error.newerSystem", "This update requires a newer Quest system version");
+        ENGLISH.put("core.error.downgrade", "This APK is older than the installed build. Downgrades are blocked");
+        ENGLISH.put("core.error.missingSignature", "The APK has no verifiable signature");
+        ENGLISH.put("core.error.untrustedSigner", "The APK signature does not match the official certificate");
+        ENGLISH.put("core.error.firstInstall", "First installation is not configured yet. Install the official base mod with your game files");
+        ENGLISH.put("core.error.installedSignerMismatch", "The signature differs from the installed build. An update without removal is unavailable; your saves are unchanged");
+        ENGLISH.put("core.error.downloadChanged", "The update file has changed. Download it again");
+        ENGLISH.put("core.error.noConfirmation", "The system did not provide an installation confirmation window");
+        ENGLISH.put("core.error.installConflict", "The package or signature conflicts. The installed game and its saves were not removed");
+        ENGLISH.put("core.error.installStorage", "The system does not have enough space to install this app");
+        ENGLISH.put("core.error.incompatible", "The APK is incompatible with this device");
+        ENGLISH.put("core.error.installRejected", "The system rejected installation (code {0}). You can download the APK again");
+        ENGLISH.put("core.error.confirmationClosed", "The installation window is already closed. Retry installing the APK");
+        ENGLISH.put("core.error.launchUnavailable", "The app is not installed or has no launch activity");
+        ENGLISH.put("core.error.unsafeUrl", "An unsafe download URL was blocked");
+        ENGLISH.put("core.error.missingRedirect", "The server did not provide a download location");
+        ENGLISH.put("core.error.rateLimit", "GitHub has temporarily limited requests. Please try again later");
+        ENGLISH.put("core.error.releaseMissing", "A public release was not found");
+        ENGLISH.put("core.error.http", "The update server returned HTTP {0}");
+        ENGLISH.put("core.error.redirects", "The download redirected too many times");
+        ENGLISH.put("core.error.responseTooLarge", "The server response is too large");
+        ENGLISH.put("core.error.offline", "Cannot connect to GitHub. Check your Wi-Fi connection");
+        ENGLISH.put("core.error.timeout", "The server did not respond in time. Please try again");
+        ENGLISH.put("core.error.tls", "The secure connection to GitHub could not be verified");
+        ENGLISH.put("core.error.unexpected", "The operation failed ({0}). Please try again");
+        ENGLISH.put("core.error.archiveEntries", "The archive contains too many files");
+        ENGLISH.put("core.error.archiveAmbiguous", "The archive contains several matching APK files");
+        ENGLISH.put("core.error.archivePath", "The APK path inside the archive is invalid");
+        ENGLISH.put("core.error.archiveSize", "The extracted archive is too large");
+        ENGLISH.put("core.error.archiveMissing", "The configured APK was not found in the archive");
+        // RDR1 game-build jobs (docs/GAME-BUILD-PACK.md section 12)
+        ENGLISH.put("game.invalidPack", "The mod pack is invalid or damaged. Nothing was changed");
+        ENGLISH.put("game.untrustedPack", "The mod pack is not signed by a trusted author. Nothing was changed");
+        ENGLISH.put("game.hubTooOld", "This mod pack needs a newer VR Mods Hub. Update the Hub first");
+        ENGLISH.put("game.rollback", "This mod pack is older than the installed VR build. Downgrades are blocked");
+        ENGLISH.put("game.alreadyInstalled", "This VR build is already installed");
+        ENGLISH.put("game.unsupportedInstall", "This installed game build is not supported here. Use the PC kit");
+        ENGLISH.put("game.contentMismatch", "The game files differ from the expected Rockstar files. Nothing was removed");
+        ENGLISH.put("game.engineMismatch", "The game engine differs from the supported version. Nothing was removed");
+        ENGLISH.put("game.fillMismatch", "The rebuilt mod library did not verify. Nothing was removed");
+        ENGLISH.put("game.deltaMismatch", "The game manifest could not be converted. Nothing was removed");
+        ENGLISH.put("game.signingFailed", "Signing or verifying the VR game files failed");
+        ENGLISH.put("game.storage", "Not enough storage space, or a file could not be written");
+        ENGLISH.put("game.netflix", "The Netflix edition of RDR is not supported. Use the Rockstar / Google Play edition");
+        ENGLISH.put("game.shellUnavailable", "The local ADB connection is not available. Connect it on the Performance page");
+        ENGLISH.put("game.savesChanged", "The saves changed while they were being backed up. They will be backed up again");
+        ENGLISH.put("game.savesNotExported", "No exported saves were found. Start the game to the main menu, quit it, then continue");
+        ENGLISH.put("game.importNotConfirmed", "The imported saves differ from the backup. Your copy stays in Documents/VRModsHub/rdr1-saves");
+        ENGLISH.put("game.dataFolderNotGame", "The game cannot write its own data folder: another app or adb created it. Remove /sdcard/Android/data/com.rockstargames.rdr/files with a file manager or adb, start the game once to its main menu and quit without starting a new game or loading a save, then select Retry. Your save copies are kept");
+        ENGLISH.put("game.installFailed", "The system did not install the VR game. The built files are kept; select Retry");
+        ENGLISH.put("game.uninstallFailed", "The old game was not removed. Nothing was lost; retry when ready");
+        ENGLISH.put("game.cancelled", "RDR1 setup was cancelled. Your game was not changed");
+        ENGLISH.put("game.busySelfUpdate", "A VR Mods Hub update is in progress. Try again later");
+        ENGLISH.put("game.busyJob", "Another task is running. Wait until it finishes");
+        ENGLISH.put("game.stopped", "RDR1 setup was stopped. The built game files and save copies were kept");
+        ENGLISH.put("game.savesSourceMissing", "Connect local ADB or choose the saves folder first");
+        ENGLISH.put("game.savesNeedShell", "This VR build cannot take saves from the folder. Connect local ADB to move your saves");
+        ENGLISH.put("game.savesFolderInvalid", "The saves folder could not be read or its files do not match the save list. Start the game once, quit, and choose Documents/RDR1VR/saves again");
+    }
+    private CoreMessages() { }
+    public static String text(String key, Object... args) {
+        String text = ENGLISH.get(key);
+        if (text == null) throw new IllegalArgumentException("Unknown core message key: " + key);
+        for (int i = 0; i < args.length; i++) text = text.replace("{" + i + "}", String.valueOf(args[i]));
+        return text;
+    }
+    public static Map<String, String> english() { return Collections.unmodifiableMap(ENGLISH); }
+}

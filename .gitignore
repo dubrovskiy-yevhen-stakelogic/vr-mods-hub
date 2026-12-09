@@ -1,0 +1,15 @@
+.gradle/
+.gradle-user/
+.local/
+local.properties
+**/build/
+# Source packages named "build" are not build outputs.
+!app/src/main/java/org/vrmods/hub/build/
+!tests/build/
+dist/
+work/
+*.jks
+*.keystore
+*.password
+*.p12
+*.pfx

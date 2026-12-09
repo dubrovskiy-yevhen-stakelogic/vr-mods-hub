@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+    <uses-permission android:name="android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+    <queries>
+        <package android:name="com.android.settings" />
+        <package android:name="com.miamivr.quest" />
+        <package android:name="com.rockstargames.gtasa" />
+        <package android:name="io.github.hpvr.quest" />
+        <package android:name="io.github.gt2pc.quest" />
+        <package android:name="com.rrjb.vr" />
+        <package android:name="com.rockstargames.rdr" />
+        <package android:name="com.netflix.NGP.Kamo" />
+        <package android:name="com.sf2.vr" />
+    </queries>
+    <application android:label="VR Mods Hub" android:icon="@drawable/ic_hub" android:theme="@style/AppTheme"
+        android:allowBackup="false" android:usesCleartextTraffic="false" android:supportsRtl="true" android:extractNativeLibs="true">
+        <meta-data android:name="com.oculus.supportedDevices" android:value="quest2|questpro|quest3|quest3s" />
+        <meta-data android:name="com.oculus.application_type" android:value="panel" />
+        <activity android:name=".MainActivity" android:exported="true" android:screenOrientation="landscape"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|smallestScreenSize|density|uiMode" android:resizeableActivity="true">
+            <layout android:defaultWidth="1024dp" android:defaultHeight="640dp"
+                android:minWidth="360dp" android:minHeight="225dp" />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <receiver android:name=".core.InstallResultReceiver" android:exported="false" />
+        <service android:name=".core.UpdateService" android:exported="false" android:foregroundServiceType="dataSync" />
+        <service android:name=".personal.PersonalUpdateService" android:exported="false" android:foregroundServiceType="dataSync" />
+        <service android:name=".background.UpdateCheckJob" android:exported="true" android:permission="android.permission.BIND_JOB_SERVICE" />
+        <service android:name=".game.GameJobService" android:exported="false" android:foregroundServiceType="dataSync" />
+        <receiver android:name=".game.GameJobBootReceiver" android:exported="false">
+            <intent-filter><action android:name="android.intent.action.BOOT_COMPLETED" /></intent-filter>
+        </receiver>
+        <receiver android:name=".core.PackageReplacedReceiver" android:exported="false">
+            <intent-filter><action android:name="android.intent.action.MY_PACKAGE_REPLACED" /></intent-filter>
+        </receiver>
+    </application>
+</manifest>

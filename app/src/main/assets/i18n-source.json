@@ -1,0 +1,2218 @@
+{
+  "ui.001": {
+    "ru": "ТВОЁ ПРОСТРАНСТВО",
+    "en": "YOUR SPACE"
+  },
+  "ui.002": {
+    "ru": "Библиотека",
+    "en": "Library"
+  },
+  "ui.003": {
+    "ru": "Обновления",
+    "en": "Updates"
+  },
+  "ui.004": {
+    "ru": "Производительность",
+    "en": "Performance"
+  },
+  "ui.005": {
+    "ru": "Настройки",
+    "en": "Settings"
+  },
+  "ui.006": {
+    "ru": "Standalone · без проводов",
+    "en": "Standalone · untethered"
+  },
+  "ui.007": {
+    "ru": "ТВОИ МОДЫ",
+    "en": "YOUR MODS"
+  },
+  "ui.008": {
+    "ru": "Официальные источники",
+    "en": "Official sources"
+  },
+  "ui.009": {
+    "ru": "ПРЕДПРОСМОТР ИНТЕРФЕЙСА · ПРИМЕР ДАННЫХ · УСТАНОВКА ДОСТУПНА В APK НА QUEST",
+    "en": "INTERFACE PREVIEW · SAMPLE DATA · INSTALLATION AVAILABLE IN THE QUEST APP"
+  },
+  "ui.010": {
+    "ru": "ТВОЯ БИБЛИОТЕКА НА QUEST",
+    "en": "YOUR QUEST LIBRARY"
+  },
+  "ui.011": {
+    "ru": "Любимые игры.",
+    "en": "The games you love."
+  },
+  "ui.012": {
+    "ru": "В лучшей форме.",
+    "en": "Better than ever."
+  },
+  "ui.013": {
+    "ru": "Свежие версии твоих VR-модов —",
+    "en": "The latest versions of your VR mods —"
+  },
+  "ui.014": {
+    "ru": "прямо здесь, прямо в шлеме.",
+    "en": "right here, right in your headset."
+  },
+  "ui.015": {
+    "ru": "Проверить обновления",
+    "en": "Check for updates"
+  },
+  "ui.016": {
+    "ru": "Готов к проверке",
+    "en": "Ready to check"
+  },
+  "ui.017": {
+    "ru": "Моя коллекция",
+    "en": "My collection"
+  },
+  "ui.018": {
+    "ru": "Все твои миры в одном месте",
+    "en": "All your worlds in one place"
+  },
+  "ui.019": {
+    "ru": "Все",
+    "en": "All"
+  },
+  "ui.020": {
+    "ru": "На шлеме",
+    "en": "Installed"
+  },
+  "ui.021": {
+    "ru": "Есть обновления",
+    "en": "Updates available"
+  },
+  "ui.022": {
+    "ru": "Пока ничего нет",
+    "en": "Nothing here yet"
+  },
+  "ui.023": {
+    "ru": "Проверь обновления или выбери другой фильтр.",
+    "en": "Check for updates or choose a different filter."
+  },
+  "ui.024": {
+    "ru": "Обновления из официальных репозиториев. Игровые данные и сохранения остаются на месте.",
+    "en": "Updates from official repositories. Your game files and saves stay in place."
+  },
+  "ui.025": {
+    "ru": "6 релизов",
+    "en": "6 released"
+  },
+  "ui.026": {
+    "ru": "2 в разработке",
+    "en": "2 in development"
+  },
+  "ui.027": {
+    "ru": "ВСЁ ПОД КОНТРОЛЕМ",
+    "en": "YOU ARE IN CONTROL"
+  },
+  "ui.028": {
+    "ru": "Проверка, загрузка и установка — шаг за шагом.",
+    "en": "Check, download and install — one step at a time."
+  },
+  "ui.029": {
+    "ru": "Проверить версии",
+    "en": "Check versions"
+  },
+  "ui.030": {
+    "ru": "Твои сохранения в безопасности",
+    "en": "Your saves stay safe"
+  },
+  "ui.031": {
+    "ru": "Hub обновляет APK поверх установленной игры. Несовпадение подписи останавливает установку. Hub удаляет игру только при настройке RDR1 VR и только после введённого вами подтверждения.",
+    "en": "Hub updates the APK over your installed game. A signature mismatch stops the installation. Hub removes a game only for the RDR1 VR setup, after your typed confirmation."
+  },
+  "ui.032": {
+    "ru": "БОЛЬШЕ ВОЗМОЖНОСТЕЙ",
+    "en": "MORE POSSIBILITIES"
+  },
+  "ui.033": {
+    "ru": "Профили CPU и GPU для твоего Quest.",
+    "en": "CPU and GPU profiles for your Quest."
+  },
+  "ui.034": {
+    "ru": "ПОДКЛЮЧЕНИЕ НЕ ПРОВЕРЕНО",
+    "en": "CONNECTION NOT CHECKED"
+  },
+  "ui.035": {
+    "ru": "Подключи управление шлемом",
+    "en": "Connect headset controls"
+  },
+  "ui.036": {
+    "ru": "Для изменения CPU и GPU требуется разрешённое локальное ADB-подключение.",
+    "en": "Changing CPU and GPU levels requires an authorized local ADB connection."
+  },
+  "ui.037": {
+    "ru": "Подключить",
+    "en": "Connect"
+  },
+  "ui.038": {
+    "ru": "Системный запрос",
+    "en": "Requested system level"
+  },
+  "ui.039": {
+    "ru": "Ты управляешь профилем",
+    "en": "Your profile, your choice"
+  },
+  "ui.040": {
+    "ru": "Это системные уровни нагрузки, а не фиксированные частоты. Шлем сам учитывает температуру и заряд.",
+    "en": "These are system performance requests, not fixed clock speeds. Your headset still manages temperature and power."
+  },
+  "ui.041": {
+    "ru": "Выбери свой темп",
+    "en": "Choose your pace"
+  },
+  "ui.042": {
+    "ru": "Баланс",
+    "en": "Balanced"
+  },
+  "ui.043": {
+    "ru": "Для долгих игровых сессий",
+    "en": "For longer play sessions"
+  },
+  "ui.044": {
+    "ru": "Применить",
+    "en": "Apply"
+  },
+  "ui.045": {
+    "ru": "Больше ресурсов для тяжёлых сцен",
+    "en": "More resources for demanding scenes"
+  },
+  "ui.046": {
+    "ru": "Как было",
+    "en": "Restore"
+  },
+  "ui.047": {
+    "ru": "Вернуть значения до изменений Hub",
+    "en": "Return to the levels used before Hub"
+  },
+  "ui.048": {
+    "ru": "Твой исходный профиль",
+    "en": "Your original profile"
+  },
+  "ui.049": {
+    "ru": "Восстановить",
+    "en": "Restore"
+  },
+  "ui.050": {
+    "ru": "Профиль действует на весь шлем",
+    "en": "Profiles affect the entire headset"
+  },
+  "ui.051": {
+    "ru": "Он сохраняется после закрытия Hub до восстановления или перезагрузки. Высокие уровни могут увеличить нагрев и расход батареи. Реальный прирост зависит от игры.",
+    "en": "The profile remains after closing Hub until you restore it or restart the headset. Higher levels can increase heat and battery use. Actual gains depend on the game."
+  },
+  "ui.052": {
+    "ru": "Как разрешить подключение без постоянного ПК",
+    "en": "Set up access without a permanent PC connection"
+  },
+  "ui.053": {
+    "ru": "Hub подключается только к ADB на самом шлеме (127.0.0.1:5555). При первом подключении прими системный запрос отладки в шлеме.",
+    "en": "Hub connects only to ADB on this headset (127.0.0.1:5555). Accept the system debugging prompt in your headset on first connection."
+  },
+  "ui.054": {
+    "ru": "Режим разработчика и сетевой ADB должны быть включены заранее. Если порт закрыт, для его включения потребуется внешний ADB-клиент: например, совместимый Android-телефон с USB OTG или ПК. После перезагрузки Quest может потребоваться повторное включение.",
+    "en": "Developer mode and network ADB must be enabled first. If the port is closed, enable it with an external ADB client, such as a compatible Android phone with USB OTG or a PC. You may need to repeat this after restarting Quest."
+  },
+  "ui.055": {
+    "ru": "Автоматическое сопряжение через код беспроводной отладки в этой версии ещё не поддерживается. Если доступа нет, обновления APK продолжат работать.",
+    "en": "Wireless debugging code pairing is not supported in this version. APK updates still work without ADB access."
+  },
+  "ui.056": {
+    "ru": "Открыть системные настройки",
+    "en": "Open system settings"
+  },
+  "ui.057": {
+    "ru": "ПРОСТО И ПОНЯТНО",
+    "en": "KEEP IT SIMPLE"
+  },
+  "ui.058": {
+    "ru": "Всё необходимое для работы Hub.",
+    "en": "Everything you need to set up Hub."
+  },
+  "ui.059": {
+    "ru": "Установка обновлений",
+    "en": "Install updates"
+  },
+  "ui.060": {
+    "ru": "Разреши Hub устанавливать APK. Каждую установку подтверждаешь ты.",
+    "en": "Allow Hub to install APKs. You confirm each installation."
+  },
+  "ui.061": {
+    "ru": "Разрешить",
+    "en": "Allow"
+  },
+  "ui.062": {
+    "ru": "Уведомления о загрузке",
+    "en": "Download notifications"
+  },
+  "ui.063": {
+    "ru": "Прогресс и результат, даже когда окно Hub свёрнуто.",
+    "en": "Progress and results, even when the Hub window is minimized."
+  },
+  "ui.064": {
+    "ru": "Только официальные источники",
+    "en": "Official sources only"
+  },
+  "ui.065": {
+    "ru": "Проверка пакета, версии и подписи перед установкой. Никаких сторонних сборок.",
+    "en": "Package, version and signature checks before installation. No third-party builds."
+  },
+  "ui.066": {
+    "ru": "Включено",
+    "en": "Enabled"
+  },
+  "ui.067": {
+    "ru": "ОБ ОБНОВЛЕНИЯХ",
+    "en": "ABOUT UPDATES"
+  },
+  "ui.068": {
+    "ru": "APK и мод — не всегда одно и то же",
+    "en": "An APK version is not always a mod version"
+  },
+  "ui.069": {
+    "ru": "У Vice City, San Andreas и RDR1 встречаются персональные сборки. Для них показана официальная версия проекта; универсальный обновлятор патчей пока недоступен.",
+    "en": "Vice City, San Andreas and RDR1 can use personally signed builds. Hub links to their official projects; universal patch updates are not available yet."
+  },
+  "ui.070": {
+    "ru": "Hub не выдаёт версию оригинальной игры за версию мода. При несовместимой подписи сохранения не удаляются.",
+    "en": "Hub does not mistake the base game version for the mod version. A signature mismatch never causes your saves to be deleted."
+  },
+  "ui.071": {
+    "ru": "Больше времени на игру",
+    "en": "More time to play"
+  },
+  "ui.072": {
+    "ru": "Локальная библиотека твоих Quest-модов. Проверка релизов идёт через GitHub; Hub не отправляет туда список установленных игр.",
+    "en": "A local library of your Quest mods. Release checks use GitHub; Hub does not send your installed-game list."
+  },
+  "ui.073": {
+    "ru": "Оригинальные файлы игр приобретаются и подготавливаются отдельно. Первая установка APK не заменяет импорт этих файлов.",
+    "en": "Original game files must be obtained and prepared separately. Installing an APK does not import those files."
+  },
+  "ui.074": {
+    "ru": "СОЗДАНО ДЛЯ ТВОЕГО QUEST",
+    "en": "MADE FOR YOUR QUEST"
+  },
+  "ui.075": {
+    "ru": "Готов к работе",
+    "en": "Ready"
+  },
+  "ui.076": {
+    "ru": "Проверить версию",
+    "en": "Check version"
+  },
+  "ui.077": {
+    "ru": "Проверяем…",
+    "en": "Checking…"
+  },
+  "ui.078": {
+    "ru": "Есть обновление",
+    "en": "Update available"
+  },
+  "ui.079": {
+    "ru": "Актуальная версия",
+    "en": "Up to date"
+  },
+  "ui.080": {
+    "ru": "Новее релиза",
+    "en": "Newer than release"
+  },
+  "ui.081": {
+    "ru": "Обновлено",
+    "en": "Updated"
+  },
+  "ui.082": {
+    "ru": "Доступно",
+    "en": "Available"
+  },
+  "ui.083": {
+    "ru": "Нужны файлы игры",
+    "en": "Game files required"
+  },
+  "ui.084": {
+    "ru": "Личная сборка",
+    "en": "Personal build"
+  },
+  "ui.085": {
+    "ru": "В разработке",
+    "en": "In development"
+  },
+  "ui.086": {
+    "ru": "Скоро",
+    "en": "Coming soon"
+  },
+  "ui.087": {
+    "ru": "Загружаем…",
+    "en": "Downloading…"
+  },
+  "ui.088": {
+    "ru": "Проверяем APK…",
+    "en": "Verifying APK…"
+  },
+  "ui.089": {
+    "ru": "Готово к установке",
+    "en": "Ready to install"
+  },
+  "ui.090": {
+    "ru": "Подтверди установку",
+    "en": "Confirm installation"
+  },
+  "ui.091": {
+    "ru": "Устанавливаем…",
+    "en": "Installing…"
+  },
+  "ui.092": {
+    "ru": "Нужно разрешение",
+    "en": "Permission required"
+  },
+  "ui.093": {
+    "ru": "Другая подпись",
+    "en": "Different signature"
+  },
+  "ui.094": {
+    "ru": "Нужна проверка",
+    "en": "Needs attention"
+  },
+  "ui.095": {
+    "ru": "Загрузка отменена",
+    "en": "Download canceled"
+  },
+  "ui.096": {
+    "ru": "Подтвердить",
+    "en": "Confirm"
+  },
+  "ui.097": {
+    "ru": "Разрешить установку",
+    "en": "Allow installation"
+  },
+  "ui.098": {
+    "ru": "Установить",
+    "en": "Install"
+  },
+  "ui.099": {
+    "ru": "Обновить",
+    "en": "Update"
+  },
+  "ui.100": {
+    "ru": "Скачать APK",
+    "en": "Download APK"
+  },
+  "ui.101": {
+    "ru": "Играть",
+    "en": "Play"
+  },
+  "ui.102": {
+    "ru": "О проекте",
+    "en": "About the project"
+  },
+  "ui.103": {
+    "ru": "Подробнее",
+    "en": "Details"
+  },
+  "ui.104": {
+    "ru": "Версия VR-мода неизвестна",
+    "en": "VR mod version unknown"
+  },
+  "ui.105": {
+    "ru": "Не установлено",
+    "en": "Not installed"
+  },
+  "ui.106": {
+    "ru": "В РАЗРАБОТКЕ",
+    "en": "IN DEVELOPMENT"
+  },
+  "ui.107": {
+    "ru": "Установлено на шлеме",
+    "en": "Installed on this headset"
+  },
+  "ui.108": {
+    "ru": "Информация об игре",
+    "en": "Game details"
+  },
+  "ui.109": {
+    "ru": "Идёт проверка…",
+    "en": "Working…"
+  },
+  "ui.110": {
+    "ru": "Выполняется задача…",
+    "en": "Task in progress…"
+  },
+  "ui.111": {
+    "ru": "Отменить",
+    "en": "Cancel"
+  },
+  "ui.112": {
+    "ru": "Начнём с проверки",
+    "en": "Start with a check"
+  },
+  "ui.113": {
+    "ru": "Hub найдёт установленные моды и проверит официальные релизы.",
+    "en": "Hub will find installed mods and check their official releases."
+  },
+  "ui.114": {
+    "ru": "ЛОКАЛЬНОЕ ПОДКЛЮЧЕНИЕ АКТИВНО",
+    "en": "LOCAL CONNECTION ACTIVE"
+  },
+  "ui.115": {
+    "ru": "ТРЕБУЕТСЯ ДОСТУП ADB",
+    "en": "ADB ACCESS REQUIRED"
+  },
+  "ui.116": {
+    "ru": "Управление шлемом подключено",
+    "en": "Headset controls connected"
+  },
+  "ui.117": {
+    "ru": "Подключение…",
+    "en": "Connecting…"
+  },
+  "ui.118": {
+    "ru": "Проверить",
+    "en": "Check"
+  },
+  "ui.119": {
+    "ru": "Авто",
+    "en": "Auto"
+  },
+  "ui.120": {
+    "ru": "Разрешено",
+    "en": "Allowed"
+  },
+  "ui.121": {
+    "ru": "Готово. Каждую установку подтверждаешь в системном окне Quest.",
+    "en": "Ready. Confirm each installation in the Quest system dialog."
+  },
+  "ui.122": {
+    "ru": "Не проверено",
+    "en": "Not checked"
+  },
+  "ui.123": {
+    "ru": "Нет APK-канала",
+    "en": "No APK channel"
+  },
+  "ui.124": {
+    "ru": "Страница автора",
+    "en": "Official project"
+  },
+  "ui.125": {
+    "ru": "НА ШЛЕМЕ",
+    "en": "INSTALLED"
+  },
+  "ui.126": {
+    "ru": "VR-версия неизвестна",
+    "en": "VR version unknown"
+  },
+  "ui.127": {
+    "ru": "В РЕЛИЗЕ",
+    "en": "RELEASE"
+  },
+  "ui.128": {
+    "ru": "Что нового в релизе",
+    "en": "Release notes (original language)"
+  },
+  "ui.129": {
+    "ru": "ПЕРВАЯ УСТАНОВКА",
+    "en": "FIRST INSTALLATION"
+  },
+  "ui.130": {
+    "ru": "Сначала — файлы игры",
+    "en": "You also need the game files"
+  },
+  "ui.131": {
+    "ru": "Файлы оригинальной игры не входят в APK.",
+    "en": "Original game files are not included in the APK."
+  },
+  "ui.132": {
+    "ru": "Понятно, скачать APK",
+    "en": "Got it, download APK"
+  },
+  "ui.133": {
+    "ru": "Отмена",
+    "en": "Cancel"
+  },
+  "ui.134": {
+    "ru": "ПРОФИЛЬ ДЛЯ ВСЕГО ШЛЕМА",
+    "en": "PROFILE FOR THE ENTIRE HEADSET"
+  },
+  "ui.135": {
+    "ru": "Больше производительности",
+    "en": "More performance"
+  },
+  "ui.136": {
+    "ru": "Сбалансированный профиль",
+    "en": "Balanced profile"
+  },
+  "ui.137": {
+    "ru": "Высокие уровни увеличивают расход батареи и нагрев. Если работает отдельный бустер RDR1, он может изменить эти значения.",
+    "en": "Higher levels increase battery use and heat. A separate RDR1 booster may override these values."
+  },
+  "ui.138": {
+    "ru": "Применить профиль",
+    "en": "Apply profile"
+  },
+  "ui.139": {
+    "ru": "Это предпросмотр. Реальные действия доступны в APK на Quest.",
+    "en": "This is a preview. Real actions are available in the Quest app."
+  },
+  "ui.140": {
+    "ru": "Закрыть окно можно через меню Quest.",
+    "en": "Close this window from the Quest menu."
+  },
+  "ui.141": {
+    "ru": "Не удалось прочитать каталог. Перезапусти Hub.",
+    "en": "Could not read the catalog. Restart Hub."
+  },
+  "ui.142": {
+    "ru": "Для предпросмотра открой страницу через локальный HTTP-сервер. Приложение на Quest загружает каталог автоматически.",
+    "en": "Open the preview using the local HTTP server. The Quest app loads its catalog automatically."
+  },
+  "ui.143": {
+    "ru": "Закрыть",
+    "en": "Close"
+  },
+  "ui.144": {
+    "ru": "Установлено {version}",
+    "en": "Installed {version}"
+  },
+  "ui.145": {
+    "ru": "{count} на шлеме · Все твои миры в одном месте",
+    "en": "{count} installed · All your worlds in one place"
+  },
+  "ui.146": {
+    "ru": "Проверено {time}",
+    "en": "Checked {time}"
+  },
+  "ui.147": {
+    "ru": "Сборка APK {code}",
+    "en": "APK build {code}"
+  },
+  "ui.148": {
+    "ru": "Подробнее: {title}",
+    "en": "Details: {title}"
+  },
+  "ui.149": {
+    "ru": "Hub установит приложение {title}. Для запуска нужны оригинальные игровые данные, которые подготавливаются отдельно.",
+    "en": "Hub will install {title}. You still need the original game data, prepared separately."
+  },
+  "ui.150": {
+    "ru": "Будут запрошены CPU {cpu} и GPU {gpu}. Настройки действуют на все приложения, пока ты не восстановишь их или не перезагрузишь Quest.",
+    "en": "Hub will request CPU {cpu} and GPU {gpu}. This affects all apps until you restore the settings or restart Quest."
+  },
+  "settings.language": {
+    "ru": "Язык интерфейса",
+    "en": "App language"
+  },
+  "settings.languageHelp": {
+    "ru": "Выбери язык. Изменение применяется сразу и сохраняется после перезапуска.",
+    "en": "Choose a language. Changes apply immediately and are saved for next time."
+  },
+  "settings.background": {
+    "ru": "Фоновая проверка обновлений",
+    "en": "Background update checks"
+  },
+  "settings.backgroundHelp": {
+    "ru": "Проверять релизы примерно каждые 6 часов при наличии сети. Установку подтверждаешь ты.",
+    "en": "Check releases about every 6 hours when online. You still confirm installations."
+  },
+  "settings.enabled": {
+    "ru": "Включено",
+    "en": "Enabled"
+  },
+  "settings.disabled": {
+    "ru": "Выключено",
+    "en": "Disabled"
+  },
+  "native.unknownAction": {
+    "ru": "Неизвестное действие.",
+    "en": "Unknown action."
+  },
+  "native.actionFailed": {
+    "ru": "Не удалось выполнить действие.",
+    "en": "Could not complete the action."
+  },
+  "native.noSource": {
+    "ru": "Официальный адрес пока не добавлен.",
+    "en": "The official project address is not available yet."
+  },
+  "native.sourceFailed": {
+    "ru": "Не удалось открыть страницу проекта.",
+    "en": "Could not open the project page."
+  },
+  "background.channelTitle": {
+    "ru": "Проверка обновлений",
+    "en": "New mod versions"
+  },
+  "background.channelDescription": {
+    "ru": "Уведомления о новых версиях установленных модов",
+    "en": "New official APK releases for installed mods"
+  },
+  "background.titleOne": {
+    "ru": "Доступно обновление мода",
+    "en": "A mod update is available"
+  },
+  "background.titleMany": {
+    "ru": "Доступны обновления модов",
+    "en": "Mod updates are available"
+  },
+  "background.body": {
+    "ru": "Обновлений: {count}. Открой Hub для установки.",
+    "en": "Updates: {count}. Open Hub to install."
+  },
+  "game.vice-city.subtitle": {
+    "ru": "Неон, океан и свобода",
+    "en": "Neon, ocean and freedom"
+  },
+  "game.vice-city.description": {
+    "ru": "Официальный проект пока распространяется как исходники. Для обновления установленной копии нужен APK с её ключом подписи; сборка на шлеме ещё не подключена.",
+    "en": "The official project currently ships as source code. Updating an installed copy requires an APK signed with its original key. On-headset building is not available yet."
+  },
+  "game.vice-city.dataRequirement": {
+    "ru": "Для первой установки нужны файлы вашей PC-копии Vice City. Обновление APK сохраняет игровые данные и сохранения.",
+    "en": "First installation requires files from your PC copy of Vice City. An APK update preserves game files and saves."
+  },
+  "game.san-andreas.subtitle": {
+    "ru": "Возвращение в Лос-Сантос",
+    "en": "Back to Los Santos"
+  },
+  "game.san-andreas.description": {
+    "ru": "Мод собирается из вашей Android-копии игры и подписывается личным ключом. Номер Android-приложения показывает версию оригинала, поэтому по нему нельзя определить свежесть VR-мода.",
+    "en": "This mod is built from your Android game copy and signed with a personal key. Its Android version is the base game version, so it cannot identify the VR mod revision."
+  },
+  "game.san-andreas.dataRequirement": {
+    "ru": "Нужен полный комплект вашей GTA SA 2.11.311 ARM64. Переустановка с другим ключом может удалить данные; приложение её не выполняет.",
+    "en": "You need the complete GTA SA 2.11.311 ARM64 files. Reinstalling with another key can erase data; Hub never does this."
+  },
+  "game.harry-potter.subtitle": {
+    "ru": "Хогвартс на расстоянии руки",
+    "en": "Hogwarts within reach"
+  },
+  "game.harry-potter.description": {
+    "ru": "Обновление из официального выпуска автора. Приложение загрузит архив, проверит подпись APK и передаст обновление системному установщику.",
+    "en": "Updates come from the official release. Hub downloads the archive, checks the APK signature and passes the update to the system installer."
+  },
+  "game.harry-potter.dataRequirement": {
+    "ru": "Для первой установки нужны данные вашей US PC-копии Harry Potter. Обновление APK не импортирует игровые файлы.",
+    "en": "First installation requires data from your US PC copy of Harry Potter. APK updates do not import game files."
+  },
+  "game.gran-turismo-2.subtitle": {
+    "ru": "Любимые трассы. Настоящий кокпит.",
+    "en": "Classic tracks. A real cockpit."
+  },
+  "game.gran-turismo-2.description": {
+    "ru": "Свежая версия движка прямо из официального выпуска. Диски, карьерные сохранения и уже импортированные автомобили остаются на шлеме.",
+    "en": "The latest engine from the official release. Your discs, career saves and imported cars remain on the headset."
+  },
+  "game.gran-turismo-2.dataRequirement": {
+    "ru": "Для первой установки нужны ваши диски GT2. Дополнительный пак GT4 импортируется отдельно и не входит в обновление APK.",
+    "en": "First installation requires your GT2 discs. The optional GT4 pack is imported separately and is not part of APK updates."
+  },
+  "game.road-rash.subtitle": {
+    "ru": "Скорость без правил",
+    "en": "Speed without rules"
+  },
+  "game.road-rash.description": {
+    "ru": "Обновление Quest-приложения из архива автора. Ваш диск, карта памяти и настройки остаются на месте.",
+    "en": "Update the Quest app from the official archive. Your disc, memory card and settings stay in place."
+  },
+  "game.road-rash.dataRequirement": {
+    "ru": "Для первой установки нужен ваш US-диск Road Rash: Jailbreak. APK не содержит диск и HD-пак.",
+    "en": "First installation requires your US Road Rash: Jailbreak disc. The APK contains neither the disc nor the HD pack."
+  },
+  "game.rdr1.subtitle": {
+    "ru": "Дикий Запад в standalone",
+    "en": "The frontier, standalone"
+  },
+  "game.rdr1.description": {
+    "ru": "Hub собирает VR-версию на шлеме из вашей Android-копии RDR и подписанного пакета автора. Версия оригинальной игры не определяет версию VR-мода.",
+    "en": "Hub builds the VR version on the headset from your Android copy of RDR and the author's signed pack. The base game version does not identify the VR mod version."
+  },
+  "game.rdr1.dataRequirement": {
+    "ru": "Нужна установленная версия Rockstar (Google Play) со всеми дополнительными пакетами. Версия Netflix не поддерживается. Переустановка выполняется только после вашего подтверждения и резервной копии сохранений.",
+    "en": "You need the installed Rockstar (Google Play) edition with all its extra packages. The Netflix edition is not supported. A reinstall happens only after your confirmation and a save backup."
+  },
+  "game.vigilante-8.subtitle": {
+    "ru": "Готовится к выходу",
+    "en": "On the way"
+  },
+  "game.vigilante-8.description": {
+    "ru": "Проект в разработке. Публичный канал обновлений для Quest пока не подключён.",
+    "en": "This project is in development. A public Quest update channel is not connected yet."
+  },
+  "game.syphon-filter-2.subtitle": {
+    "ru": "На задании. В разработке.",
+    "en": "On a mission. In development."
+  },
+  "game.syphon-filter-2.description": {
+    "ru": "Установленную тестовую сборку можно обнаружить и запустить. Публичный канал обновлений ещё не подключён.",
+    "en": "Hub can detect and launch an installed test build. A public update channel is not connected yet."
+  },
+  "game.syphon-filter-2.dataRequirement": {
+    "ru": "Нужны собственные US-диски Syphon Filter 2. Публичного выпуска Quest пока нет.",
+    "en": "Your own US Syphon Filter 2 discs are required. No public Quest release is available yet."
+  },
+  "core.checkPrompt": {
+    "ru": "",
+    "en": "Check for available updates"
+  },
+  "core.sourceUnavailable": {
+    "ru": "",
+    "en": "The update source has not been connected yet"
+  },
+  "core.checking": {
+    "ru": "",
+    "en": "Checking the official release…"
+  },
+  "core.development": {
+    "ru": "",
+    "en": "In development. A public update is not available yet"
+  },
+  "core.sourceOnly": {
+    "en": "Import the matching signing key to apply a signed mod update on this headset. The APK version does not identify the mod version",
+    "ru": "Импортируйте подходящий ключ подписи, чтобы применить подписанное обновление мода на шлеме. Версия APK не определяет версию мода"
+  },
+  "core.notInstalled": {
+    "ru": "",
+    "en": "Not installed · check releases"
+  },
+  "core.installedCheck": {
+    "ru": "",
+    "en": "Installed version detected · check releases"
+  },
+  "core.needsBase": {
+    "ru": "",
+    "en": "Install the mod with your own game files first. Hub can then update its APK"
+  },
+  "core.signatureMismatch": {
+    "ru": "",
+    "en": "The installed build has a different signature. A regular update is unavailable; your game and saves are unchanged"
+  },
+  "core.available": {
+    "ru": "",
+    "en": "An official APK is available. Game files are required separately"
+  },
+  "core.updateBuild": {
+    "ru": "",
+    "en": "A new official APK is available (build {0})"
+  },
+  "core.ahead": {
+    "ru": "",
+    "en": "The installed build is newer than the public release"
+  },
+  "core.current": {
+    "ru": "",
+    "en": "The APK version and build number match the release. Game files are not checked separately"
+  },
+  "core.versionUnknown": {
+    "ru": "",
+    "en": "Inspect the APK: the release and app use different version formats"
+  },
+  "core.update": {
+    "ru": "",
+    "en": "A new official release is available"
+  },
+  "core.inspectBuild": {
+    "ru": "",
+    "en": "The version number matches. Download the APK to verify its build number and signature"
+  },
+  "core.preparingDownload": {
+    "ru": "",
+    "en": "Preparing the download…"
+  },
+  "core.extracting": {
+    "ru": "",
+    "en": "Extracting the APK from the official archive…"
+  },
+  "core.verifying": {
+    "ru": "",
+    "en": "Verifying the app and its signature…"
+  },
+  "core.ready": {
+    "ru": "",
+    "en": "APK verified. Confirm the update in the Quest system installer"
+  },
+  "core.canceled": {
+    "ru": "",
+    "en": "Download canceled. You can start again"
+  },
+  "core.downloadProgress": {
+    "ru": "",
+    "en": "Downloaded {0} of {1} MB"
+  },
+  "core.permissionRequired": {
+    "ru": "",
+    "en": "Allow VR Mods Hub to install apps, then select Install again"
+  },
+  "core.installing": {
+    "ru": "",
+    "en": "Sending the verified APK to the system…"
+  },
+  "core.confirmation": {
+    "ru": "",
+    "en": "Select Confirm to open the system installer"
+  },
+  "core.installed": {
+    "ru": "",
+    "en": "Update installed. You can launch the game"
+  },
+  "core.installCanceled": {
+    "ru": "",
+    "en": "Installation canceled. The APK is saved and can be retried"
+  },
+  "core.permissionGranted": {
+    "ru": "",
+    "en": "Permission granted. Select Install"
+  },
+  "core.readyRecovered": {
+    "ru": "",
+    "en": "The downloaded APK is saved. Its signature will be verified again before installation"
+  },
+  "core.error.catalog": {
+    "ru": "",
+    "en": "The catalog is invalid"
+  },
+  "core.error.modMissing": {
+    "ru": "",
+    "en": "This mod is not in the official catalog"
+  },
+  "core.error.installedSignature": {
+    "ru": "",
+    "en": "The installed APK signature could not be verified"
+  },
+  "core.error.noStableRelease": {
+    "ru": "",
+    "en": "A stable release has not been published yet"
+  },
+  "core.error.assetNotConfigured": {
+    "ru": "",
+    "en": "An update asset has not been configured for this mod yet"
+  },
+  "core.error.ambiguousAsset": {
+    "ru": "",
+    "en": "Several release assets match. The catalog needs to be updated"
+  },
+  "core.error.noCompatibleAsset": {
+    "ru": "",
+    "en": "The latest release has no compatible update asset"
+  },
+  "core.error.unofficialAsset": {
+    "ru": "",
+    "en": "The asset is outside the official repository"
+  },
+  "core.error.unsupportedFormat": {
+    "ru": "",
+    "en": "This release format cannot be installed on the headset yet"
+  },
+  "core.error.assetTooLarge": {
+    "ru": "",
+    "en": "This file size is not supported (maximum 2 GB)"
+  },
+  "core.error.invalidDigest": {
+    "ru": "",
+    "en": "The release checksum is invalid"
+  },
+  "core.error.invalidSize": {
+    "ru": "",
+    "en": "The update size is invalid"
+  },
+  "core.error.storage": {
+    "ru": "",
+    "en": "Not enough space. Free at least {0} MB"
+  },
+  "core.error.clearDownload": {
+    "ru": "",
+    "en": "The previous download could not be cleared"
+  },
+  "core.error.sizeChanged": {
+    "ru": "",
+    "en": "The file size has changed. Check releases again"
+  },
+  "core.error.sizeExceeded": {
+    "ru": "",
+    "en": "The file exceeded its expected size"
+  },
+  "core.error.incompleteDownload": {
+    "ru": "",
+    "en": "The download was interrupted. Please download it again"
+  },
+  "core.error.checksumMismatch": {
+    "ru": "",
+    "en": "The checksum does not match. This file will not be installed"
+  },
+  "core.error.saveApk": {
+    "ru": "",
+    "en": "The APK could not be saved"
+  },
+  "core.error.invalidApk": {
+    "ru": "",
+    "en": "The APK is invalid"
+  },
+  "core.error.wrongPackage": {
+    "ru": "",
+    "en": "This APK belongs to a different app. Installation stopped"
+  },
+  "core.error.newerSystem": {
+    "ru": "",
+    "en": "This update requires a newer Quest system version"
+  },
+  "core.error.downgrade": {
+    "ru": "",
+    "en": "This APK is older than the installed build. Downgrades are blocked"
+  },
+  "core.error.missingSignature": {
+    "ru": "",
+    "en": "The APK has no verifiable signature"
+  },
+  "core.error.untrustedSigner": {
+    "ru": "",
+    "en": "The APK signature does not match the official certificate"
+  },
+  "core.error.firstInstall": {
+    "ru": "",
+    "en": "First installation is not configured yet. Install the official base mod with your game files"
+  },
+  "core.error.installedSignerMismatch": {
+    "ru": "",
+    "en": "The signature differs from the installed build. An update without removal is unavailable; your saves are unchanged"
+  },
+  "core.error.downloadChanged": {
+    "ru": "",
+    "en": "The update file has changed. Download it again"
+  },
+  "core.error.noConfirmation": {
+    "ru": "",
+    "en": "The system did not provide an installation confirmation window"
+  },
+  "core.error.installConflict": {
+    "ru": "",
+    "en": "The package or signature conflicts. The installed game and its saves were not removed"
+  },
+  "core.error.installStorage": {
+    "ru": "",
+    "en": "The system does not have enough space to install this app"
+  },
+  "core.error.incompatible": {
+    "ru": "",
+    "en": "The APK is incompatible with this device"
+  },
+  "core.error.installRejected": {
+    "ru": "",
+    "en": "The system rejected installation (code {0}). You can download the APK again"
+  },
+  "core.error.confirmationClosed": {
+    "ru": "",
+    "en": "The installation window is already closed. Retry installing the APK"
+  },
+  "core.error.launchUnavailable": {
+    "ru": "",
+    "en": "The app is not installed or has no launch activity"
+  },
+  "core.error.unsafeUrl": {
+    "ru": "",
+    "en": "An unsafe download URL was blocked"
+  },
+  "core.error.missingRedirect": {
+    "ru": "",
+    "en": "The server did not provide a download location"
+  },
+  "core.error.rateLimit": {
+    "ru": "",
+    "en": "GitHub has temporarily limited requests. Please try again later"
+  },
+  "core.error.releaseMissing": {
+    "ru": "",
+    "en": "A public release was not found"
+  },
+  "core.error.http": {
+    "ru": "",
+    "en": "The update server returned HTTP {0}"
+  },
+  "core.error.redirects": {
+    "ru": "",
+    "en": "The download redirected too many times"
+  },
+  "core.error.responseTooLarge": {
+    "ru": "",
+    "en": "The server response is too large"
+  },
+  "core.error.offline": {
+    "ru": "",
+    "en": "Cannot connect to GitHub. Check your Wi-Fi connection"
+  },
+  "core.error.timeout": {
+    "ru": "",
+    "en": "The server did not respond in time. Please try again"
+  },
+  "core.error.tls": {
+    "ru": "",
+    "en": "The secure connection to GitHub could not be verified"
+  },
+  "core.error.unexpected": {
+    "ru": "",
+    "en": "The operation failed ({0}). Please try again"
+  },
+  "core.error.archiveEntries": {
+    "ru": "",
+    "en": "The archive contains too many files"
+  },
+  "core.error.archiveAmbiguous": {
+    "ru": "",
+    "en": "The archive contains several matching APK files"
+  },
+  "core.error.archivePath": {
+    "ru": "",
+    "en": "The APK path inside the archive is invalid"
+  },
+  "core.error.archiveSize": {
+    "ru": "",
+    "en": "The extracted archive is too large"
+  },
+  "core.error.archiveMissing": {
+    "ru": "",
+    "en": "The configured APK was not found in the archive"
+  },
+  "boost.notice": {
+    "ru": "",
+    "en": "Levels apply to the whole headset until you restore them or restart. Higher performance increases heat and battery use. These are settings, not measured clock speeds or FPS."
+  },
+  "boost.setupRequired": {
+    "ru": "",
+    "en": "Connect local ADB debugging to control CPU and GPU."
+  },
+  "boost.shellDenied": {
+    "ru": "",
+    "en": "ADB did not provide the required shell access (uid 2000)."
+  },
+  "boost.connected": {
+    "ru": "",
+    "en": "Local debugging connected. Shell access confirmed."
+  },
+  "boost.unknownProfile": {
+    "ru": "",
+    "en": "Unknown performance profile."
+  },
+  "boost.unsupportedDevice": {
+    "ru": "",
+    "en": "Profiles are available on Quest 2, Quest Pro, Quest 3 and Quest 3S only."
+  },
+  "boost.thermal": {
+    "ru": "",
+    "en": "The headset is warm. Let it cool before applying a profile."
+  },
+  "boost.changedOutside": {
+    "ru": "",
+    "en": "Another app changed the settings, or an operation was interrupted. Restore first, then choose a profile again."
+  },
+  "boost.saveFailed": {
+    "ru": "",
+    "en": "Could not save settings for restoration."
+  },
+  "boost.changedDuringApply": {
+    "ru": "",
+    "en": "Another app changed the settings at the same time."
+  },
+  "boost.notConfirmed": {
+    "ru": "",
+    "en": "Horizon OS did not confirm the requested CPU/GPU levels."
+  },
+  "boost.journalPending": {
+    "ru": "",
+    "en": "Levels were written. The restoration journal retains the transition state."
+  },
+  "boost.applied": {
+    "ru": "",
+    "en": "CPU {cpu} / GPU {gpu} requested. Restoration is available."
+  },
+  "boost.nothingToRestore": {
+    "ru": "",
+    "en": "There is no saved profile. Current settings were left unchanged."
+  },
+  "boost.restoreNotConfirmed": {
+    "ru": "",
+    "en": "Horizon OS did not confirm restoration. Reconnect and try again."
+  },
+  "boost.restoreSaveFailed": {
+    "ru": "",
+    "en": "Could not finish the restoration journal."
+  },
+  "boost.restoredWithExternal": {
+    "ru": "",
+    "en": "Our settings were restored. Changes made by another app were preserved."
+  },
+  "boost.restored": {
+    "ru": "",
+    "en": "Previous CPU/GPU settings restored."
+  },
+  "boost.snapshotFailed": {
+    "ru": "",
+    "en": "Could not read the Quest performance settings."
+  },
+  "boost.invalidLevel": {
+    "ru": "",
+    "en": "Unknown CPU/GPU setting format. No further changes were made."
+  },
+  "boost.bootStateFailed": {
+    "ru": "",
+    "en": "Could not update the saved state after restarting."
+  },
+  "boost.connectUnavailable": {
+    "ru": "",
+    "en": "Local ADB on port 5555 is unavailable. Set up debugging first."
+  },
+  "boost.timeout": {
+    "ru": "",
+    "en": "ADB did not respond. Accept the debugging prompt in the headset and reconnect."
+  },
+  "boost.error": {
+    "ru": "",
+    "en": "Could not change CPU/GPU settings."
+  },
+  "notification.channel": {
+    "ru": "",
+    "en": "Mod updates"
+  },
+  "notification.channelDescription": {
+    "ru": "",
+    "en": "APK downloads and installation confirmation"
+  },
+  "notification.title": {
+    "ru": "",
+    "en": "Mod update"
+  },
+  "notification.preparing": {
+    "ru": "",
+    "en": "Preparing the file…"
+  },
+  "notification.downloading": {
+    "ru": "",
+    "en": "Downloading a mod"
+  },
+  "notification.progress": {
+    "ru": "",
+    "en": "Downloaded"
+  },
+  "notification.confirmTitle": {
+    "ru": "",
+    "en": "Confirm the mod installation"
+  },
+  "notification.confirmBody": {
+    "ru": "",
+    "en": "Open the Quest system installer"
+  },
+  "personal.title": {
+    "ru": "Обновления личных сборок",
+    "en": "Personal mod updates"
+  },
+  "personal.importKey": {
+    "ru": "Импортировать ключ подписи",
+    "en": "Import signing key"
+  },
+  "personal.import": {
+    "ru": "Импортировать",
+    "en": "Import"
+  },
+  "personal.importPack": {
+    "ru": "Выбрать файл обновления",
+    "en": "Choose update file"
+  },
+  "personal.keyHelp": {
+    "ru": "Выберите ключ JKS или PKCS12, которым подписана установленная игра. Hub проверит соответствие и сохранит ключ на шлеме в зашифрованном виде.",
+    "en": "Choose the JKS or PKCS12 key used to sign this installed game. Hub verifies the match and stores the key encrypted on this headset."
+  },
+  "personal.password": {
+    "ru": "Пароль хранилища ключей",
+    "en": "Keystore password"
+  },
+  "personal.keyPasswordHint": {
+    "ru": "Пароль ключа (оставьте пустым, если совпадает)",
+    "en": "Key password (leave empty if the same)"
+  },
+  "personal.keyPassword": {
+    "ru": "Неверный пароль ключа или повреждённый файл ключа.",
+    "en": "The key password is incorrect, or the key file is damaged."
+  },
+  "personal.unsupportedKey": {
+    "ru": "Алгоритм этого ключа подписи не поддерживается.",
+    "en": "This signing key uses an unsupported algorithm."
+  },
+  "personal.importingKey": {
+    "ru": "Проверяем и защищаем ключ подписи…",
+    "en": "Checking and protecting your signing key…"
+  },
+  "personal.keyImported": {
+    "ru": "Подходящий ключ подписи сохранён на этом шлеме.",
+    "en": "Matching signing key saved on this headset."
+  },
+  "personal.readingPack": {
+    "ru": "Читаем обновление мода…",
+    "en": "Reading the mod update…"
+  },
+  "personal.verifying": {
+    "ru": "Проверяем автора и сборку игры…",
+    "en": "Verifying the author and your game build…"
+  },
+  "personal.building": {
+    "ru": "Собираем обновление мода на шлеме…",
+    "en": "Building the mod update on your headset…"
+  },
+  "personal.signing": {
+    "ru": "Подписываем обновление вашим ключом…",
+    "en": "Signing the update with your own key…"
+  },
+  "personal.prepared": {
+    "ru": "Подготовка завершена. Проверьте статус обновления ниже.",
+    "en": "Preparation finished. Check the update status below."
+  },
+  "personal.unsupportedBase": {
+    "ru": "Этот пакет обновления не поддерживает установленную сборку игры.",
+    "en": "This game build is not supported by the update pack."
+  },
+  "personal.storage": {
+    "ru": "Недостаточно места для подготовки обновления. Освободите место и повторите попытку.",
+    "en": "Not enough free space to prepare this update. Free some space and try again."
+  },
+  "personal.baseMismatch": {
+    "ru": "Обновление предназначено для другой сборки игры. Установленная игра не изменена.",
+    "en": "This update was made for a different game build. Your installed game has not changed."
+  },
+  "personal.revisionOlder": {
+    "ru": "Это обновление старее установленного мода.",
+    "en": "This update is older than the installed mod."
+  },
+  "personal.invalidPack": {
+    "ru": "Файл обновления недопустим, повреждён или слишком велик.",
+    "en": "The update file is invalid, damaged, or too large."
+  },
+  "personal.badPayload": {
+    "ru": "Файлы мода не прошли проверку целостности. Скачайте обновление заново.",
+    "en": "The mod files failed their integrity check. Download the update again."
+  },
+  "personal.signingFailed": {
+    "ru": "Подготовленный APK не прошёл проверку подписи.",
+    "en": "The prepared APK failed its signature check."
+  },
+  "personal.untrustedPack": {
+    "ru": "Обновление не подписано доверенным автором модов.",
+    "en": "This update is not signed by a trusted mod author."
+  },
+  "personal.canceled": {
+    "ru": "Подготовка отменена. Установленная игра не изменена.",
+    "en": "Preparation canceled. Your installed game has not changed."
+  },
+  "personal.invalidKeyFile": {
+    "ru": "Этот файл не является поддерживаемым ключом подписи JKS или PKCS12.",
+    "en": "This is not a supported JKS or PKCS12 signing key."
+  },
+  "personal.keyStoreFailed": {
+    "ru": "Не удалось безопасно сохранить ключ подписи.",
+    "en": "The signing key could not be saved securely."
+  },
+  "personal.keyRequired": {
+    "ru": "Сначала импортируйте ключ, которым подписана установленная игра.",
+    "en": "Import the signing key used for your installed game first."
+  },
+  "personal.keyMismatch": {
+    "ru": "Ключ не соответствует установленной игре. Попросите исходный ключ у создателя этой сборки.",
+    "en": "This key does not match the installed game. Ask the person who built it for the original key."
+  },
+  "personal.wrongPassword": {
+    "ru": "Неверный пароль или повреждённый файл ключа.",
+    "en": "The password is incorrect, or the key file is damaged."
+  },
+  "personal.failed": {
+    "ru": "Не удалось подготовить обновление. Установленная игра не изменена.",
+    "en": "The update could not be prepared. Your installed game has not changed."
+  },
+  "personal.stageFailed": {
+    "ru": "Приложение занято. Дождитесь завершения текущей операции и повторите подготовку.",
+    "en": "The updater is busy. Try preparing the update again when it finishes."
+  },
+  "personal.installFirst": {
+    "ru": "Установите свою сборку игры, прежде чем импортировать её обновление.",
+    "en": "Install your personal game build before importing its update."
+  },
+  "personal.pickerUnavailable": {
+    "ru": "Системный выбор файлов недоступен. Откройте приложение «Файлы» и повторите попытку.",
+    "en": "The system file picker is unavailable. Open the Files app and try again."
+  },
+  "personal.explanation": {
+    "ru": "Один раз импортируйте свой ключ подписи, затем откройте подписанное автором обновление .vrmod. Hub соберёт и подпишет обновление на шлеме, сохранив установленную игру и сохранения.",
+    "en": "Import your existing signing key once, then open a signed .vrmod update from the author. Hub builds and signs the update here, keeping the installed game and its saves."
+  },
+  "personal.noKeyHelp": {
+    "ru": "Для сборки, скачанной у другого человека, нужен ключ её подписи. Hub не может восстановить закрытый ключ из APK.",
+    "en": "A build downloaded from someone else needs that build’s signing key. Hub cannot recover a private key from an APK."
+  },
+  "personal.keyReady": {
+    "ru": "Подходящий ключ сохранён",
+    "en": "Matching key saved"
+  },
+  "personal.cancel": {
+    "ru": "Отменить подготовку",
+    "en": "Cancel preparation"
+  },
+  "personal.authorUpdate": {
+    "ru": "Подписанное обновление мода",
+    "en": "Signed mod update"
+  },
+  "personal.about": {
+    "ru": "Vice City, San Andreas и RDR1 могут использовать личные ключи подписи. После импорта подходящего ключа Hub может применять подписанные пакеты модов на шлеме. Автор должен выпустить пакет именно для вашей базовой сборки.",
+    "en": "Vice City, San Andreas and RDR1 can use personal signing keys. Hub can apply signed mod packs on the headset after importing the matching key. The author must publish a pack for your exact base build."
+  },
+  "personal.knownVersion": {
+    "ru": "VR-мод {version}",
+    "en": "VR mod {version}"
+  },
+  "updates.resume": {
+    "ru": "Продолжить загрузку",
+    "en": "Resume download"
+  },
+  "updates.discard": {
+    "ru": "Удалить скачанное обновление",
+    "en": "Remove downloaded update"
+  },
+  "updates.history": {
+    "ru": "История обновлений",
+    "en": "Update history"
+  },
+  "updates.historyEmpty": {
+    "ru": "Попыток обновления пока нет.",
+    "en": "No update attempts yet."
+  },
+  "performance.gameProfile": {
+    "ru": "Профиль игры",
+    "en": "Game profile"
+  },
+  "performance.gameHelp": {
+    "ru": "Выберите профиль в карточке игры. Hub применит его при запуске игры и восстановит прежние настройки, когда вы выйдете из неё.",
+    "en": "Choose a profile in a game’s details. Hub applies it when launching the game and restores the previous settings when you leave it."
+  },
+  "performance.wirelessHelp": {
+    "ru": "На поддерживаемой прошивке Quest откройте настройки разработчика, включите беспроводную отладку и выберите сопряжение по коду. Введите порт и шестизначный код в Hub, затем подключитесь через отдельный порт соединения.",
+    "en": "On supported Quest firmware, open Developer settings, enable Wireless debugging, and choose Pair device with pairing code. Enter its port and six-digit code in Hub, then connect using the separate connection port."
+  },
+  "performance.wirelessLimit": {
+    "ru": "Если прошивка скрывает беспроводную отладку, для первого доступа к ADB нужен совместимый Android-телефон с USB OTG или ПК. После перезагрузки доступ может потребоваться включить снова.",
+    "en": "If your firmware hides Wireless debugging, initial ADB access needs a compatible Android phone with USB OTG or a PC. After a restart, access may need to be enabled again."
+  },
+  "performance.adbIndependent": {
+    "ru": "Для обновления APK доступ к ADB не нужен.",
+    "en": "APK updates do not require ADB access."
+  },
+  "performance.pair": {
+    "ru": "Сопрячь по коду",
+    "en": "Pair with code"
+  },
+  "performance.connectPort": {
+    "ru": "Подключиться к порту",
+    "en": "Connect to port"
+  },
+  "performance.findPorts": {
+    "ru": "Найти порты",
+    "en": "Find ports"
+  },
+  "performance.developerSettings": {
+    "ru": "Настройки разработчика",
+    "en": "Developer settings"
+  },
+  "performance.stopGame": {
+    "ru": "Остановить профиль игры",
+    "en": "Stop game profile"
+  },
+  "performance.migrateRdr": {
+    "ru": "Заменить старый бустер RDR",
+    "en": "Replace old RDR booster"
+  },
+  "performance.activeGame": {
+    "ru": "Профиль игры: {profile}",
+    "en": "Game profile: {profile}"
+  },
+  "performance.transport": {
+    "ru": "Соединение: {transport}",
+    "en": "Connection: {transport}"
+  },
+  "common.cancel": {
+    "ru": "Отмена",
+    "en": "Cancel"
+  },
+  "boost.wirelessUnsupported": {
+    "ru": "Беспроводное сопряжение требует Android 11 или новее.",
+    "en": "Wireless pairing requires Android 11 or newer."
+  },
+  "boost.paired": {
+    "ru": "Сопряжение завершено. Подключитесь через отдельный порт на странице беспроводной отладки.",
+    "en": "Pairing completed. Connect using the separate port on the Wireless debugging page."
+  },
+  "boost.pairingFailed": {
+    "ru": "Сопряжение не удалось. Оставьте окно с кодом открытым и проверьте его порт и шестизначный код.",
+    "en": "Pairing failed. Keep the pairing-code dialog open and check its port and six-digit code."
+  },
+  "boost.wirelessConnected": {
+    "ru": "Установлено зашифрованное локальное соединение отладки. Доступ к оболочке подтверждён.",
+    "en": "Encrypted local debugging connected. Shell access confirmed."
+  },
+  "boost.wirelessConnectFailed": {
+    "ru": "Беспроводное подключение не удалось. Включите беспроводную отладку и используйте порт соединения, а не сопряжения.",
+    "en": "Wireless connection failed. Enable wireless debugging and use its connection port, not the pairing port."
+  },
+  "boost.wirelessDiscovered": {
+    "ru": "Локальный поиск завершён. Можно также вручную ввести порты со страницы беспроводной отладки.",
+    "en": "Local discovery completed. You can also enter the ports shown in Wireless debugging manually."
+  },
+  "boost.wirelessDiscoveryFailed": {
+    "ru": "Локальная служба беспроводной отладки не найдена. Введите порт со страницы беспроводной отладки вручную.",
+    "en": "No local wireless service could be discovered. Enter the port from Wireless debugging manually."
+  },
+  "boost.legacyRdrActive": {
+    "ru": "Старый бустер RDR работает. Перед включением профиля игры Hub выполните отдельный переход со старого бустера.",
+    "en": "The existing RDR booster is running. Use the explicit migration action before enabling a Hub game profile."
+  },
+  "boost.gameDefault": {
+    "ru": "Игра будет использовать обычные настройки производительности.",
+    "en": "The game will use its normal performance settings."
+  },
+  "boost.rdrQuest3Only": {
+    "ru": "Профиль запросов RDR доступен только на Quest 3 и Quest 3S.",
+    "en": "The RDR request profile is available on Quest 3 and Quest 3S only."
+  },
+  "boost.gameStartFailed": {
+    "ru": "Не удалось запустить профиль игры. Подключитесь заново и восстановите настройки перед повторной попыткой.",
+    "en": "The game profile could not start. Reconnect and restore before trying again."
+  },
+  "boost.gamePrepared": {
+    "ru": "Профиль игры готов. Прежние настройки восстановятся при выходе из игры или её приостановке.",
+    "en": "Game profile is ready. It restores previous settings when the game exits or pauses."
+  },
+  "boost.gameStopped": {
+    "ru": "Профиль игры остановлен, прежние настройки восстановлены.",
+    "en": "Game profile stopped and its settings restored."
+  },
+  "boost.rdrMigrationFailed": {
+    "ru": "Не удалось безопасно остановить старый помощник RDR. Профиль Hub не запущен.",
+    "en": "The old RDR helper could not be stopped safely. No Hub profile was started."
+  },
+  "boost.rdrMigrated": {
+    "ru": "Старый помощник RDR остановлен. Выберите профиль RDR и запустите игру из Hub.",
+    "en": "The legacy RDR helper is stopped. Select the RDR game profile and launch the game from Hub."
+  },
+  "boost.gameRestoreFailed": {
+    "ru": "Восстановление настроек профиля игры не подтверждено. Подключитесь заново и повторите восстановление.",
+    "en": "The game profile has not confirmed restoration. Reconnect and restore again."
+  },
+  "boost.uiBusy": {
+    "ru": "Дождитесь завершения текущей операции с производительностью.",
+    "en": "Wait for the current performance action to finish."
+  },
+  "boost.uiPairPort": {
+    "ru": "Порт сопряжения",
+    "en": "Pairing port"
+  },
+  "boost.uiPairCode": {
+    "ru": "Шестизначный код сопряжения",
+    "en": "Six-digit pairing code"
+  },
+  "boost.uiPairTitle": {
+    "ru": "Сопряжение для беспроводной отладки",
+    "en": "Pair wireless debugging"
+  },
+  "boost.uiPairHelp": {
+    "ru": "Оставьте системное окно с кодом открытым. Введите здесь его порт и код. Порт соединения отличается.",
+    "en": "Keep the system pairing-code dialog open. Enter its port and code here. The connection port is different."
+  },
+  "boost.uiCancel": {
+    "ru": "Отмена",
+    "en": "Cancel"
+  },
+  "boost.uiPair": {
+    "ru": "Сопрячь",
+    "en": "Pair"
+  },
+  "boost.uiCodeInvalid": {
+    "ru": "Введите ровно шесть цифр",
+    "en": "Enter exactly six digits"
+  },
+  "boost.uiConnectPort": {
+    "ru": "Порт соединения",
+    "en": "Connection port"
+  },
+  "boost.uiConnectTitle": {
+    "ru": "Подключение беспроводной отладки",
+    "en": "Connect wireless debugging"
+  },
+  "boost.uiConnectHelp": {
+    "ru": "Используйте порт на главной странице беспроводной отладки, а не в окне кода сопряжения.",
+    "en": "Use the port on the main Wireless debugging page, not the pairing-code dialog."
+  },
+  "boost.uiConnect": {
+    "ru": "Подключить",
+    "en": "Connect"
+  },
+  "boost.uiDiscoveryEmpty": {
+    "ru": "Локальные порты не найдены. Включите беспроводную отладку или введите её порт вручную.",
+    "en": "No local ports found. Enable Wireless debugging, or enter its port manually."
+  },
+  "boost.uiDiscoveryTitle": {
+    "ru": "Локальные порты отладки",
+    "en": "Local debugging ports"
+  },
+  "boost.uiProfileDefault": {
+    "ru": "Настройки игры",
+    "en": "Use game settings"
+  },
+  "boost.uiProfileBalanced": {
+    "ru": "Баланс — CPU 4 / GPU 3",
+    "en": "Balanced — CPU 4 / GPU 3"
+  },
+  "boost.uiProfileHigh": {
+    "ru": "Производительность — CPU 5 / GPU 5",
+    "en": "Performance — CPU 5 / GPU 5"
+  },
+  "boost.uiProfileRdr": {
+    "ru": "Запросы RDR — CPU до 8 / GPU до 7",
+    "en": "RDR requests — CPU up to 8 / GPU up to 7"
+  },
+  "boost.uiProfileTitle": {
+    "ru": "Профиль для этой игры",
+    "en": "Profile for this game"
+  },
+  "boost.uiSave": {
+    "ru": "Сохранить",
+    "en": "Save"
+  },
+  "boost.uiProfileSaved": {
+    "ru": "Профиль сохранён. Он применяется при запуске этой игры из Hub.",
+    "en": "Profile saved. It is applied when you launch this game from Hub."
+  },
+  "boost.uiMigrateTitle": {
+    "ru": "Использовать Hub для ускорения RDR",
+    "en": "Use Hub for RDR boost"
+  },
+  "boost.uiMigrateHelp": {
+    "ru": "Остановить известный старый помощник RDR и дать ему восстановить прежние настройки? Файл останется на шлеме. Затем выберите профиль RDR и запустите игру из Hub.",
+    "en": "Stop the known legacy RDR helper and let it restore its settings? The file stays on the headset. Then select the RDR profile and launch the game from Hub."
+  },
+  "boost.uiMigrate": {
+    "ru": "Остановить старый помощник",
+    "en": "Stop legacy helper"
+  },
+  "boost.uiSettingsMissing": {
+    "ru": "Не удалось открыть настройки Android на этом шлеме.",
+    "en": "Android settings could not be opened on this headset."
+  },
+  "boost.uiPortInvalid": {
+    "ru": "Введите порт от 1024 до 65535",
+    "en": "Enter a port from 1024 to 65535"
+  },
+  "personal.downloading": {
+    "en": "Downloading the signed mod update…",
+    "ru": "Скачиваем подписанное обновление мода…"
+  },
+  "personal.chooseVariant": {
+    "en": "Choose your game build",
+    "ru": "Выберите сборку игры"
+  },
+  "personal.download": {
+    "en": "Download signed update",
+    "ru": "Скачать подписанное обновление"
+  },
+  "personal.releaseAvailable": {
+    "en": "The author has published an update pack. Compatibility is checked before installation.",
+    "ru": "Автор опубликовал пакет обновления. Совместимость проверяется до установки."
+  },
+  "personal.noRelease": {
+    "en": "No signed update pack has been published yet. You can open a file supplied by the author.",
+    "ru": "Подписанный пакет обновления ещё не опубликован. Можно открыть файл, предоставленный автором."
+  },
+  "core.personalAvailable": {
+    "en": "An official mod update package is published. Its author signature and compatibility will be verified before it is applied",
+    "ru": "Опубликован официальный пакет обновления мода. Перед применением будут проверены подпись автора и совместимость"
+  },
+  "core.personalNotPublished": {
+    "en": "No public signed update package has been published for this mod yet",
+    "ru": "Для этого мода ещё не опубликован общедоступный подписанный пакет обновления"
+  },
+  "game.invalidPack": {
+    "ru": "Пакет мода повреждён или неверен. Ничего не изменено",
+    "en": "The mod pack is invalid or damaged. Nothing was changed"
+  },
+  "game.untrustedPack": {
+    "ru": "Пакет мода не подписан доверенным автором. Ничего не изменено",
+    "en": "The mod pack is not signed by a trusted author. Nothing was changed"
+  },
+  "game.hubTooOld": {
+    "ru": "Для этого пакета нужна более новая версия VR Mods Hub. Сначала обновите Hub",
+    "en": "This mod pack needs a newer VR Mods Hub. Update the Hub first"
+  },
+  "game.rollback": {
+    "ru": "Этот пакет старее установленной VR-сборки. Откат заблокирован",
+    "en": "This mod pack is older than the installed VR build. Downgrades are blocked"
+  },
+  "game.alreadyInstalled": {
+    "ru": "Эта VR-сборка уже установлена",
+    "en": "This VR build is already installed"
+  },
+  "game.unsupportedInstall": {
+    "ru": "Установленная сборка игры здесь не поддерживается. Используйте набор для ПК",
+    "en": "This installed game build is not supported here. Use the PC kit"
+  },
+  "game.contentMismatch": {
+    "ru": "Файлы игры отличаются от ожидаемых файлов Rockstar. Ничего не удалено",
+    "en": "The game files differ from the expected Rockstar files. Nothing was removed"
+  },
+  "game.engineMismatch": {
+    "ru": "Движок игры отличается от поддерживаемой версии. Ничего не удалено",
+    "en": "The game engine differs from the supported version. Nothing was removed"
+  },
+  "game.fillMismatch": {
+    "ru": "Пересобранная библиотека мода не прошла проверку. Ничего не удалено",
+    "en": "The rebuilt mod library did not verify. Nothing was removed"
+  },
+  "game.deltaMismatch": {
+    "ru": "Не удалось преобразовать манифест игры. Ничего не удалено",
+    "en": "The game manifest could not be converted. Nothing was removed"
+  },
+  "game.signingFailed": {
+    "ru": "Не удалось подписать или проверить файлы VR-игры",
+    "en": "Signing or verifying the VR game files failed"
+  },
+  "game.storage": {
+    "ru": "Недостаточно места или файл не удалось записать",
+    "en": "Not enough storage space, or a file could not be written"
+  },
+  "game.netflix": {
+    "ru": "Версия RDR от Netflix не поддерживается. Используйте версию Rockstar / Google Play",
+    "en": "The Netflix edition of RDR is not supported. Use the Rockstar / Google Play edition"
+  },
+  "game.shellUnavailable": {
+    "ru": "Локальное ADB-подключение недоступно. Подключите его на странице «Производительность»",
+    "en": "The local ADB connection is not available. Connect it on the Performance page"
+  },
+  "game.savesChanged": {
+    "ru": "Сохранения изменились во время резервного копирования. Они будут скопированы заново",
+    "en": "The saves changed while they were being backed up. They will be backed up again"
+  },
+  "game.savesNotExported": {
+    "ru": "Экспорт сохранений не найден. Запустите игру до главного меню, выйдите и продолжите",
+    "en": "No exported saves were found. Start the game to the main menu, quit it, then continue"
+  },
+  "game.importNotConfirmed": {
+    "ru": "Импортированные сохранения отличаются от резервной копии. Копия остаётся в Documents/VRModsHub/rdr1-saves",
+    "en": "The imported saves differ from the backup. Your copy stays in Documents/VRModsHub/rdr1-saves"
+  },
+  "game.dataFolderNotGame": {
+    "ru": "Игра не может записывать в свою папку данных: её создало другое приложение или adb. Удалите /sdcard/Android/data/com.rockstargames.rdr/files файловым менеджером или через adb, запустите игру один раз до главного меню и выйдите, не начиная новую игру и не загружая сохранение, затем нажмите «Повторить». Копии сохранений сохранены",
+    "en": "The game cannot write its own data folder: another app or adb created it. Remove /sdcard/Android/data/com.rockstargames.rdr/files with a file manager or adb, start the game once to its main menu and quit without starting a new game or loading a save, then select Retry. Your save copies are kept"
+  },
+  "game.installFailed": {
+    "ru": "Система не установила VR-игру. Собранные файлы сохранены; нажмите «Повторить»",
+    "en": "The system did not install the VR game. The built files are kept; select Retry"
+  },
+  "game.uninstallFailed": {
+    "ru": "Старая игра не удалена. Ничего не потеряно; повторите, когда будете готовы",
+    "en": "The old game was not removed. Nothing was lost; retry when ready"
+  },
+  "game.cancelled": {
+    "ru": "Настройка RDR1 отменена. Игра не изменена",
+    "en": "RDR1 setup was cancelled. Your game was not changed"
+  },
+  "game.busySelfUpdate": {
+    "ru": "Идёт обновление VR Mods Hub. Повторите позже",
+    "en": "A VR Mods Hub update is in progress. Try again later"
+  },
+  "game.busyJob": {
+    "ru": "Выполняется другая задача. Дождитесь её завершения",
+    "en": "Another task is running. Wait until it finishes"
+  },
+  "rdr.title": {
+    "ru": "Настройка RDR1 VR",
+    "en": "RDR1 VR setup"
+  },
+  "rdr.class.stock": {
+    "ru": "Установлена оригинальная игра. Hub может собрать для неё VR-мод прямо на шлеме.",
+    "en": "The original game is installed. Hub can build the VR mod for it on this headset."
+  },
+  "rdr.class.hubKey": {
+    "ru": "VR-мод подписан ключом, который есть у Hub. Обновления ставятся поверх, сохранения остаются.",
+    "en": "The VR mod is signed by a key this Hub holds. Updates install in place and your saves stay."
+  },
+  "rdr.class.foreign": {
+    "ru": "VR-мод установлен с ключом, которого нет у Hub (например, из набора для ПК).",
+    "en": "The VR mod was installed with a key this Hub does not hold (for example from the PC kit)."
+  },
+  "rdr.class.netflix": {
+    "ru": "Версия Netflix не поддерживается. Используйте версию Rockstar / Google Play.",
+    "en": "The Netflix edition is not supported. Use the Rockstar / Google Play edition."
+  },
+  "rdr.class.unsupported": {
+    "ru": "Установленная сборка RDR не поддерживается Hub. Используйте набор для ПК.",
+    "en": "This installed RDR build is not supported by the Hub. Use the PC kit."
+  },
+  "rdr.class.missingParts": {
+    "ru": "В Red Dead Redemption на этом шлеме не хватает части файлов игры: её установили из одного .apk. Установите игру заново со всеми дополнительными пакетами и вернитесь в Hub.",
+    "en": "Red Dead Redemption on this headset is missing part of its game files: it was installed from a single .apk. Install the game again with all its extra packages, then come back to the Hub."
+  },
+  "rdr.class.notInstalled": {
+    "ru": "Сначала установите Red Dead Redemption (версия Rockstar / Google Play) со всеми дополнительными пакетами.",
+    "en": "Install Red Dead Redemption (Rockstar / Google Play edition) with all its extra packages first."
+  },
+  "rdr.release": {
+    "ru": "Опубликована подписанная VR-сборка {version}.",
+    "en": "Signed VR build {version} is published."
+  },
+  "rdr.step.running": {
+    "ru": "Подготовка RDR1 VR…",
+    "en": "Preparing RDR1 VR…"
+  },
+  "rdr.step.preflight": {
+    "ru": "Проверяем установленную игру…",
+    "en": "Checking the installed game…"
+  },
+  "rdr.step.key": {
+    "ru": "Готовим ключ подписи…",
+    "en": "Preparing the signing key…"
+  },
+  "rdr.step.payload": {
+    "ru": "Скачиваем подписанный пакет мода…",
+    "en": "Downloading the signed mod pack…"
+  },
+  "rdr.step.build": {
+    "ru": "Собираем файлы VR-игры…",
+    "en": "Building the VR game files…"
+  },
+  "rdr.step.backup": {
+    "ru": "Копируем сохранения…",
+    "en": "Backing up saves…"
+  },
+  "rdr.step.uninstall": {
+    "ru": "Удаляем старую игру…",
+    "en": "Removing the old game…"
+  },
+  "rdr.step.install": {
+    "ru": "Устанавливаем VR-игру…",
+    "en": "Installing the VR game…"
+  },
+  "rdr.step.verify": {
+    "ru": "Проверяем установку…",
+    "en": "Verifying the installation…"
+  },
+  "rdr.step.restore": {
+    "ru": "Восстанавливаем сохранения…",
+    "en": "Restoring saves…"
+  },
+  "rdr.step.import": {
+    "ru": "Ждём первого запуска игры…",
+    "en": "Waiting for the first game start…"
+  },
+  "rdr.phase.download": {
+    "ru": "Скачиваем подписанный пакет мода…",
+    "en": "Downloading the signed mod pack…"
+  },
+  "rdr.phase.build": {
+    "ru": "Собираем файлы VR-игры…",
+    "en": "Building the VR game files…"
+  },
+  "rdr.progress": {
+    "ru": "{done} из {total} МБ",
+    "en": "{done} of {total} MB"
+  },
+  "rdr.done": {
+    "ru": "RDR1 VR установлена.",
+    "en": "RDR1 VR is installed."
+  },
+  "rdr.stopped": {
+    "ru": "Настройка RDR1 остановлена. Игра не изменена.",
+    "en": "RDR1 setup stopped. Your game was not changed."
+  },
+  "rdr.finishCard": {
+    "ru": "Настройка RDR1 не завершена. Откройте Hub, чтобы продолжить.",
+    "en": "RDR1 setup is not finished. Open Hub to continue."
+  },
+  "rdr.finishHelp": {
+    "ru": "Файлы VR-игры хранятся в {path}, пока настройка не завершится.",
+    "en": "Your VR game files are kept in {path} until setup finishes."
+  },
+  "rdr.savesCopy": {
+    "ru": "Копия сохранений лежит в Documents/VRModsHub/rdr1-saves/{dir}.",
+    "en": "A copy of your saves is in Documents/VRModsHub/rdr1-saves/{dir}."
+  },
+  "rdr.wait.USER_CONFIRM": {
+    "ru": "Подтвердите системное окно, чтобы продолжить.",
+    "en": "Confirm the system dialog to continue."
+  },
+  "rdr.wait.GAME_START_EXPORT": {
+    "ru": "Запустите RDR1, дождитесь главного меню и выйдите, не загружая сохранение, затем нажмите «Продолжить».",
+    "en": "Start RDR1, wait for the main menu and quit without loading a save, then select Continue."
+  },
+  "rdr.wait.GAME_START_IMPORT": {
+    "ru": "Запустите RDR1 один раз, чтобы игра импортировала сохранения, выйдите и нажмите «Продолжить».",
+    "en": "Start RDR1 once so it imports your saves, quit it, then select Continue."
+  },
+  "rdr.wait.GAME_FIRST_START": {
+    "ru": "Запустите Red Dead Redemption один раз и дождитесь главного меню (при первом запуске показываются заставки Rockstar), затем выйдите, не начиная новую игру и не загружая сохранение. Вернитесь сюда и нажмите «Продолжить».",
+    "en": "Start Red Dead Redemption once and wait for its main menu (the first start shows the Rockstar screens), then quit without starting a new game or loading a save. Come back and select Continue."
+  },
+  "rdr.wait.SHELL": {
+    "ru": "Подключите локальный ADB здесь или на странице «Производительность» либо выберите папку сохранений Documents/RDR1VR/saves. Затем нажмите «Повторить».",
+    "en": "Connect local ADB here or on the Performance page, or choose the saves folder Documents/RDR1VR/saves. Then select Retry."
+  },
+  "rdr.wait.SPACE": {
+    "ru": "Освободите место и нажмите «Повторить».",
+    "en": "Free up storage space, then select Retry."
+  },
+  "rdr.wait.RETRY": {
+    "ru": "Последний шаг не завершился. Нажмите «Повторить».",
+    "en": "The last step did not finish. Select Retry."
+  },
+  "rdr.action.install": {
+    "ru": "Установить VR-мод",
+    "en": "Install VR mod"
+  },
+  "rdr.action.update": {
+    "ru": "Обновить VR-мод",
+    "en": "Update VR mod"
+  },
+  "rdr.action.importKey": {
+    "ru": "Импортировать ключ с ПК",
+    "en": "Import PC key"
+  },
+  "rdr.action.migrate": {
+    "ru": "Переустановить с сохранениями",
+    "en": "Reinstall with saves"
+  },
+  "rdr.action.migrateNoSaves": {
+    "ru": "Переустановить без сохранений",
+    "en": "Reinstall without saves"
+  },
+  "rdr.action.confirm": {
+    "ru": "Открыть системное окно",
+    "en": "Open system dialog"
+  },
+  "rdr.action.continue": {
+    "ru": "Продолжить",
+    "en": "Continue"
+  },
+  "rdr.action.retry": {
+    "ru": "Повторить",
+    "en": "Retry"
+  },
+  "rdr.action.cancel": {
+    "ru": "Отменить настройку",
+    "en": "Cancel setup"
+  },
+  "rdr.action.finish": {
+    "ru": "Завершить настройку RDR1",
+    "en": "Finish RDR1 setup"
+  },
+  "rdr.action.open": {
+    "ru": "Идёт настройка",
+    "en": "Setup in progress"
+  },
+  "rdr.badge.finish": {
+    "ru": "Завершите настройку",
+    "en": "Finish setup"
+  },
+  "rdr.badge.running": {
+    "ru": "Идёт настройка",
+    "en": "Setup running"
+  },
+  "rdr.badge.stock": {
+    "ru": "Оригинальная игра",
+    "en": "Original game"
+  },
+  "rdr.badge.hubKey": {
+    "ru": "VR-мод · ключ Hub",
+    "en": "VR mod · Hub key"
+  },
+  "rdr.badge.foreign": {
+    "ru": "VR-мод · другой ключ",
+    "en": "VR mod · other key"
+  },
+  "rdr.badge.unsupported": {
+    "ru": "Не поддерживается",
+    "en": "Not supported"
+  },
+  "rdr.importKeyHelp": {
+    "ru": "Рекомендуется: на ПК запустите инструмент набора send-key-to-headset, чтобы скопировать rdrvr.keystore в Download, затем импортируйте его здесь. Тогда установленный мод обновится поверх, а сохранения останутся.",
+    "en": "Recommended: on your PC run the kit tool send-key-to-headset to copy rdrvr.keystore to Download, then import it here. The installed mod then updates in place and your saves stay."
+  },
+  "rdr.noShell": {
+    "ru": "Для переноса сохранений нужно локальное ADB-подключение со страницы «Производительность». Подключите его, перенесите сохранения набором для ПК (TRANSFER_SAVES) или переустановите без сохранений.",
+    "en": "Moving saves needs the local ADB connection from the Performance page. Connect it first, or move the saves with the PC kit (TRANSFER_SAVES), or reinstall without saves."
+  },
+  "rdr.keyExported": {
+    "ru": "Ключ Hub сохранён в {path}. Сохраните копию; набор для ПК может использовать его через --keystore.",
+    "en": "Your Hub key is saved to {path}. Keep a copy; the PC kit can use it with --keystore."
+  },
+  "rdr.firstInstallWarn": {
+    "ru": "Hub соберёт VR-версию из установленной игры, удалит оригинальную игру и установит VR-сборку. Сохранения оригинальной игры перенести нельзя. Стартовые экраны Rockstar появятся снова. Это займёт около 10-20 минут и потребует около {gib} ГБ свободного места.",
+    "en": "Hub builds the VR version from your installed game, uninstalls the original game and installs the VR build. Saves of the original game cannot be carried over. Rockstar's first-start screens appear again. This takes about 10-20 minutes and needs about {gib} GB of free space."
+  },
+  "rdr.migrateWarn": {
+    "ru": "Hub соберёт VR-версию, сделает копию сохранений (по запросу запустите игру до главного меню и выйдите, не загружая сохранение), добавит их в файлы VR-игры, удалит старую сборку и установит новую. Сохранения берутся через локальный ADB или из папки Documents/RDR1VR/saves. Нужно около {gib} ГБ свободного места.",
+    "en": "Hub builds the VR version, backs up your saves (when asked, start the game to the main menu and quit without loading a save), adds them to the VR game files, uninstalls the old build and installs the new one. The saves come through local ADB or from the folder Documents/RDR1VR/saves. Needs about {gib} GB of free space."
+  },
+  "rdr.waiverWarn": {
+    "ru": "Текущие сохранения НЕ будут перенесены, резервная копия не создаётся. Используйте, только если они вам не нужны.",
+    "en": "Your current saves will NOT be carried over, and no backup is made. Use this only when you do not need them."
+  },
+  "rdr.typeToConfirm": {
+    "ru": "Введите {phrase} для подтверждения",
+    "en": "Type {phrase} to confirm"
+  },
+  "rdr.typedMismatch": {
+    "ru": "Введённое подтверждение не совпадает. Ничего не запущено.",
+    "en": "The typed confirmation does not match. Nothing was started."
+  },
+  "rdr.cancelRefused": {
+    "ru": "Старая игра уже удалена. Завершите настройку вместо отмены.",
+    "en": "The old game is already removed. Finish the setup instead of cancelling it."
+  },
+  "rdr.start": {
+    "ru": "Начать",
+    "en": "Start"
+  },
+  "hub.updateTitle": {
+    "ru": "Доступна VR Mods Hub {version}",
+    "en": "VR Mods Hub {version} is available"
+  },
+  "hub.download": {
+    "ru": "Скачать обновление Hub",
+    "en": "Download Hub update"
+  },
+  "hub.install": {
+    "ru": "Установить обновление Hub",
+    "en": "Install Hub update"
+  },
+  "hub.confirm": {
+    "ru": "Подтвердить обновление Hub",
+    "en": "Confirm Hub update"
+  },
+  "notification.gameTitle": {
+    "ru": "Настройка RDR1 VR",
+    "en": "RDR1 VR setup"
+  },
+  "notification.gameResume": {
+    "ru": "Настройка RDR1 не завершена. Откройте Hub, чтобы продолжить.",
+    "en": "RDR1 setup is not finished. Open Hub to continue."
+  },
+  "notification.selfUpdatedTitle": {
+    "ru": "VR Mods Hub обновлён",
+    "en": "VR Mods Hub updated"
+  },
+  "notification.selfUpdatedBody": {
+    "ru": "Установлена версия {version}",
+    "en": "Version {version} is installed"
+  },
+  "personal.passwordNeeded": {
+    "ru": "Для этого файла ключа нужен пароль.",
+    "en": "This key file needs its password."
+  },
+  "game.stopped": {
+    "ru": "Настройка RDR1 остановлена. Собранные файлы игры и копии сохранений оставлены",
+    "en": "RDR1 setup was stopped. The built game files and save copies were kept"
+  },
+  "rdr.action.stop": {
+    "ru": "Остановить, сохранив файлы",
+    "en": "Stop setup, keep files"
+  },
+  "rdr.stopWarn": {
+    "ru": "Используйте это, только если настройку не удаётся завершить. Hub остановит настройку и оставит файлы VR-игры в {path} и копии сохранений. Ничего не удаляется; с ПК файлы можно установить командой adb install-multiple.",
+    "en": "Use this only when setup cannot finish. Hub stops the setup and keeps the VR game files in {path} and your save copies. Nothing is deleted; a PC can install the files with adb install-multiple."
+  },
+  "rdr.stoppedKept": {
+    "ru": "Настройка остановлена. Файлы VR-игры остаются в {path}, копия сохранений — в Documents/VRModsHub/rdr1-saves. С ПК установите все .apk из этой папки командой adb install-multiple.",
+    "en": "Setup was stopped. The VR game files stay in {path} and your save copy in Documents/VRModsHub/rdr1-saves. From a PC, install all .apk files of that folder with adb install-multiple."
+  },
+  "rdr.keepAllApks": {
+    "ru": "Не устанавливайте отдельный .apk из этой папки: игра работает, только если все они установлены вместе.",
+    "en": "Do not install a single .apk from that folder: the game works only with all of them installed together."
+  },
+  "rdr.spaceShort": {
+    "ru": "Не хватает свободного места: нужно около {need} ГБ, на шлеме свободно {free} ГБ. Освободите место (например, удалите игру, в которую не играете) и вернитесь в Hub.",
+    "en": "Not enough free space: this needs about {need} GB free, the headset has {free} GB. Free up space (for example, uninstall a game you do not play), then come back to the Hub."
+  },
+  "rdr.spaceRetry": {
+    "ru": "Не хватает свободного места: нужно около {need} ГБ, на шлеме свободно {free} ГБ. Освободите место и нажмите «Повторить».",
+    "en": "Not enough free space: about {need} GB is needed, the headset has {free} GB free. Free up space, then select Retry."
+  },
+  "rdr.spaceStart": {
+    "ru": "Не хватает свободного места: нужно около {need} ГБ, на шлеме свободно {free} ГБ. Освободите место и запустите снова.",
+    "en": "Not enough free space: about {need} GB is needed, the headset has {free} GB free. Free up space, then start again."
+  },
+  "rdr.confirmLost": {
+    "ru": "Системное окно закрыто. Нажмите «Повторить», чтобы открыть его снова.",
+    "en": "The system dialog was closed. Select Retry to open it again."
+  },
+  "rdr.source.shellOk": {
+    "ru": "Локальный ADB подключён. Hub переносит через него сохранения и настройки VR.",
+    "en": "Local ADB is connected. Hub moves your saves and VR settings through it."
+  },
+  "rdr.source.noShell": {
+    "ru": "Локальный ADB не подключён. Подключите его здесь (рекомендуется) или выберите папку сохранений Documents/RDR1VR/saves, которую VR-мод записывает при каждом запуске игры.",
+    "en": "Local ADB is not connected. Connect it here (recommended), or choose the saves folder Documents/RDR1VR/saves that the VR mod writes at every game start."
+  },
+  "rdr.source.pairHelp": {
+    "ru": "Откройте настройки разработчика, включите беспроводную отладку и выберите сопряжение по коду. Здесь нажмите «Сопрячь по коду» и введите этот порт и код. Затем нажмите «Подключиться к порту» и введите порт со страницы беспроводной отладки.",
+    "en": "Open Developer settings, turn on Wireless debugging and choose Pair device with pairing code. Select Pair with code here and enter that port and code. Then select Connect to port and enter the port shown on the Wireless debugging page."
+  },
+  "rdr.action.pickSaves": {
+    "ru": "Выбрать папку сохранений",
+    "en": "Choose saves folder"
+  },
+  "rdr.source.folderOk": {
+    "ru": "Папка сохранений: сохранений — {count}, записано {time}.",
+    "en": "Saves folder: {count} saves, written {time}."
+  },
+  "rdr.source.folderEmpty": {
+    "ru": "В этой папке нет списка сохранений от VR-мода. Запустите игру один раз с VR-модом, который записывает Documents/RDR1VR/saves, выйдите и выберите эту папку снова. Для старых VR-модов нужен ADB.",
+    "en": "This folder has no save list from the VR mod. Start the game once with a VR mod that writes Documents/RDR1VR/saves, quit, and choose that folder again. Older VR mods need ADB."
+  },
+  "rdr.wait.SAVES_FOLDER": {
+    "ru": "Запустите RDR1, дождитесь главного меню и выйдите, не загружая сохранение. Затем нажмите «Продолжить» или снова выберите папку Documents/RDR1VR/saves.",
+    "en": "Start RDR1, wait for the main menu and quit without loading a save. Then select Continue, or choose the folder Documents/RDR1VR/saves again."
+  },
+  "rdr.wait.GAME_START_IMPORT_FOLDER": {
+    "ru": "Запустите RDR1 один раз и дождитесь главного меню. При этом запуске игра импортирует ваши сохранения. Выйдите и нажмите «Продолжить».",
+    "en": "Start RDR1 once and wait for its main menu. It imports your saves at that start. Quit, then select Continue."
+  },
+  "rdr.step.pack": {
+    "ru": "Добавление сохранений в файлы VR-игры…",
+    "en": "Adding your saves to the VR game files…"
+  },
+  "game.savesSourceMissing": {
+    "ru": "Сначала подключите локальный ADB или выберите папку сохранений",
+    "en": "Connect local ADB or choose the saves folder first"
+  },
+  "game.savesNeedShell": {
+    "ru": "Эта VR-сборка не может взять сохранения из папки. Подключите локальный ADB, чтобы перенести сохранения",
+    "en": "This VR build cannot take saves from the folder. Connect local ADB to move your saves"
+  },
+  "game.savesFolderInvalid": {
+    "ru": "Папку сохранений не удалось прочитать, или её файлы не совпадают со списком сохранений. Запустите игру один раз, выйдите и снова выберите Documents/RDR1VR/saves",
+    "en": "The saves folder could not be read or its files do not match the save list. Start the game once, quit, and choose Documents/RDR1VR/saves again"
+  },
+  "rdr.phase.pack": {
+    "ru": "Добавление сохранений в файлы VR-игры…",
+    "en": "Adding your saves to the VR game files…"
+  },
+  "rdr.confirmOpened": {
+    "ru": "Окно установки Quest открыто. Подтвердите его один раз - дальше игра установится сама (до нескольких минут).",
+    "en": "The Quest install dialog is open. Confirm it once - after that the game installs by itself (up to a few minutes)."
+  },
+  "wiz.title": {
+    "ru": "Подключение шлема",
+    "en": "Connect this headset"
+  },
+  "wiz.why": {
+    "ru": "Для переноса сохранений и разгона GPU нужно отладочное подключение к этому шлему. Оно настраивается здесь один раз, примерно за минуту.",
+    "en": "Moving the saves and the GPU boost need a debugging connection to this headset. It is set up here once, in about a minute."
+  },
+  "wiz.codeHint": {
+    "ru": "6 цифр из окна сопряжения",
+    "en": "6 digits from the pairing window"
+  },
+  "wiz.close": {
+    "ru": "Закрыть",
+    "en": "Close"
+  },
+  "wiz.openSettings": {
+    "ru": "Открыть настройки",
+    "en": "Open settings"
+  },
+  "wiz.connect": {
+    "ru": "Подключить",
+    "en": "Connect"
+  },
+  "wiz.step.wifi": {
+    "ru": "Подключите шлем к Wi-Fi. Отладка по Wi-Fi работает только через Wi-Fi.",
+    "en": "Connect the headset to Wi-Fi. Wireless debugging works only on Wi-Fi."
+  },
+  "wiz.step.developer": {
+    "ru": "Включите режим разработчика: на телефоне откройте приложение Meta Horizon > Устройства > этот шлем > Настройки шлема > Режим разработчика > Вкл. Затем перезапустите шлем и откройте это окно снова.",
+    "en": "Turn on developer mode: on your phone open the Meta Horizon app > Devices > this headset > Headset settings > Developer mode > On. Then restart the headset and open this window again."
+  },
+  "wiz.step.switch": {
+    "ru": "1. Нажмите ОТКРЫТЬ НАСТРОЙКИ.\n2. Найдите \"Wireless debugging\" (\"Отладка по Wi-Fi\") и включите.\n3. Нажмите \"Allow\" / \"Разрешить\" (отметьте \"Always allow on this network\").\nПотом вернитесь в это окно: дальше оно продолжит само.",
+    "en": "1. Press OPEN SETTINGS.\n2. Find \"Wireless debugging\" and switch it on.\n3. Press \"Allow\" (tick \"Always allow on this network\").\nThen come back to this window: it continues by itself."
+  },
+  "wiz.step.pairWindow": {
+    "ru": "Отладка по Wi-Fi включена. Теперь в настройках нажмите на сами слова \"Wireless debugging\" (не на переключатель), затем \"Pair device with pairing code\" (\"Подключить устройство с помощью кода\"). Не закрывайте окно с кодом.",
+    "en": "Wireless debugging is on. Now in the settings tap the words \"Wireless debugging\" (not the switch), then \"Pair device with pairing code\". Keep the window with the code open next to this one."
+  },
+  "wiz.step.code": {
+    "ru": "Окно с кодом найдено. Введите 6 цифр из него и нажмите ПОДКЛЮЧИТЬ.",
+    "en": "The pairing window is found. Type the 6 digits shown in it and press CONNECT."
+  },
+  "wiz.step.connecting": {
+    "ru": "Подключаемся... Если шлем спросит \"Разрешить отладку?\", нажмите \"Разрешить\".",
+    "en": "Connecting... If the headset asks \"Allow debugging?\", press Allow."
+  },
+  "wiz.step.done": {
+    "ru": "Подключено. После перезагрузки шлема нужно только снова включить переключатель \"Wireless debugging\", дальше Хаб подключится сам.",
+    "en": "Connected. After a headset restart only the \"Wireless debugging\" switch has to be turned on again; the Hub then connects by itself."
+  },
+  "wiz.codeSix": {
+    "ru": "Введите ровно 6 цифр",
+    "en": "Enter exactly 6 digits"
+  },
+  "wiz.wrongCode": {
+    "ru": "Код не подошёл. Он меняется при каждом открытии окна сопряжения: введите тот, что показан сейчас.",
+    "en": "The code did not fit. It changes every time the pairing window opens: type the code shown now."
+  },
+  "wiz.connectFailed": {
+    "ru": "Сопряжение готово, но подключение ещё не открылось. Не выключайте Wireless debugging, Хаб продолжает пробовать.",
+    "en": "Paired, but the connection did not open yet. Keep Wireless debugging on; the Hub keeps trying."
+  },
+  "wiz.pairClosed": {
+    "ru": "Окно с кодом закрыто. Откройте его снова: \"Pair device with pairing code\".",
+    "en": "The pairing window was closed. Open it again: \"Pair device with pairing code\"."
+  },
+  "performance.connectWizard": {
+    "ru": "Подключить шлем (пошагово)",
+    "en": "Connect this headset (step by step)"
+  },
+  "boost.rdrNeedsConnection": {
+    "ru": "RDR VR запускается только с разгоном GPU. Подключите шлем один раз, после этого игра запустится сама.",
+    "en": "RDR VR starts only with the GPU boost. Connect this headset once, then the game starts by itself."
+  },
+  "boost.rdrAlwaysBoost": {
+    "ru": "Разгон GPU: всегда включён при запуске из Хаба",
+    "en": "GPU boost: always on when started from the Hub"
+  },
+  "rdr.source.connectWhy": {
+    "ru": "Ваши сохранения лежат внутри игры, и прочитать их может только отладочное подключение этого шлема. Нажмите кнопку: Хаб покажет каждый шаг.",
+    "en": "Your saves are inside the game, where only a debugging connection of this headset can read them. Press the button: the Hub shows every step."
+  },
+  "wiz.step.unlock": {
+    "ru": "1. Нажмите ОТКРЫТЬ НАСТРОЙКИ: откроется App info приложения \"Settings\".\n2. Нажмите там OPEN: откроется список настроек Android.\n3. Пролистайте в самый низ, откройте \"About headset\".\n4. Нажмите \"Build number\" 7 раз, пока не появится \"You are now a developer\".\nПотом вернитесь в это окно: дальше оно продолжит само.",
+    "en": "1. Press OPEN SETTINGS: the App info of \"Settings\" opens.\n2. Press OPEN there: the Android settings list opens.\n3. Scroll to the very bottom, open \"About headset\".\n4. Tap \"Build number\" 7 times until \"You are now a developer\".\nThen come back to this window: it continues by itself."
+  },
+  "wiz.step.switch2": {
+    "ru": "1. Нажмите ОТКРЫТЬ НАСТРОЙКИ: откроются \"Developer options\".\n2. Пролистайте вниз до раздела \"Debugging\" и нажмите на сами слова \"Wireless debugging\" (не на переключатель).\n3. Включите \"Use wireless debugging\" и нажмите \"Always allow on this network\".\nПотом вернитесь в это окно: дальше оно продолжит само.",
+    "en": "1. Press OPEN SETTINGS: \"Developer options\" open.\n2. Scroll down to the \"Debugging\" section and tap the words \"Wireless debugging\" (not the switch).\n3. Turn on \"Use wireless debugging\" and press \"Always allow on this network\".\nThen come back to this window: it continues by itself."
+  },
+  "wiz.step.pairWindow2": {
+    "ru": "Wireless debugging включён. Теперь:\n1. Нажмите ОТКРЫТЬ НАСТРОЙКИ: откроются \"Developer options\".\n2. Пролистайте вниз до раздела \"Debugging\" (там \"USB debugging\", ниже \"Wireless debugging\").\n3. Нажмите на сами слова \"Wireless debugging\" (не на переключатель): откроется отдельная страница.\n4. На этой странице нажмите \"Pair device with pairing code\" и не закрывайте окно с 6 цифрами.",
+    "en": "Wireless debugging is on. Now:\n1. Press OPEN SETTINGS: \"Developer options\" open.\n2. Scroll down to the \"Debugging\" section (\"USB debugging\", then \"Wireless debugging\").\n3. Tap the words \"Wireless debugging\" (not the switch): its own page opens.\n4. On that page press \"Pair device with pairing code\" and keep the window with the 6 digits open."
+  },
+  "hub.rateLimitUntil": {
+    "ru": "",
+    "en": "GitHub is limiting requests from your network for a while. Try again after {time}."
+  },
+  "hub.rateLimitOver": {
+    "ru": "Ограничение GitHub закончилось. Нажми «Повторить», чтобы продолжить.",
+    "en": "The GitHub limit is over. Select Retry to continue."
+  },
+  "hub.selfChecking": {
+    "ru": "Проверка обновления Hub…",
+    "en": "Checking for a Hub update…"
+  },
+  "hub.selfCurrent": {
+    "ru": "Установлена последняя версия Hub",
+    "en": "The Hub is up to date"
+  },
+  "hub.selfAvailable": {
+    "ru": "Доступно обновление Hub {version}",
+    "en": "Hub update {version} is available"
+  }
+}
