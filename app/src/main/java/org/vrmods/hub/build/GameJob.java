@@ -162,6 +162,8 @@ public final class GameJob {
 
     private final Env env;
     private final String runId;
+    /** Continue / Retry pressed on a job that already stood after the reinstall (VERIFIED): the first game start is due. */
+    private boolean continuedAfterInstall;
 
     public GameJob(Env env, String runId) {
         if (!Journal.validRunId(runId)) throw new IllegalArgumentException("runId");
@@ -302,6 +304,7 @@ public final class GameJob {
         Journal j = Journal.load(env.runDir(runId));
         if (j.terminal()) return outcome(j);
         if (env.selfUpdatePending()) { log(j, "a Hub self-update is pending; the job waits"); return Outcome.WAITING; }
+        continuedAfterInstall = userAction && "VERIFIED".equals(j.state());
         if (userAction) {
             j.clearError(); j.setWaiting(Journal.W_NONE); j.bumpAttempt();
             if (opPending(j)) {
@@ -834,21 +837,25 @@ public final class GameJob {
      * process. Never touches a running game (the player quits it first). False when nothing fresh appeared.
      */
     private boolean wakeGameForExport(Journal j) {
-        return wakeGame(j, "save export", () -> currentExport(j, bridge()) != null);
+        return wakeGame(j, "save export", 30_000, () -> currentExport(j, bridge()) != null);
     }
 
     private interface Ready { boolean now() throws IOException; }
-    private boolean wakeGame(Journal j, String why, Ready ready) {
+    /**
+     * The window-less start described at {@link #wakeGameForExport}, for {@code why}, with its own time limit. The
+     * broadcast names stopped packages too: a new install, and a game that an earlier call force-stopped, are "stopped".
+     */
+    private boolean wakeGame(Journal j, String why, long limitMs, Ready ready) {
         String pkg = j.packageName();
         if (pkg == null || !pkg.matches("[A-Za-z][A-Za-z0-9_]*(\\.[A-Za-z][A-Za-z0-9_]*)+")) return false;
         ShellBackend shell = env.shell();
         if (shell == null) return false;
         try {
             if (shell.run("pidof " + pkg).output.trim().matches("[0-9 ]+")) { log(j, "the game is running; the " + why + " happens at its next start"); return false; }
-            shell.run("am broadcast -n " + pkg + "/androidx.profileinstaller.ProfileInstallReceiver -a androidx.profileinstaller.action.BENCHMARK_OPERATION");
+            shell.run("am broadcast -n " + pkg + "/androidx.profileinstaller.ProfileInstallReceiver -a androidx.profileinstaller.action.BENCHMARK_OPERATION --include-stopped-packages");
             log(j, "game process started without its window for the " + why);
             try {
-                long deadline = env.now() + 30_000;
+                long deadline = env.now() + limitMs;
                 while (env.now() < deadline) {
                     env.sleep(1500);
                     if (ready.now()) { log(j, why + " done by the window-less start"); return true; }
@@ -1114,14 +1121,24 @@ public final class GameJob {
      * VERIFIED → SAVES_RESTORED. The owner check comes first ({@link SaveBridge#restore}): the uninstall removed the game's
      * Android/data folder, and a {@code files} or {@code rdrvr} folder made by the shell would stay owned by uid 2000, so
      * the game could never write there. While they are missing the job waits GAME_FIRST_START (the player starts the game
-     * once to its main menu); every resume checks again. A folder of another uid is {@code game.dataFolderNotGame} (Retry;
+     * once to its main menu); every resume checks again. When they are still missing after Continue, the Hub starts the
+     * game's process without its window (the VR mod's loader creates rdrvr once it has hashed the engine) and checks
+     * again; if that does not help either, {@code saves.folderMissing} makes the UI say so. A folder of another uid is {@code game.dataFolderNotGame} (Retry;
      * nothing is deleted, the save copies stay).
      */
     private boolean restoreSaves(Journal j) throws IOException {
         int uid = env.gameUid(j.packageName());
         if (uid < 10000) throw GameContent.fail("game.installFailed", "no app uid for the installed game");
         boolean restored;
-        try { restored = bridge().restore(runId, files(j), uid); }
+        try {
+            restored = bridge().restore(runId, files(j), uid);
+            if (!restored && continuedAfterInstall) {
+                env.progress(j, "restore", 0, 0);
+                wakeGame(j, "game data folder", 60_000, () -> bridge().gameFolder(uid) != SaveBridge.GameFolder.MISSING);
+                restored = bridge().restore(runId, files(j), uid);
+                j.setSaves("folderMissing", !restored);
+            }
+        }
         catch (IOException e) {
             // A resume nudge (boot, service restart) without the shell keeps the first-start wait and its text; Continue
             // (userAction clears the wait first) shows the shell error.
@@ -1136,6 +1153,7 @@ public final class GameJob {
             j.setWaiting(Journal.W_GAME_FIRST_START); j.save(env.now());
             return false;
         }
+        j.setSaves("folderMissing", false);
         log(j, "saves staged in save-import");
         return true;
     }
@@ -1163,7 +1181,7 @@ public final class GameJob {
         }
         SaveBridge.ImportStatus status = bridge().importStatus(files(j));
         // the staged saves are imported at the game's process start: start it without its window instead of asking the player
-        if (!status.complete() && status.hashMismatch.isEmpty() && wakeGame(j, "save import", () -> bridge().importStatus(files(j)).complete()))
+        if (!status.complete() && status.hashMismatch.isEmpty() && wakeGame(j, "save import", 30_000, () -> bridge().importStatus(files(j)).complete()))
             status = bridge().importStatus(files(j));
         if (!status.exportDiffers.isEmpty()) log(j, "save-export differs from the backup (played since the import): " + status.exportDiffers);
         if (status.complete()) { log(j, "imports confirmed: " + status.done.size()); finish(j); return true; }

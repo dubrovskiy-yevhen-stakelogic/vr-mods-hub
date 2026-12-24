@@ -71,6 +71,7 @@ public final class GameJobService extends Service {
             Journal j = Journal.load(jobsEnvDir(runId));
             if (outcome == GameJob.Outcome.DONE) { key = "rdr.done"; fallback = "RDR1 VR is installed."; }
             else if (outcome == GameJob.Outcome.FAILED || outcome == GameJob.Outcome.CANCELLED) { key = "rdr.stopped"; fallback = "RDR1 setup stopped. Your game was not changed."; }
+            else if (j.folderMissing()) { key = "rdr.wait.GAME_FIRST_START_AGAIN"; fallback = "The Hub still cannot find the game's data folder. Your saves are safe. Open Hub to continue."; }
             else if (!j.waiting().isEmpty()) { key = "rdr.wait." + j.waiting(); fallback = "RDR1 setup is waiting. Open Hub to continue."; }
             else { key = "rdr.finishCard"; fallback = "RDR1 setup is not finished. Open Hub to continue."; }
         } catch (Exception unreadable) { key = "rdr.finishCard"; fallback = "RDR1 setup is not finished. Open Hub to continue."; }

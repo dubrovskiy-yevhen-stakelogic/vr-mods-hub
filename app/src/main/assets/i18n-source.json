@@ -1851,6 +1851,10 @@
     "ru": "Запустите Red Dead Redemption один раз и дождитесь главного меню (при первом запуске показываются заставки Rockstar), затем выйдите, не начиная новую игру и не загружая сохранение. Вернитесь сюда и нажмите «Продолжить».",
     "en": "Start Red Dead Redemption once and wait for its main menu (the first start shows the Rockstar screens), then quit without starting a new game or loading a save. Come back and select Continue."
   },
+  "rdr.wait.GAME_FIRST_START_AGAIN": {
+    "ru": "Hub всё ещё не видит папку данных игры и пока не может вернуть сохранения. Сохранения целы: копия лежит в Documents/VRModsHub/rdr1-saves. Полностью закройте Red Dead Redemption, перезагрузите шлем и включите беспроводную отладку. Затем запустите игру один раз до главного меню, выйдите и нажмите «Продолжить».",
+    "en": "The Hub still cannot find the game's data folder, so it cannot put your saves back yet. Your saves are safe: a copy is in Documents/VRModsHub/rdr1-saves. Quit Red Dead Redemption completely, restart the headset and turn on Wireless debugging. Then start the game once to its main menu, quit it and select Continue."
+  },
   "rdr.wait.SHELL": {
     "ru": "Подключите локальный ADB здесь или на странице «Производительность» либо выберите папку сохранений Documents/RDR1VR/saves. Затем нажмите «Повторить».",
     "en": "Connect local ADB here or on the Performance page, or choose the saves folder Documents/RDR1VR/saves. Then select Retry."
@@ -2094,6 +2098,10 @@
   "rdr.phase.pack": {
     "ru": "Добавление сохранений в файлы VR-игры…",
     "en": "Adding your saves to the VR game files…"
+  },
+  "rdr.phase.restore": {
+    "ru": "Восстанавливаем сохранения…",
+    "en": "Restoring saves…"
   },
   "rdr.confirmOpened": {
     "ru": "Окно установки Quest открыто. Подтвердите его один раз - дальше игра установится сама (до нескольких минут).",

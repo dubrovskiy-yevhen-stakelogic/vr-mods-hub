@@ -514,6 +514,9 @@ final class GameFakes {
         boolean available = true;
         final List<String> commands = new ArrayList<>();
         Consumer<String> beforeCommand;
+        /** What a window-less start does (null: nothing), and whether the game already runs. */
+        Runnable wake;
+        boolean gameRunning;
         static final int SHELL_UID = 2000;
         /** Folder owners by absolute path; a folder not listed belongs to {@link #defaultOwner} (the game). */
         Map<String, Integer> owners = new HashMap<>();
@@ -588,9 +591,10 @@ final class GameFakes {
                 deleteTree(map(p));
                 return new Result(0, "");
             }
-            // the window-less game start for a fresh save export (GameJob.wakeGameForExport); the fake game never exports
-            if (command.equals("pidof com.rockstargames.rdr")) return new Result(1, "");
-            if (command.equals("am broadcast -n com.rockstargames.rdr/androidx.profileinstaller.ProfileInstallReceiver -a androidx.profileinstaller.action.BENCHMARK_OPERATION")
+            // the window-less game start (GameJob.wakeGame); without {@link #wake} the fake game does nothing
+            if (command.equals("pidof com.rockstargames.rdr")) return gameRunning ? new Result(0, "4711\n") : new Result(1, "");
+            if (command.startsWith("am broadcast ") && wake != null) wake.run();
+            if (command.equals("am broadcast -n com.rockstargames.rdr/androidx.profileinstaller.ProfileInstallReceiver -a androidx.profileinstaller.action.BENCHMARK_OPERATION --include-stopped-packages")
                     || command.equals("am force-stop com.rockstargames.rdr")) return new Result(0, "");
             throw new AssertionError("command outside the allowed set: " + command);
         }

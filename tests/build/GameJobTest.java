@@ -59,6 +59,8 @@ public final class GameJobTest {
         selfUpdateIdle();
         // folder ownership after the uninstall (Quest 3S, 2026-11-17)
         firstStartWaitBeforeRestore();
+        continueStartsTheGame();
+        continueCannotFindTheFolder();
         foreignOwnedFolderIsRetryable();
         // saves without ADB (section 14)
         oldPayloadNoPack();
@@ -305,7 +307,7 @@ public final class GameJobTest {
         for (String c : env.shell.commands)
             BuildTestSupport.check(c.matches("(ls -la|stat -c '%n\\|%s\\|%Y'|stat -c '%n\\|%u'|sha256sum|cat|mkdir -p|mkdir|cp -p|rm -rf) '.*")
                     || c.equals("pidof com.rockstargames.rdr") || c.equals("am force-stop com.rockstargames.rdr")
-                    || c.equals("am broadcast -n com.rockstargames.rdr/androidx.profileinstaller.ProfileInstallReceiver -a androidx.profileinstaller.action.BENCHMARK_OPERATION"), "c1: allowed command " + c);
+                    || c.equals("am broadcast -n com.rockstargames.rdr/androidx.profileinstaller.ProfileInstallReceiver -a androidx.profileinstaller.action.BENCHMARK_OPERATION --include-stopped-packages"), "c1: allowed command " + c);
         for (String c : env.shell.commands) if (c.startsWith("mkdir"))
             BuildTestSupport.check(c.startsWith("mkdir -p ") ? !c.contains(ShellQuote.GAME_FILES)
                     : c.matches("mkdir '" + java.util.regex.Pattern.quote(ShellQuote.RDR_DATA) + "/(save-import|profiles)'"), "c1: mkdir -p never in the game folder, plain mkdir only of save-import/profiles: " + c);
@@ -723,6 +725,75 @@ public final class GameJobTest {
         BuildTestSupport.eq(new GameJob(env, runId).run(true), GameJob.Outcome.DONE, "first start: DONE after the import start");
         checkSavesRoundTrip(env, "first start");
         BuildTestSupport.eq(env.device.startFailures, 0, "first start: every game start worked");
+    }
+
+    /** A (c1) job after the reinstall: VERIFIED, waiting for the first game start, nothing started yet. */
+    static String installedWaiting(GameFakes.Env env, String what) throws Exception {
+        String runId = create(env, Journal.FLOW_MIGRATE, GameJob.CONFIRM_REINSTALL);
+        new GameJob(env, runId).run(false);
+        play(env);
+        BuildTestSupport.eq(new GameJob(env, runId).run(true), GameJob.Outcome.WAITING, what + ": installed");
+        Journal j = env.journal(runId);
+        BuildTestSupport.eq(j.state() + "/" + j.waiting() + "/" + j.folderMissing(), "VERIFIED/GAME_FIRST_START/false", what + ": waits for the first start");
+        return runId;
+    }
+
+    static long wakes(GameFakes.Env env) { return env.shell.commands.stream().filter(c -> c.startsWith("am broadcast ")).count(); }
+
+    /** Continue without files/rdrvr: the Hub starts the game's process itself; the game creates the folder and one Continue ends in DONE. */
+    static void continueStartsTheGame() throws Exception {
+        GameFakes.Env env = world("foreign");
+        String runId = installedWaiting(env, "window-less first start");
+        env.shell.wake = () -> { try { env.device.startGame(env.now()); } catch (IOException e) { throw new java.io.UncheckedIOException(e); } };
+        long before = wakes(env);
+        BuildTestSupport.eq(new GameJob(env, runId).run(false), GameJob.Outcome.WAITING, "window-less first start: a nudge only checks");
+        BuildTestSupport.eq(wakes(env), before, "window-less first start: a nudge never starts the game");
+        BuildTestSupport.eq(new GameJob(env, runId).run(true), GameJob.Outcome.DONE, "window-less first start: one Continue finishes " + log(env, runId));
+        BuildTestSupport.eq(wakes(env), before + 2, "window-less first start: one start for the folder, one for the import");
+        BuildTestSupport.eq(env.device.owner(env.device.rdrData) + "/" + env.device.owner(env.device.filesDir()), env.device.gameUid + "/" + env.device.gameUid, "window-less first start: the folders belong to the game");
+        BuildTestSupport.eq(env.device.startFailures, 0, "window-less first start: every start worked");
+        checkSavesRoundTrip(env, "window-less first start");
+        checkNoGameFolderCreated(env, "window-less first start");
+    }
+
+    /**
+     * The window-less start does not create the folder either: the job keeps waiting without an error, says so
+     * (folderMissing) and keeps both copies. A running game is never started or stopped. After a real start Continue
+     * finishes, also when the player made a new save meanwhile.
+     */
+    static void continueCannotFindTheFolder() throws Exception {
+        GameFakes.Env env = world("foreign");
+        String runId = installedWaiting(env, "no folder");
+        env.shell.gameRunning = true;
+        int from = env.shell.commands.size();
+        BuildTestSupport.eq(new GameJob(env, runId).run(true), GameJob.Outcome.WAITING, "no folder: Continue while the game runs");
+        BuildTestSupport.check(env.shell.commands.subList(from, env.shell.commands.size()).stream().noneMatch(c -> c.startsWith("am ")), "no folder: a running game is not touched");
+        BuildTestSupport.check(env.journal(runId).folderMissing(), "no folder: said while the game runs");
+        env.shell.gameRunning = false;
+        long before = wakes(env);
+        BuildTestSupport.eq(new GameJob(env, runId).run(true), GameJob.Outcome.WAITING, "no folder: Continue");
+        Journal j = env.journal(runId);
+        BuildTestSupport.eq(j.state() + "/" + j.waiting() + "/" + j.errorCode() + "/" + j.folderMissing(), "VERIFIED/GAME_FIRST_START//true", "no folder: waits and says so");
+        BuildTestSupport.eq(wakes(env), before + 1, "no folder: one window-less start");
+        BuildTestSupport.check(env.savesDir(runId).isDirectory() && new File(env.root, "documents/rdr1-saves").isDirectory(), "no folder: both save copies kept");
+        checkNoGameFolderCreated(env, "no folder");
+        BuildTestSupport.eq(new GameJob(env, runId).run(false), GameJob.Outcome.WAITING, "no folder: a nudge");
+        BuildTestSupport.check(env.journal(runId).folderMissing(), "no folder: a nudge keeps the text");
+        // the shell gets lost: its own error, not the folder text
+        env.shell.available = false;
+        BuildTestSupport.eq(new GameJob(env, runId).run(true), GameJob.Outcome.WAITING, "no folder: Continue without the shell");
+        j = env.journal(runId);
+        BuildTestSupport.eq(j.waiting() + "/" + j.errorCode() + "/" + j.folderMissing(), "SHELL/game.shellUnavailable/false", "no folder: the shell error is shown");
+        env.shell.available = true;
+        // the player starts a new game (a save in slot 0) before Continue: the old saves still come back
+        play(env);
+        env.device.putPrivateSave("files/RDR2SAVE0.SAV", "a new game".getBytes());
+        BuildTestSupport.eq(new GameJob(env, runId).run(true), GameJob.Outcome.WAITING, "no folder: Continue after a real start");
+        j = env.journal(runId);
+        BuildTestSupport.eq(j.state() + "/" + j.waiting() + "/" + j.folderMissing(), "SAVES_RESTORED/GAME_START_IMPORT/false", "no folder: staged");
+        play(env);
+        BuildTestSupport.eq(new GameJob(env, runId).run(true), GameJob.Outcome.DONE, "no folder: DONE");
+        checkSavesRoundTrip(env, "no folder, new save in between");
     }
 
     /**

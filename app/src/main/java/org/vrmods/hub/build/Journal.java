@@ -127,6 +127,8 @@ public final class Journal {
     public List<Map<String, Object>> setApks() { return list(obj(data, "set"), "apks"); }
     public List<Map<String, Object>> saveFiles() { return list(saves(), "files"); }
     public boolean savesWaived() { return Boolean.TRUE.equals(saves().get("waived")); }
+    /** Waiting GAME_FIRST_START although the player selected Continue and the Hub started the game's process itself. */
+    public boolean folderMissing() { return W_GAME_FIRST_START.equals(waiting()) && Boolean.TRUE.equals(saves().get("folderMissing")); }
     public long exportAfter() { return num(saves(), "exportAfter"); }
     /** (c1) {@link #SOURCE_SHELL}, {@link #SOURCE_FOLDER}, or empty before preflight decided. */
     public String savesSource() { return str(saves(), "source"); }

@@ -27,11 +27,11 @@ The script checks every language, the exact key set, non-empty values and matchi
 
 ## RDR1 game build and Hub self-update keys
 
-These keys cover the RDR1 game build and the Hub self-update (506 keys in total):
+These keys cover the RDR1 game build and the Hub self-update (556 keys in total):
 
 - `game.*`: the job error keys of `docs/GAME-BUILD-PACK.md` section 12. `CoreMessages.java` holds their English fallback, and `docs/core-message-keys.json` lists them.
 - `rdr.*`: the RDR1 card, the typed confirmation, the job steps, waits and actions.
 - `hub.*`: the Hub self-update banner.
 - `notification.gameTitle`, `notification.gameResume`, `notification.selfUpdatedTitle`, `notification.selfUpdatedBody`, `personal.passwordNeeded`.
 
-English, Russian and Ukrainian are translated. The other nine languages (de, es, fr, it, pl, pt, nl, cs, sv) carry the English text for these keys until they are translated, so `node tools/merge-locales.mjs` passes (12 languages × 506 keys). The typed confirmation phrases `REINSTALL` and `NO SAVES` are ASCII in every language, so any headset keyboard can type them.
+English, Russian and Ukrainian are translated. The other nine languages (de, es, fr, it, pl, pt, nl, cs, sv) carry the English text for these keys until they are translated, so `node tools/merge-locales.mjs` passes (12 languages × 556 keys). The typed confirmation phrases `REINSTALL` and `NO SAVES` are ASCII in every language, so any headset keyboard can type them.

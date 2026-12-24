@@ -161,7 +161,7 @@ public final class GameJobs {
                 .put("version", Journal.str(j.payload(), "version"))
                 .put("setPath", "Android/data/" + context.getPackageName() + "/files/rdr-set/" + runId + "/")
                 .put("docsDir", Journal.str(j.saves(), "docsDir"))
-                .put("savesSource", j.savesSource());
+                .put("savesSource", j.savesSource()).put("folderMissing", j.folderMissing());
         // section 14: the folder controls appear while the job can use them; the pairing controls while the shell is missing
         boolean c1 = Journal.FLOW_MIGRATE.equals(j.flow()) && !j.savesWaived();
         boolean beforeExport = j.index(j.state()) < j.index("SAVES_EXPORTED");
