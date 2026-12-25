@@ -555,7 +555,12 @@
     "hub.rateLimitOver": "Обмеження GitHub закінчилося. Натисни «Повторити», щоб продовжити.",
     "hub.selfChecking": "Перевірка оновлення Hub…",
     "hub.selfCurrent": "Встановлено останню версію Hub",
-    "hub.selfAvailable": "Доступне оновлення Hub {version}"
+    "hub.selfAvailable": "Доступне оновлення Hub {version}",
+    "game.gta4-quest.subtitle": "Ліберті-Сіті навколо вас",
+    "game.gta4-quest.description": "Hub встановлює застосунок гри. Під час першого запуску він попросить образ диска й Title Update 8, перевірить їх і розпакує гру на шоломі. Оновлення не чіпають збереження та налаштування.",
+    "game.gta4-quest.dataRequirement": "Потрібні два ваші файли: образ диска GTA IV для Xbox 360 (США, .iso, 7,8 ГБ) і Title Update 8 (0.0.8.5). Скопіюйте їх на шолом: застосунок попросить їх під час першого запуску. В APK цих файлів немає.",
+    "boost.gta4NeedsConnection": "GTA IV VR запускається лише з розгоном GPU. Підключіть шолом один раз, після цього гра запуститься сама.",
+    "boost.gta4Quest3Only": "GTA IV VR працює лише на Quest 3 і Quest 3S."
   },
   "ru": {
     "ui.001": "ТВОЁ ПРОСТРАНСТВО",
@@ -1113,6 +1118,11 @@
     "hub.rateLimitOver": "Ограничение GitHub закончилось. Нажми «Повторить», чтобы продолжить.",
     "hub.selfChecking": "Проверка обновления Hub…",
     "hub.selfCurrent": "Установлена последняя версия Hub",
-    "hub.selfAvailable": "Доступно обновление Hub {version}"
+    "hub.selfAvailable": "Доступно обновление Hub {version}",
+    "game.gta4-quest.subtitle": "Либерти-Сити вокруг вас",
+    "game.gta4-quest.description": "Hub устанавливает приложение игры. При первом запуске оно попросит образ диска и Title Update 8, проверит их и распакует игру на шлеме. Обновления не трогают сохранения и настройки.",
+    "game.gta4-quest.dataRequirement": "Нужны два ваших файла: образ диска GTA IV для Xbox 360 (США, .iso, 7,8 ГБ) и Title Update 8 (0.0.8.5). Скопируйте их на шлем: приложение попросит их при первом запуске. В APK этих файлов нет.",
+    "boost.gta4NeedsConnection": "GTA IV VR запускается только с разгоном GPU. Подключите шлем один раз, после этого игра запустится сама.",
+    "boost.gta4Quest3Only": "GTA IV VR работает только на Quest 3 и Quest 3S."
   }
 }

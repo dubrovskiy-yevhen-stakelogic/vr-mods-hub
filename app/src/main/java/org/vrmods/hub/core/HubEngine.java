@@ -262,6 +262,14 @@ public final class HubEngine {
                                 put(mod, "status", "unavailable"); message(mod, "core.sourceUnavailable"); recordHistory(mod);
                             }
                             prefs.edit().remove("release." + id).apply(); anySuccess = true;
+                        } else if (e instanceof HubException && "core.error.releaseMissing".equals(((HubException)e).key)
+                                && mod.optBoolean("installed")) {
+                            // The release is gone (or not out yet): a remembered one must not be offered over the installed game.
+                            synchronized (this) {
+                                mod.remove("assetUrl"); mod.remove("assetName"); mod.remove("assetDigest"); mod.remove("assetSize"); mod.remove("latestVersion");
+                                put(mod, "releaseCached", false); put(mod, "canResume", false); put(mod, "status", "unknown"); scanInstalled(mod); recordHistory(mod);
+                            }
+                            prefs.edit().remove("release." + id).apply(); anySuccess = true;
                         } else {
                             synchronized (this) { put(mod, "releaseCached", true); if (personalFeed) put(mod, "personalFeedStatus", "error"); }
                             if (assetDataWrong(e)) releaseStale(repo);
@@ -477,7 +485,7 @@ public final class HubEngine {
         String name = selected.getString("name"), url = selected.getString("browser_download_url");
         String expectedPrefix = "https://github.com/" + mod.optString("repo") + "/releases/download/";
         if (!url.startsWith(expectedPrefix) || !UpdatePolicy.allowedUrl(url)) throw new HubException("core.error.unofficialAsset");
-        if (!name.toLowerCase(java.util.Locale.ROOT).endsWith(".apk") && !(name.toLowerCase(java.util.Locale.ROOT).endsWith(".zip") && !mod.optString("apkEntryPattern").isEmpty()))
+        if (!name.toLowerCase(java.util.Locale.ROOT).endsWith(".apk") && !(UpdatePolicy.archiveAsset(name) && !mod.optString("apkEntryPattern").isEmpty()))
             throw new HubException("core.error.unsupportedFormat");
         long size = selected.optLong("size", -1);
         if (size <= 0 || size > MAX_ASSET) throw new HubException("core.error.assetTooLarge");
@@ -525,7 +533,7 @@ public final class HubEngine {
                 long expected = mod.optLong("assetSize", -1);
                 if (expected <= 0 || expected > MAX_ASSET) throw new HubException("core.error.invalidSize");
                 long offset = partialBytes(mod);
-                long needed = expected - offset + (mod.optString("assetName").toLowerCase(java.util.Locale.ROOT).endsWith(".zip") ? MAX_APK : 0) + 64 * MIB;
+                long needed = expected - offset + (UpdatePolicy.archiveAsset(mod.optString("assetName")) ? MAX_APK : 0) + 64 * MIB;
                 if (new StatFs(downloads.getAbsolutePath()).getAvailableBytes() < needed) throw new HubException("core.error.storage", ((needed + MIB - 1) / MIB));
                 prefs.edit().remove("ready." + id).apply();
                 if (apk.exists() && !apk.delete()) throw new HubException("core.error.clearDownload");
@@ -535,7 +543,7 @@ public final class HubEngine {
                 String expectedDigest = mod.optString("assetDigest");
                 String actualDigest = sha256(asset);
                 if (!expectedDigest.isEmpty() && !expectedDigest.equalsIgnoreCase(actualDigest)) throw new HubException("core.error.checksumMismatch");
-                if (mod.optString("assetName").toLowerCase(java.util.Locale.ROOT).endsWith(".zip")) {
+                if (UpdatePolicy.archiveAsset(mod.optString("assetName"))) {
                     state(id, "verifying", "core.extracting");
                     extractApk(asset, apk, mod.optString("apkEntryPattern"));
                 } else if (!asset.renameTo(apk)) { throw new HubException("core.error.saveApk"); }

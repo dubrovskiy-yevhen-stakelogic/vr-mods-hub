@@ -7,9 +7,10 @@ The Hub changes the CPU/GPU levels through an authorized **ADB shell on the Ques
 | Balanced | 4 | 3 |
 | Performance | 5 | 5 |
 | RDR, on the game's request | Original / 8 | 6 / 7 |
+| GTA IV, by power source and temperature | Original / 5 / 8 | 6 / 7 |
 | Restore | Value before the Hub | Value before the Hub |
 
-Balanced and Performance are available on Quest 2, Pro, 3 and 3S; the RDR mode on Quest 3/3S. When the Android thermal status is MODERATE or higher, a new profile is not applied, and the game helper temporarily restores the original values. Higher levels increase heat and battery drain. The values are system settings, **not measured clock speeds or an FPS guarantee**. [Meta documentation on CPU/GPU levels](https://developers.meta.com/vr/documentation/unity/os-cpu-gpu-levels/).
+Balanced and Performance are available on Quest 2, Pro, 3 and 3S; the RDR and GTA IV modes on Quest 3/3S. When the Android thermal status is MODERATE or higher, a new profile is not applied, and the game helper temporarily restores the original values. Higher levels increase heat and battery drain. The values are system settings, **not measured clock speeds or an FPS guarantee**. [Meta documentation on CPU/GPU levels](https://developers.meta.com/vr/documentation/unity/os-cpu-gpu-levels/).
 
 ## Setup without a PC
 
@@ -45,6 +46,8 @@ Before a game starts, the Hub starts its own shell helper, which waits up to 45 
 The helper does not need the Hub window to stay open; it does not start automatically after the headset boots. A global manual profile stays until it is restored or the headset reboots. A game profile returns to the original state, including a global profile that was on before.
 
 The RDR mode reads `/sdcard/Android/data/<package>/files/rdrvr/boost.req` of the selected Rockstar/Netflix package: 0 = no request, 6 = GPU 6, 7 = CPU 8 / GPU 7. The `debug.rdrvr.boostd` heartbeat is supported; the game itself clears the request when it loses XR focus. Actual performance and heat depend on the game.
+
+The GTA IV mode acts only while the game process `io.github.gta4.quest:game` runs, so choosing the disc and unpacking it stay on the normal levels. On a charger it uses GPU 7 / CPU 5, on battery GPU 7 / CPU 8. It steps down at 88 °C and returns to the original levels at 90 °C. The optional file `/sdcard/Android/data/io.github.gta4.quest/files/boost.txt` fixes the request: `0`, `6` or `7`.
 
 While the old `/data/local/tmp/rdrvr_boost.sh` is running, no parallel profile is started. An explicit migration checks the PID and command line of the known helper and calls its own `stop`. The old file is not deleted; after that, choose a profile and start the game separately.
 

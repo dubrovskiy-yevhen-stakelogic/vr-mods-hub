@@ -15,6 +15,28 @@ own_pid() {
   case "$1" in ''|*[!0-9]*) return 1;; esac
   case "$(tr '\000' ' ' 2>/dev/null < /proc/$1/cmdline)" in *"$SCRIPT run "*) return 0;; *) return 1;; esac
 }
+# The hottest CPU sensor in whole degrees, from a thermalservice dump on stdin.
+cpu_max() {
+  sed -n '/Current temperatures from HAL/,/Current cooling devices/p' |
+    awk -F'[=,]' '/mName=cpu/ {if ($2+0>m) m=$2+0} END {if (m>0) printf "%d", m}'
+}
+# GTA IV without a fixed level: GPU 7 / CPU 8 on battery, GPU 7 / CPU 5 on the charger. It steps down before the
+# system's own thermal limits (a lower display rate) would start, and comes back a few degrees below.
+gta4_auto() {
+  charger=0; dumpsys -t 2 battery 2>/dev/null | grep 'AC powered: true' >/dev/null && charger=1
+  heat=$(printf '%s\n' "$1" | cpu_max)
+  case "$heat" in ''|*[!0-9]*) heat=;; esac
+  if [ -n "$heat" ]; then
+    if [ "$heat" -ge 90 ]; then gta4_step=0
+    elif [ "$charger" = 1 ]; then [ "$heat" -lt 86 ] && gta4_step=7
+    elif [ "$heat" -ge 88 ]; then [ "$gta4_step" = 7 ] && gta4_step=6
+    elif [ "$heat" -lt 84 ]; then case "$gta4_step" in 0) gta4_step=6;; *) gta4_step=7;; esac; fi
+  fi
+  case "$gta4_step" in
+    7) want_gpu=7; if [ "$charger" = 1 ]; then want_cpu=5; else want_cpu=8; fi;;
+    6) [ "$charger" = 1 ] || want_gpu=6;;
+  esac
+}
 old_rdr_pid() {
   p=$(cat /data/local/tmp/rdrvr_boost.pid 2>/dev/null)
   case "$p" in ''|*[!0-9]*) return 1;; esac
@@ -56,7 +78,7 @@ restore_settings() {
 finish() {
   trap - TERM INT HUP
   if restore_settings; then rm -f "$JOURNAL"; state "$1"; else state restore_failed; fi
-  if [ -n "$heartbeat" ] && [ "$(getprop debug.rdrvr.boostd)" = "$heartbeat" ]; then setprop debug.rdrvr.boostd ''; fi
+  if [ -n "$heartbeat" ] && [ "$(getprop "$beat_prop")" = "$heartbeat" ]; then setprop "$beat_prop" ''; fi
   [ "$(cat "$PID" 2>/dev/null)" = "$$" ] && rm -f "$PID"
   exit 0
 }
@@ -77,33 +99,48 @@ stop_current() {
 }
 run() {
   package=$2; profile=$3
-  case "$package" in com.miamivr.quest|com.rockstargames.gtasa|io.github.hpvr.quest|io.github.gt2pc.quest|com.rrjb.vr|com.rockstargames.rdr|com.netflix.NGP.Kamo|com.sf2.vr) ;; *) exit 2;; esac
-  case "$profile" in balanced|high) ;; rdr) case "$package" in com.rockstargames.rdr|com.netflix.NGP.Kamo) ;; *) exit 2;; esac;; *) exit 2;; esac
+  case "$package" in com.miamivr.quest|com.rockstargames.gtasa|io.github.hpvr.quest|io.github.gt2pc.quest|com.rrjb.vr|com.rockstargames.rdr|com.netflix.NGP.Kamo|com.sf2.vr|io.github.gta4.quest) ;; *) exit 2;; esac
+  case "$profile" in balanced|high) ;; rdr) case "$package" in com.rockstargames.rdr|com.netflix.NGP.Kamo) ;; *) exit 2;; esac;;
+    gta4) [ "$package" = io.github.gta4.quest ] || exit 2;; *) exit 2;; esac
   [ -n "$(old_rdr_pid)" ] && { state legacy_rdr_active; exit 2; }
   [ -f "$JOURNAL" ] && { state journal_pending; exit 2; }
   boot=$(cat /proc/sys/kernel/random/boot_id)
   original_cpu=$(getprop "$CPU"); original_gpu=$(getprop "$GPU")
   level_ok "$original_cpu" && level_ok "$original_gpu" || { state invalid_levels; exit 2; }
-  active_cpu=0; active_gpu=0; owned_cpu=; owned_gpu=; heartbeat=
+  active_cpu=0; active_gpu=0; owned_cpu=; owned_gpu=; heartbeat=; beat_prop=debug.rdrvr.boostd
+  [ "$profile" = gta4 ] && beat_prop=debug.gta4.boostd
   write_journal || { state journal_failed; exit 2; }
   echo $$ > "$PID"
   trap 'finish stopped' TERM INT HUP
   state waiting
-  seen=0; launch_deadline=$(($(date +%s)+45)); idle_since=0
+  seen=0; launch_deadline=$(($(date +%s)+45)); idle_since=0; gta4_step=7
   while [ "$(cat "$PID" 2>/dev/null)" = "$$" ]; do
     now=$(date +%s)
     [ -n "$(old_rdr_pid)" ] && finish legacy_rdr_active
-    if ! pidof "$package" >/dev/null 2>&1; then
+    # GTA IV runs its engine in a second process; the first one holds the setup screen.
+    if ! pidof "$package" >/dev/null 2>&1 && ! { [ "$profile" = gta4 ] && pidof "$package:game" >/dev/null 2>&1; }; then
       [ "$seen" = 1 ] && finish exited
       [ "$now" -ge "$launch_deadline" ] && finish launch_timeout
       sleep 1; continue
     fi
     seen=1; want_cpu=$original_cpu; want_gpu=$original_gpu; phase=paused
-    thermal=$(dumpsys -t 2 thermalservice 2>/dev/null | sed -n 's/.*Thermal Status: *\([0-9]\).*/\1/p' | head -n 1)
+    heat_dump=$(dumpsys -t 2 thermalservice 2>/dev/null)
+    thermal=$(printf '%s\n' "$heat_dump" | sed -n 's/.*Thermal Status: *\([0-9]\).*/\1/p' | head -n 1)
     if [ "$profile" = rdr ]; then
       request=$(head -c 3 "/sdcard/Android/data/$package/files/rdrvr/boost.req" 2>/dev/null | tr -d '\r\n')
       case "$request" in 6) want_gpu=6; phase=active;; 7) want_cpu=8; want_gpu=7; phase=active;; esac
-      heartbeat=$now; setprop debug.rdrvr.boostd "$heartbeat"
+      heartbeat=$now; setprop "$beat_prop" "$heartbeat"
+    elif [ "$profile" = gta4 ]; then
+      # The first start copies and unpacks the disc for several minutes: no levels, but the helper stays.
+      idle_since=0
+      if pidof "$package:game" >/dev/null 2>&1; then
+        phase=active
+        # The game's welcome window tells the player whether a helper runs, also while a hot headset has no levels.
+        heartbeat=$now; setprop "$beat_prop" "$heartbeat"
+        case "$(head -c 3 "/sdcard/Android/data/$package/files/boost.txt" 2>/dev/null | tr -dc '0-9')" in
+          0) ;; 6) want_gpu=6;; 7) want_cpu=8; want_gpu=7;; *) gta4_auto "$heat_dump";;
+        esac
+      fi
     elif dumpsys -t 2 activity activities 2>/dev/null | grep -E 'Resumed:|ResumedActivity:|mResumedActivity:|topResumedActivity=' | grep -F "$package/" >/dev/null; then
       if [ "$profile" = balanced ]; then want_cpu=4; want_gpu=3; else want_cpu=5; want_gpu=5; fi
       phase=active

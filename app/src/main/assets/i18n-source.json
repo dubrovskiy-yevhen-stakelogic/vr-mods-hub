@@ -2222,5 +2222,25 @@
   "hub.selfAvailable": {
     "ru": "Доступно обновление Hub {version}",
     "en": "Hub update {version} is available"
+  },
+  "game.gta4-quest.subtitle": {
+    "ru": "Либерти-Сити вокруг вас",
+    "en": "Liberty City around you"
+  },
+  "game.gta4-quest.description": {
+    "ru": "Hub устанавливает приложение игры. При первом запуске оно попросит образ диска и Title Update 8, проверит их и распакует игру на шлеме. Обновления не трогают сохранения и настройки.",
+    "en": "Hub installs the game app. On its first start the app asks for your disc image and Title Update 8, checks both and unpacks the game on the headset. App updates keep your saves and settings."
+  },
+  "game.gta4-quest.dataRequirement": {
+    "ru": "Нужны два ваших файла: образ диска GTA IV для Xbox 360 (США, .iso, 7,8 ГБ) и Title Update 8 (0.0.8.5). Скопируйте их на шлем: приложение попросит их при первом запуске. В APK этих файлов нет.",
+    "en": "You need two files of your own: the Xbox 360 disc image of GTA IV (USA, .iso, 7.8 GB) and Title Update 8 (0.0.8.5). Copy them to the headset; the app asks for them on its first start. The APK contains neither."
+  },
+  "boost.gta4NeedsConnection": {
+    "ru": "GTA IV VR запускается только с разгоном GPU. Подключите шлем один раз, после этого игра запустится сама.",
+    "en": "GTA IV VR starts only with the GPU boost. Connect this headset once, then the game starts by itself."
+  },
+  "boost.gta4Quest3Only": {
+    "ru": "GTA IV VR работает только на Quest 3 и Quest 3S.",
+    "en": "GTA IV VR runs on Quest 3 and Quest 3S only."
   }
 }

@@ -79,6 +79,7 @@ public final class BoostUi implements AutoCloseable {
     public String profile(String id) {
         if (!validId(id)) return "default";
         if ("rdr1".equals(id)) return "rdr"; // RDR always starts boosted
+        if ("gta4-quest".equals(id)) return "gta4"; // so does GTA IV
         String value = profiles.getString(id, "default");
         return "balanced".equals(value) || "high".equals(value) || "rdr".equals(value) ? value : "default";
     }
@@ -87,6 +88,7 @@ public final class BoostUi implements AutoCloseable {
     public void launchProfile(String id, String packageName, Runnable launch) {
         if (!validId(id)) return;
         if (GameProfileManager.isRdr(packageName)) { launchRdr(packageName, launch, true); return; }
+        if (GameProfileManager.isGta4(packageName)) { launchGta4(packageName, launch, true); return; }
         execute(() -> controller.prepareGame(packageName, profile(id)), result -> {
             if (result.optBoolean("ok")) launch.run();
             else message.accept(result.optString("message", t("boost.gameStartFailed", "The game profile could not start. Reconnect and restore before trying again.")));
@@ -100,6 +102,19 @@ public final class BoostUi implements AutoCloseable {
             if (mayConnect && result.optBoolean("needsConnection")) {
                 message.accept(t("boost.rdrNeedsConnection", "RDR VR starts only with the GPU boost. Connect this headset once, then the game starts by itself."));
                 openWizard(() -> launchRdr(packageName, launch, false));
+                return;
+            }
+            message.accept(result.optString("message", t("boost.gameStartFailed", "The game profile could not start. Reconnect and restore before trying again.")));
+        });
+    }
+
+    /** GTA IV: the same rule as RDR. The boost waits in the background while the game asks for its disc. */
+    private void launchGta4(String packageName, Runnable launch, boolean mayConnect) {
+        execute(() -> controller.prepareGta4Boost(packageName), result -> {
+            if (result.optBoolean("ok")) { launch.run(); return; }
+            if (mayConnect && result.optBoolean("needsConnection")) {
+                message.accept(t("boost.gta4NeedsConnection", "GTA IV VR starts only with the GPU boost. Connect this headset once, then the game starts by itself."));
+                openWizard(() -> launchGta4(packageName, launch, false));
                 return;
             }
             message.accept(result.optString("message", t("boost.gameStartFailed", "The game profile could not start. Reconnect and restore before trying again.")));

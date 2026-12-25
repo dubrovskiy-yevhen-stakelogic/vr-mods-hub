@@ -27,7 +27,8 @@ const gameEnglish={
  'road-rash':['Speed without rules','Update the Quest app from the official archive. Your disc, memory card and settings stay in place.','First installation requires your US Road Rash: Jailbreak disc. The APK contains neither the disc nor the HD pack.'],
  'rdr1':['The frontier, standalone','This mod uses your Android copy of RDR and a personal signing key. The base game version does not identify the VR mod revision. On-headset patch updates need a separate mechanism.','You need a complete export of your game, including all extra packages. Hub never removes the game or replaces its signing key.'],
  'vigilante-8':['On the way','This project is in development. A public Quest update channel is not connected yet.',''],
- 'syphon-filter-2':['On a mission. In development.','Hub can detect and launch an installed test build. A public update channel is not connected yet.','Your own US Syphon Filter 2 discs are required. No public Quest release is available yet.']
+ 'syphon-filter-2':['On a mission. In development.','Hub can detect and launch an installed test build. A public update channel is not connected yet.','Your own US Syphon Filter 2 discs are required. No public Quest release is available yet.'],
+ 'gta4-quest':["Liberty City around you", "Hub installs the game app. On its first start the app asks for your disc image and Title Update 8, checks both and unpacks the game on the headset. App updates keep your saves and settings.", "You need two files of your own: the Xbox 360 disc image of GTA IV (USA, .iso, 7.8 GB) and Title Update 8 (0.0.8.5). Copy them to the headset; the app asks for them on its first start. The APK contains neither."]
 };
 for(const mod of catalog.mods) ['subtitle','description','dataRequirement'].forEach((field,i)=>{if(mod[field])result[`game.${mod.id}.${field}`]={ru:mod[field],en:gameEnglish[mod.id][i]};});
 fs.writeFileSync('app/src/main/assets/i18n-source.json',JSON.stringify(result,null,2)+'\n');

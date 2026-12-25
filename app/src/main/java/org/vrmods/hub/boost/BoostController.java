@@ -321,6 +321,8 @@ public final class BoostController implements AutoCloseable {
                 throw problem("boost.unsupportedDevice", "Profiles are available on Quest 2, Quest Pro, Quest 3 and Quest 3S only.");
             if ("rdr".equals(profile) && !model.contains("quest 3"))
                 throw problem("boost.rdrQuest3Only", "The RDR request profile is available on Quest 3 and Quest 3S only.");
+            if ("gta4".equals(profile) && !model.contains("quest 3"))
+                throw problem("boost.gta4Quest3Only", "GTA IV VR runs on Quest 3 and Quest 3S only.");
             String started = games.prepare(adb, packageName, profile);
             if (started.contains("VRH_LEGACY_RDR")) throw problem("boost.legacyRdrActive", "The existing RDR booster is running. Use the explicit migration action before enabling a Hub game profile.");
             if (!started.contains("VRH_STARTED")) throw problem("boost.gameStartFailed", "The game profile could not start. Reconnect and restore before trying again.");
@@ -354,6 +356,18 @@ public final class BoostController implements AutoCloseable {
         JSONObject legacy = migrateRdrBooster();
         if (!legacy.optBoolean("ok")) return legacy;
         return prepareGame(packageName, "rdr");
+    }
+
+    /** GTA IV always starts boosted from the Hub, with the same connection rule as RDR. */
+    public synchronized JSONObject prepareGta4Boost(String packageName) {
+        if (!authorized || !adb.isConnected()) {
+            JSONObject reconnected = connect();
+            if (!reconnected.optBoolean("ok")) {
+                try { reconnected.put("needsConnection", true); } catch (Exception ignored) { }
+                return reconnected;
+            }
+        }
+        return prepareGame(packageName, "gta4");
     }
 
     /** Explicit user action only: stops the known legacy RDR script through its own stop command. */

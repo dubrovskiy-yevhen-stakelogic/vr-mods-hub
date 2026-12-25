@@ -6,9 +6,10 @@ VR Mods Hub is an app for Meta Quest that installs and updates VR mods right on 
 
 *The Hub's library screen (interface preview with sample data).*
 
-## Status: 0.1.5, early release
+## Status: 0.2.0, early release
 
-- **Only Red Dead Redemption VR (RDR1) has been tested end to end**, on Quest 3 and Quest 3S.
+- **New: Grand Theft Auto IV VR is now supported.** The Hub installs it, updates it and starts it with the GPU boost. See [GTA IV VR: your files](#gta-iv-vr-your-files).
+- **Red Dead Redemption VR (RDR1)** has been tested end to end on Quest 3 and Quest 3S. **GTA IV VR** has been tested on Quest 3.
 - The other games in the library are listed but not tested with this release. Treat them as experimental.
 - This is an early release. Expect rough edges and report problems.
 
@@ -24,7 +25,7 @@ The Hub checks the author's signature and the hashes of your game files before i
 
 ## Installing the Hub
 
-1. Download `VR-Mods-Hub-0.1.5.apk` from the [Releases](https://github.com/dubrovskiy-yevhen-stakelogic/vr-mods-hub/releases) page.
+1. Download `VR-Mods-Hub-0.2.0.apk` from the [Releases](https://github.com/dubrovskiy-yevhen-stakelogic/vr-mods-hub/releases) page.
 2. Install it on your Quest as an app from unknown sources.
 3. Open **VR Mods Hub** from the Unknown sources section of your library.
 
@@ -57,9 +58,21 @@ The Hub opens the right settings screen for each step and finds the pairing wind
 - A copy of your saves is also kept in `Documents/VRModsHub/rdr1-saves/` on the headset.
 - If the game has no saves, the reinstall simply goes on without them.
 
-### GPU boost
+### GPU boost for RDR
 
 RDR VR needs the GPU boost to hold its frame rate. **Start RDR from the Hub**: the Hub always starts it with the boost. Without a connection it opens the connection window first.
+
+## GTA IV VR: your files
+
+[GTA IV VR](https://github.com/dubrovskiy-yevhen-stakelogic/gta4-quest) is supported since Hub 0.2.0. The Hub downloads the mod file (`.vrmod`) from its release and installs the app from it. The app does not include the disc image or the title update, so it needs two files of your own, both for the Xbox 360 USA version:
+- the **disc image** (`.iso`, 7.8 GB);
+- **Title Update 8**, version 0.0.8.5.
+
+1. Copy both files to the headset, for example to **Downloads**.
+2. Install **GTA IV VR** in the Hub and press **Play**. If the headset is not connected to the Hub yet, the Hub first opens its [one-time connection setup](#connecting-the-headset-once).
+3. The app asks for the disc image and then for Title Update 8, checks both and unpacks the game. This takes a few minutes, once.
+
+**Start GTA IV VR from the Hub**: it always starts it with the GPU boost, like RDR. Updates keep your saves and settings.
 
 ## Building from source
 

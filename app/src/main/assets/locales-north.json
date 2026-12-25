@@ -555,7 +555,12 @@
     "hub.rateLimitOver": "De GitHub-limiet is voorbij. Kies \"Retry\" om verder te gaan.",
     "hub.selfChecking": "Zoeken naar een Hub-update…",
     "hub.selfCurrent": "De Hub is up-to-date",
-    "hub.selfAvailable": "Hub-update {version} is beschikbaar"
+    "hub.selfAvailable": "Hub-update {version} is beschikbaar",
+    "game.gta4-quest.subtitle": "Liberty City om je heen",
+    "game.gta4-quest.description": "Hub installeert de spel-app. Bij de eerste start vraagt de app om je schijfkopie en Title Update 8, controleert beide en pakt het spel uit op de headset. App-updates behouden saves en instellingen.",
+    "game.gta4-quest.dataRequirement": "Je hebt twee eigen bestanden nodig: de Xbox 360-schijfkopie van GTA IV (VS, .iso, 7,8 GB) en Title Update 8 (0.0.8.5). Kopieer ze naar de headset; de app vraagt erom bij de eerste start. De APK bevat ze niet.",
+    "boost.gta4NeedsConnection": "GTA IV VR start alleen met de GPU-boost. Verbind deze headset één keer, daarna start het spel vanzelf.",
+    "boost.gta4Quest3Only": "GTA IV VR werkt alleen op Quest 3 en Quest 3S."
   },
   "cs": {
     "ui.001": "TVŮJ PROSTOR",
@@ -1113,7 +1118,12 @@
     "hub.rateLimitOver": "Omezení GitHubu skončilo. Pokračuj volbou „Retry“.",
     "hub.selfChecking": "Hledání aktualizace Hubu…",
     "hub.selfCurrent": "Hub je aktuální",
-    "hub.selfAvailable": "Je dostupná aktualizace Hubu {version}"
+    "hub.selfAvailable": "Je dostupná aktualizace Hubu {version}",
+    "game.gta4-quest.subtitle": "Liberty City kolem tebe",
+    "game.gta4-quest.description": "Hub nainstaluje aplikaci hry. Při prvním spuštění si vyžádá obraz disku a Title Update 8, oba zkontroluje a rozbalí hru v headsetu. Aktualizace zachovávají uložené hry i nastavení.",
+    "game.gta4-quest.dataRequirement": "Potřebuješ dva vlastní soubory: obraz disku GTA IV pro Xbox 360 (USA, .iso, 7,8 GB) a Title Update 8 (0.0.8.5). Zkopíruj je do headsetu; aplikace si je vyžádá při prvním spuštění. APK je neobsahuje.",
+    "boost.gta4NeedsConnection": "GTA IV VR se spouští jen s GPU boostem. Připojte tento headset jednou, pak se hra spustí sama.",
+    "boost.gta4Quest3Only": "GTA IV VR funguje pouze na Quest 3 a Quest 3S."
   },
   "sv": {
     "ui.001": "DITT UTRYMME",
@@ -1671,6 +1681,11 @@
     "hub.rateLimitOver": "GitHub-begränsningen är över. Välj ”Retry” för att fortsätta.",
     "hub.selfChecking": "Söker efter en Hub-uppdatering…",
     "hub.selfCurrent": "Hubben är uppdaterad",
-    "hub.selfAvailable": "Hub-uppdatering {version} är tillgänglig"
+    "hub.selfAvailable": "Hub-uppdatering {version} är tillgänglig",
+    "game.gta4-quest.subtitle": "Liberty City runt omkring dig",
+    "game.gta4-quest.description": "Hub installerar spelappen. Vid första starten ber den om din skivavbild och Title Update 8, kontrollerar båda och packar upp spelet på headsetet. Appuppdateringar behåller sparfiler och inställningar.",
+    "game.gta4-quest.dataRequirement": "Du behöver två egna filer: skivavbilden av GTA IV för Xbox 360 (USA, .iso, 7,8 GB) och Title Update 8 (0.0.8.5). Kopiera dem till headsetet; appen ber om dem vid första starten. APK-filen innehåller dem inte.",
+    "boost.gta4NeedsConnection": "GTA IV VR startar bara med GPU-boosten. Anslut headsetet en gång, sedan startar spelet av sig självt.",
+    "boost.gta4Quest3Only": "GTA IV VR fungerar bara på Quest 3 och Quest 3S."
   }
 }

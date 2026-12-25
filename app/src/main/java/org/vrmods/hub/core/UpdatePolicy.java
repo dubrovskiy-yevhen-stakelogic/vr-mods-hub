@@ -107,6 +107,12 @@ public final class UpdatePolicy {
         }
         return out.append('"').toString();
     }
+    /** A release file that carries the APK inside: a ZIP, or a mod file ({@code .vrmod}) of a game the Hub installs itself. */
+    public static boolean archiveAsset(String name) {
+        if (name == null) return false;
+        String lower = name.toLowerCase(Locale.ROOT);
+        return lower.endsWith(".zip") || lower.endsWith(".vrmod");
+    }
     public static boolean matchesAsset(String name, String glob) {
         if (name == null || glob == null || glob.length() > 160) return false;
         StringBuilder regex = new StringBuilder("^");

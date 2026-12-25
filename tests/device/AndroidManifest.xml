@@ -11,4 +11,6 @@
         android:label="Game-shaped disposable fixture sets through the Hub PackagePort; never real games" android:functionalTest="true" />
     <instrumentation android:name="org.vrmods.hub.smoke.GameSmoke" android:targetPackage="org.vrmods.hub"
         android:label="Real RDR1 and Hub self-update flows; manual run with explicit approval only" android:functionalTest="true" />
+    <instrumentation android:name="org.vrmods.hub.smoke.LocalReleaseSession" android:targetPackage="org.vrmods.hub"
+        android:label="Hub with a local release server; installs only what the person at the headset confirms" />
 </manifest>

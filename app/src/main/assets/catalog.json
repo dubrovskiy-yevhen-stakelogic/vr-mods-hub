@@ -169,6 +169,26 @@
       "updatePolicy": "source-only",
       "versionSource": "package",
       "dataRequirement": "Нужны собственные US-диски Syphon Filter 2. Публичного выпуска Quest пока нет."
+    },
+    {
+      "id": "gta4-quest",
+      "title": "GTA IV VR",
+      "subtitle": "Либерти-Сити вокруг вас",
+      "packageName": "io.github.gta4.quest",
+      "repo": "dubrovskiy-yevhen-stakelogic/gta4-quest",
+      "assetPattern": "VRMods-gta4-quest-*.vrmod",
+      "apkEntryPattern": "gta4-quest-*.apk",
+      "channel": "stable",
+      "description": "Hub устанавливает приложение игры. При первом запуске оно попросит образ диска и Title Update 8, проверит их и распакует игру на шлеме. Обновления не трогают сохранения и настройки.",
+      "accent": "#33E3AD",
+      "updatePolicy": "apk",
+      "versionSource": "package",
+      "dataRequirement": "Нужны два ваших файла: образ диска GTA IV для Xbox 360 (США, .iso, 7,8 ГБ) и Title Update 8 (0.0.8.5). Скопируйте их на шлем: приложение попросит их при первом запуске. В APK этих файлов нет.",
+      "signerSha256": "30e7ec6d4b763d81b57b1775174def3a0ef63c3f7a9d6d215d635292bc313338",
+      "latestVerifiedTag": "v0.1.0",
+      "latestVerifiedVersionCode": 1,
+      "latestVerifiedVersionName": "0.1.0",
+      "latestVerifiedAssetDigest": "0e960d040b552ded61ad9d9ed95e300f18837eadd951888ecfa2406d159a2d0d"
     }
   ]
 }

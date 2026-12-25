@@ -21,6 +21,7 @@
         <package android:name="com.rockstargames.rdr" />
         <package android:name="com.netflix.NGP.Kamo" />
         <package android:name="com.sf2.vr" />
+        <package android:name="io.github.gta4.quest" />
     </queries>
     <application android:label="VR Mods Hub" android:icon="@drawable/ic_hub" android:theme="@style/AppTheme"
         android:allowBackup="false" android:usesCleartextTraffic="false" android:supportsRtl="true" android:extractNativeLibs="true">

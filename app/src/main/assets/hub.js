@@ -26,6 +26,7 @@
   document.querySelectorAll('[data-icon]').forEach(el => el.innerHTML = icon(el.dataset.icon));
 
   const art = {
+    'gta4-quest': {a:'#102630',b:'#43867e',label:'GTA IV',kicker:'LIBERTY CITY / VR',type:'city'},
     'vice-city': {a:'#422b62',b:'#c97392',label:'vice city',kicker:'VIRTUAL REALITY',type:'city'},
     'san-andreas': {a:'#57442b',b:'#c4a46a',label:'SAN ANDREAS',kicker:'GROVE STREET. HOME.',type:'city'},
     'harry-potter': {a:'#212b58',b:'#9b93b8',label:'Harry Potter',kicker:'STEP INTO THE MAGIC',type:'castle'},
@@ -55,6 +56,9 @@
   const badge = m => isGame(m)&&m.game?gameBadge(m):baseBadge(m);
   const baseBadge = m => {const [label, cls] = m.status==='personal_available'?[tr('personal.authorUpdate'), 'update']:statusLabels[m.status] || statusLabels.unknown;return `<span class="badge ${cls}">${esc(label)}</span>`;};
   function button(action, id, text, cls='primary', symbol='') { return `<button class="button ${cls}" data-action="${esc(action)}" data-id="${esc(id)}" ${(state.busy||state.personalBusy) && !['launch','details','source','cancel','personal.cancel','confirm'].includes(action) ? 'disabled' : ''}>${symbol ? icon(symbol) : ''}${esc(text)}</button>`; }
+  // An installed game whose version equals the release is played; its download stays in the details.
+  const sameVersion = m => m.installed&&m.canLaunch&&m.status==='unknown';
+  const offersDownload = m => m.canDownload&&!['current','ahead','installed'].includes(m.status)&&!sameVersion(m);
   function primaryAction(m) {
     if(m.personal?.active&&m.personal?.busy)return button('personal.cancel',m.id,tr('personal.cancel'),'secondary');
     if(isGame(m))return gamePrimary(m);
@@ -63,7 +67,7 @@
     if(m.canInstall) return button('install',m.id,'Установить','primary','download');
     if(m.canResume) return button('download',m.id,tr('updates.resume',{},'Resume download'),'primary','download');
     if(m.personalAvailable&&m.personal?.hasKey&&actionable(m))return button('personal.download',m.id,tr('personal.download'),'primary','download');
-    if(m.canDownload && !['current','ahead'].includes(m.status)) return button('download',m.id,m.installed ? 'Обновить' : 'Скачать APK','primary','download');
+    if(offersDownload(m)) return button('download',m.id,m.installed ? 'Обновить' : 'Скачать APK','primary','download');
     if(m.canLaunch) return button('launch',m.id,'Играть','secondary','play');
     return button('details',m.id,m.channel==='development'?'О проекте':'Подробнее','secondary');
   }
@@ -326,13 +330,14 @@
     if(isGame(m)) available=m.game?.releaseAvailable?m.game.releaseVersion:m.personalFeedStatus==='not_published'?tr('personal.noRelease'):'—';
     if(m.updatePolicy==='source-only') available=m.channel==='development'?'В разработке':m.personalAvailable?m.personalReleaseVersion:m.personalFeedStatus==='not_published'?tr('personal.noRelease'):'Не проверено';
     let actions=primaryAction(m);
-    if(m.canLaunch && (m.canDownload&&!['current','ahead'].includes(m.status)||m.canInstall||m.canConfirm)) actions+=button('launch',id,'Играть','secondary','play');
+    if(m.canLaunch && (offersDownload(m)||m.canResume||m.canInstall||m.canConfirm)) actions+=button('launch',id,'Играть','secondary','play');
+    if(sameVersion(m)&&m.canDownload&&!m.canInstall&&!m.canConfirm&&!m.canResume) actions+=button('download',id,'Скачать APK','secondary','download');
     if(m.repo) actions+=button('source',id,'Страница автора','subtle','arrow');
     // A details action inside its own dialog is unhelpful.
     if(actions.includes('data-action="details"')) actions=m.repo?button('source',id,'Страница автора','secondary','arrow'):'';
     if(m.canDiscard)actions+=button('discard',id,tr('updates.discard',{},'Remove downloaded update'),'subtle');
     const personal=m.personal||{},personalTools=isGame(m)?gamePanel(m):personal.eligible?`<div class="personal-panel"><h3>${esc(tr('personal.title'))}</h3><p>${esc(tr('personal.explanation'))}</p><p>${esc(tr(m.personalAvailable?'personal.releaseAvailable':m.personalFeedStatus==='not_published'?'personal.noRelease':'core.sourceOnly'))}</p><p>${esc(tr(personal.hasKey?'personal.keyReady':'personal.noKeyHelp'))}</p>${personal.active&&personal.messageKey?`<p role="status">${esc(tr(personal.messageKey))}</p>`:''}<div class="modal-actions">${button('personal.key',id,tr('personal.importKey'),'secondary')}${personal.hasKey?button('personal.pack',id,tr('personal.importPack'),'secondary'):''}${personal.hasKey&&m.personalAvailable?button('personal.download',id,tr('personal.download'),'primary','download'):''}${personal.busy&&personal.active?button('personal.cancel',id,tr('personal.cancel'),'subtle'):''}</div></div>`:'';
-    const gameProfile=m.canLaunch&&isGame(m)?`<div class="game-profile-row"><span>${esc(tr('boost.rdrAlwaysBoost',{},'GPU boost: always on when started from the Hub'))}</span></div>`:m.canLaunch?`<div class="game-profile-row"><span>${esc(tr('performance.gameProfile'))}: ${esc(tr(({default:'boost.uiProfileDefault',balanced:'boost.uiProfileBalanced',high:'boost.uiProfileHigh',rdr:'boost.uiProfileRdr'}[m.gameProfile||'default']),{},m.gameProfile||'default'))}</span>${button('boost.gameProfile',id,tr('performance.gameProfile'),'secondary','bolt')}</div>`:'';
+    const gameProfile=m.canLaunch&&(isGame(m)||m.id==='gta4-quest')?`<div class="game-profile-row"><span>${esc(tr('boost.rdrAlwaysBoost',{},'GPU boost: always on when started from the Hub'))}</span></div>`:m.canLaunch?`<div class="game-profile-row"><span>${esc(tr('performance.gameProfile'))}: ${esc(tr(({default:'boost.uiProfileDefault',balanced:'boost.uiProfileBalanced',high:'boost.uiProfileHigh',rdr:'boost.uiProfileRdr'}[m.gameProfile||'default']),{},m.gameProfile||'default'))}</span>${button('boost.gameProfile',id,tr('performance.gameProfile'),'secondary','bolt')}</div>`:'';
     const history=(m.history||[]).slice(-8).reverse().map(row=>`<li><time>${esc(new Date(row.at).toLocaleString(window.HubI18n?.language||'en'))}</time><span>${esc(tr(row.messageKey,row.messageArgs||[],row.status))}</span></li>`).join('');
     const description=m.updatePolicy==='source-only'&&m.channel!=='development'?tr('personal.about',{},m.description):m.description;
     $('modal-content').innerHTML=`<div class="eyebrow">${m.channel==='development'?'В РАЗРАБОТКЕ':'QUEST STANDALONE'}</div><h2 id="modal-title">${esc(m.title)}</h2>${badge(m)}<p>${esc(description)}</p><div class="modal-versions"><div><span>НА ШЛЕМЕ</span><strong>${esc(m.modVersionKnown?version(m):m.installed?(m.versionSource==='mod-metadata-required'?'VR-версия неизвестна':m.installedVersion):'Не установлено')}</strong>${m.installedCode?`<p>Сборка APK ${esc(m.installedCode)}</p>`:''}</div><div><span>В РЕЛИЗЕ</span><strong>${esc(m.candidateRevision?.modVersion||available)}</strong>${verifiedCode(m)?`<p>Сборка APK ${esc(verifiedCode(m))}</p>`:''}</div></div><p>${esc(modMessage(m))}</p>${m.dataRequirement?`<p>${esc(m.dataRequirement)}</p>`:''}${gameProfile}${personalTools}${m.releaseNotes?`<details><summary class="muted">Что нового в релизе</summary><div class="modal-notes">${esc(m.releaseNotes)}</div></details>`:''}<details class="history"><summary>${esc(tr('updates.history'))}</summary>${history?`<ol>${history}</ol>`:`<p>${esc(tr('updates.historyEmpty'))}</p>`}</details><div class="modal-actions">${actions}</div>`;
