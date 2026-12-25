@@ -45,20 +45,20 @@
       "subtitle": "Хогвартс на расстоянии руки",
       "packageName": "io.github.hpvr.quest",
       "repo": "dubrovskiy-yevhen-stakelogic/harry-potter-vr",
-      "assetPattern": "HPVR-Quest-*.zip",
-      "apkEntryPattern": "HPVR-Quest-*.apk",
+      "assetPattern": "HPVR-*.zip",
+      "apkEntryPattern": "HPVR-Quest*.apk",
       "archiveType": "zip",
       "channel": "stable",
-      "description": "Обновление из официального выпуска автора. Приложение загрузит архив, проверит подпись APK и передаст обновление системному установщику.",
+      "description": "Hub устанавливает приложение игры. При первом запуске оно попросит папку вашей PC-игры, скопирует её и подготовит все 30 уровней прямо на шлеме. Компьютер не нужен. Обновления не трогают сохранения и настройки.",
       "accent": "#B7A1F5",
       "updatePolicy": "apk",
       "versionSource": "package",
       "signerSha256": "4d4075faa9154c69fe19b06d408a482228c1ab47983ef0823890936abea9f1b4",
-      "dataRequirement": "Для первой установки нужны данные вашей US PC-копии Harry Potter. Обновление APK не импортирует игровые файлы.",
-      "latestVerifiedTag": "v0.1.4.1",
-      "latestVerifiedVersionCode": 86,
-      "latestVerifiedVersionName": "0.1.4.1",
-      "latestVerifiedAssetDigest": "2af1dfe8f18130d87b45dee9d0af93c177d5265ce59832347a9d3b3810e395e2"
+      "dataRequirement": "Нужна ваша установленная US PC-копия Harry Potter and the Sorcerer's Stone (2001). Скопируйте всю папку игры на шлем, например в Download/HP: приложение попросит её при первом запуске. Подготовка идёт один раз, около 10 минут, и занимает 3,5 ГБ. В APK файлов игры нет.",
+      "latestVerifiedTag": "v0.9.0",
+      "latestVerifiedVersionCode": 101,
+      "latestVerifiedVersionName": "0.9.0",
+      "latestVerifiedAssetDigest": "c682082d2bd66d79edba351db3e3d96fb16e4d90eb408d1e476ba45b8246ff3b"
     },
     {
       "id": "gran-turismo-2",
@@ -185,10 +185,10 @@
       "versionSource": "package",
       "dataRequirement": "Нужны два ваших файла: образ диска GTA IV для Xbox 360 (США, .iso, 7,8 ГБ) и Title Update 8 (0.0.8.5). Скопируйте их на шлем: приложение попросит их при первом запуске. В APK этих файлов нет.",
       "signerSha256": "30e7ec6d4b763d81b57b1775174def3a0ef63c3f7a9d6d215d635292bc313338",
-      "latestVerifiedTag": "v0.1.0",
-      "latestVerifiedVersionCode": 1,
-      "latestVerifiedVersionName": "0.1.0",
-      "latestVerifiedAssetDigest": "0e960d040b552ded61ad9d9ed95e300f18837eadd951888ecfa2406d159a2d0d"
+      "latestVerifiedTag": "v0.1.1",
+      "latestVerifiedVersionCode": 2,
+      "latestVerifiedVersionName": "0.1.1",
+      "latestVerifiedAssetDigest": "12074fbc82ca3818fa5aebdb238b704ea7b2d2646b48a2c5a6ec1df275fd6da1"
     }
   ]
 }

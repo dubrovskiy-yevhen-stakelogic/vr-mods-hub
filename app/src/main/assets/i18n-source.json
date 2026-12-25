@@ -688,12 +688,12 @@
     "en": "Hogwarts within reach"
   },
   "game.harry-potter.description": {
-    "ru": "Обновление из официального выпуска автора. Приложение загрузит архив, проверит подпись APK и передаст обновление системному установщику.",
-    "en": "Updates come from the official release. Hub downloads the archive, checks the APK signature and passes the update to the system installer."
+    "ru": "Hub устанавливает приложение игры. При первом запуске оно попросит папку вашей PC-игры, скопирует её и подготовит все 30 уровней прямо на шлеме. Компьютер не нужен. Обновления не трогают сохранения и настройки.",
+    "en": "Hub installs the game app. On its first start the app asks for the folder of your PC game, copies it and prepares all 30 levels on the headset. No PC is needed. App updates keep your saves and settings."
   },
   "game.harry-potter.dataRequirement": {
-    "ru": "Для первой установки нужны данные вашей US PC-копии Harry Potter. Обновление APK не импортирует игровые файлы.",
-    "en": "First installation requires data from your US PC copy of Harry Potter. APK updates do not import game files."
+    "ru": "Нужна ваша установленная US PC-копия Harry Potter and the Sorcerer's Stone (2001). Скопируйте всю папку игры на шлем, например в Download/HP: приложение попросит её при первом запуске. Подготовка идёт один раз, около 10 минут, и занимает 3,5 ГБ. В APK файлов игры нет.",
+    "en": "You need your own US PC copy of Harry Potter and the Sorcerer's Stone (2001), installed. Copy the whole game folder to the headset, for example to Download/HP; the app asks for it on its first start. It takes about 10 minutes and 3.5 GB, once. The APK contains no game files."
   },
   "game.gran-turismo-2.subtitle": {
     "ru": "Любимые трассы. Настоящий кокпит.",

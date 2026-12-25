@@ -85,9 +85,9 @@ export function loadReleases(repos) {
   const releases = new Map();
   let id = 1000;
   for (const repo of repos) {
-    // Only release assets: signed packs and Hub APKs. Recipes, reports and notes in the same directory are not served.
+    // Only release assets: packs, archives and APKs. Recipes, reports and notes in the same directory are not served.
     const files = readdirSync(repo.dir, {withFileTypes: true}).filter(entry => entry.isFile() && !entry.name.startsWith('.') && ASSET.test(entry.name)
-      && (entry.name.endsWith('.vrmod') || entry.name.endsWith('.apk'))).map(entry => entry.name).sort();
+      && /\.(vrmod|apk|zip)$/.test(entry.name)).map(entry => entry.name).sort();
     if (files.length === 0) throw new Error(`No assets in ${repo.dir}`);
     const tag = repo.tag || inferTag(files);
     if (!/^[A-Za-z0-9._-]{1,80}$/.test(tag)) throw new Error(`Invalid tag ${tag}`);

@@ -7,6 +7,8 @@ public final class UpdatePolicyTest {
         ok(UpdatePolicy.validRepo("owner/mod-quest"));
         ok(UpdatePolicy.archiveAsset("VRMods-gta4-quest-0.1.0.vrmod") && UpdatePolicy.archiveAsset("GT2.ZIP"));
         ok(!UpdatePolicy.archiveAsset("gta4-quest-0.1.0.apk") && !UpdatePolicy.archiveAsset("a.vrmod.apk") && !UpdatePolicy.archiveAsset(null));
+        ok(UpdatePolicy.matchesAsset("HPVR-0.9.0.zip", "HPVR-*.zip"));
+        ok(UpdatePolicy.matchesAsset("HPVR-Quest.apk", "HPVR-Quest*.apk"));
         ok(UpdatePolicy.matchesAsset("VRMods-gta4-quest-0.1.0.vrmod", "VRMods-gta4-quest-*.vrmod") && !UpdatePolicy.matchesAsset("gta4-quest-0.1.0.apk", "VRMods-gta4-quest-*.vrmod"));
         ok(!UpdatePolicy.validRepo("owner/../../outside"));
         ok(UpdatePolicy.allowedUrl("https://github.com/owner/repo/releases/download/v1/app.apk"));

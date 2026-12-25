@@ -6,9 +6,10 @@ VR Mods Hub is an app for Meta Quest that installs and updates VR mods right on 
 
 *The Hub's library screen (interface preview with sample data).*
 
-## Status: 0.2.0, early release
+## Status: 0.3.0, early release
 
-- **New: Grand Theft Auto IV VR is now supported.** The Hub installs it, updates it and starts it with the GPU boost. See [GTA IV VR: your files](#gta-iv-vr-your-files).
+- **New: Harry Potter VR installs from scratch on the headset, without a PC.** The Hub installs the app, and the app prepares the game from your own files. See [Harry Potter VR: your files](#harry-potter-vr-your-files).
+- **Grand Theft Auto IV VR** is installed, updated and started with the GPU boost. See [GTA IV VR: your files](#gta-iv-vr-your-files).
 - **Red Dead Redemption VR (RDR1)** has been tested end to end on Quest 3 and Quest 3S. **GTA IV VR** has been tested on Quest 3.
 - The other games in the library are listed but not tested with this release. Treat them as experimental.
 - This is an early release. Expect rough edges and report problems.
@@ -25,7 +26,7 @@ The Hub checks the author's signature and the hashes of your game files before i
 
 ## Installing the Hub
 
-1. Download `VR-Mods-Hub-0.2.0.apk` from the [Releases](https://github.com/dubrovskiy-yevhen-stakelogic/vr-mods-hub/releases) page.
+1. Download `VR-Mods-Hub-0.3.0.apk` from the [Releases](https://github.com/dubrovskiy-yevhen-stakelogic/vr-mods-hub/releases) page.
 2. Install it on your Quest as an app from unknown sources.
 3. Open **VR Mods Hub** from the Unknown sources section of your library.
 
@@ -73,6 +74,17 @@ RDR VR needs the GPU boost to hold its frame rate. **Start RDR from the Hub**: t
 3. The app asks for the disc image and then for Title Update 8, checks both and unpacks the game. This takes a few minutes, once.
 
 **Start GTA IV VR from the Hub**: it always starts it with the GPU boost, like RDR. Updates keep your saves and settings.
+
+## Harry Potter VR: your files
+
+[Harry Potter VR](https://github.com/dubrovskiy-yevhen-stakelogic/harry-potter-vr) 0.9.0 and later can be set up on the headset alone. You need your own US PC copy of **Harry Potter and the Sorcerer's Stone** (2001), installed. The app contains no game files.
+
+1. Copy the whole game folder (the one with `Maps`, `Music`, `Sounds`, `system` and `Textures`) to the headset, for example to `Download/HP`.
+2. Install **Harry Potter VR** in the Hub and press **Play**.
+3. The app opens a window. Press **Choose the game folder** and choose your folder.
+4. The app copies the game and prepares all 30 levels. It takes about 10 minutes and 3.5 GB of free space, once. Then the game starts by itself.
+
+If the setup is interrupted, start the app again: it continues where it stopped. Afterwards you can delete your copy in `Download`. If you already installed the game with the PC installer, nothing changes: updates keep your data, saves and settings.
 
 ## Building from source
 

@@ -17,7 +17,7 @@ To install APKs, allow the Hub to install from this source in Android. The final
 | Project | Update path in the Hub |
 | --- | --- |
 | Gran Turismo 2 | Official ZIP → SHA-256 check → APK extraction → package, version and signer check → installer |
-| Harry Potter | The same official APK-from-ZIP path |
+| Harry Potter | The same official APK-from-ZIP path; the app imports the player's PC game folder and prepares it on its first start |
 | Road Rash: Jailbreak | The same path; the Android build number counts even when the version string has not changed |
 | Vice City | Detection/launch; personal signed `.vrmod` packs for a compatible base APK when the original signing key is available |
 | San Andreas | The same personal path; the original APK version is never shown as the VR mod version |
